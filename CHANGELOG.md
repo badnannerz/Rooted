@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.76 — Inclusive color discovery and reversible shapes
+
+- Single selected color matches every preset containing it; multiple selected colors retain exact-set matching. Length, Grand and search filters still apply. Valid Rainbow and Brown-style bridge variants retained.
+- Shape tab defaults Ladder to ascending and Pyramid to a peak; one Reverse button toggles descending ladder or inverted pyramid. Removed separate down/valley buttons.
+- Starting-shape selector shifts the current pattern while preserving spacing and parity, with only legal choices through seven corners. Alternating shapes also have a second-shape selector. Numbers, colors and tiers preserved.
+- Browser tests verified Purple discovery (55 recipes, 12 Grand), exact pair filtering, Rainbow and bridge filters, reversal, starting corners, parity, independent armies and battle-result invalidation. Combat rules unchanged. Version v1.76; ZIP validated and reconstructed HTML matched exactly.
+
 ## v1.75 — Compact two-team Battle Lab and exact-color preset browser
 
 - Sticky live army cards with power, active formation names and independent 3–7 recruit buttons. Resizing preserves recognized shape/number/color patterns where legal and explains necessary adjustments; the other team remains unchanged.
