@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.83 — Three, five and seven shape modes
+
+- Match setup selects 3, 5 or 7 deployed units; all seven construction slots are retained for building and fusion.
+- Reserve units do not fight, contribute formation bonuses, or provide adjacent combat abilities. Deployment order can be changed during recruitment.
+- Match-wide mode applies to CPU and online players; army power, inspection, auto-build and optimization use deployed units. Seven remains default; campaign unchanged.
+- Passed 112 targeted engine checks and JS syntax validation. Full browser and live deployment not yet verified.
+
 ## v1.82 — Green and Purple balance
 
 - Green Cascade: 60% ATK per hit (was 54.46%), 11% adjacent splash per hit (was 9%); unchanged hit counts.
