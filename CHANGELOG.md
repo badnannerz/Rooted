@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.91 — Pure shape recruitment progression
+
+- Pure fresh recruit shape weights, in Circle/Lens/Triangle/Square/Pentagon/Hexagon/Heptagon order: T1 60/40/0/0/0/0/0; T2 40/35/25/0/0/0/0; T3 34/32/26/8/0/0/0; T4 29/28/25/18/0/0/0; T5 23/21/22/22/12/0/0; T6 18/17/18/20/17/8/2.
+- Delays Pentagon to T5 and Hexagon to T6; Heptagon exceptionally rare at T6. Shape merging and all combat coefficients unchanged. Classic engine unchanged except version label. Updated Pure economy guide.
+- 1.2 million actual shop-shape generator rolls match expected probabilities; both engines pass JS syntax and ZIP integrity verified. Full browser and live deployment not verified.
+
 ## v1.90 — Unified Classic/Pure toggle
 
 - One entry page and a Classic/Pure switch in Formations match setup. Switching reloads the same page with the selected isolated engine and preserves HP, arena, shape mode, difficulty and speed.
