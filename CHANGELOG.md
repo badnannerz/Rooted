@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.90 — Unified Classic/Pure toggle
+
+- One entry page and a Classic/Pure switch in Formations match setup. Switching reloads the same page with the selected isolated engine and preserves HP, arena, shape mode, difficulty and speed.
+- Pure uses dark teal backgrounds in setup, recruitment and battle; Classic retains its original theme and no health bar. Previous pure.html links redirect to the unified entry.
+- Rulesets and saves remain isolated; Pure remains local CPU/Lab only. No combat changes.
+- Both engines and loader pass syntax validation, mode selection and settings-transfer unit tests pass, ZIP integrity verified. Full browser navigation blocked locally; live deployment not verified.
+
 ## v1.89 — Pure army name layout
 
 - Pure: full-width wrapping army name, without the mode/build/reserve legend or last-action status text competing for space. Auto and journal controls remain on a separate row.
