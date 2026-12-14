@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.84 — Formation Lab taunt toggle
+
+- Hold a recruit for at least 500 ms and release to toggle its real taunt shield. Tap still cycles evolution; Shift+Enter or Shift+Space is a keyboard alternative.
+- Grey shape outline indicates active taunt without hiding Gold/Platinum trim. Native Black-family taunt remains inherent.
+- Applies to both teams and battle replays; invalidates old simulation results. No combat balance changes.
+- Eleven targeted interaction checks and JavaScript syntax passed; full touch/browser testing not yet verified.
+
 ## v1.83 — Three, five and seven shape modes
 
 - Match setup selects 3, 5 or 7 deployed units; all seven construction slots are retained for building and fusion.
