@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.88 — Rainbow fusion, shield-only taunt, Pure health fill
+
+- Pure fusion allows Rainbow to substitute for any missing color while requiring matching shapes, evolution tiers and all non-Rainbow colors. CPU and Auto recognize wildcard opportunities.
+- Both rulesets remove innate taunt from Black and its variants; Gray Shield is the source of taunt. Other abilities retained.
+- Pure only: recruit silhouettes show remaining HP as color filled from the bottom. Classic retains numbered shapes and its previous HP display.
+- 825 targeted checks passed, including 18 CPU/Auto recruitment turns. Browser and live deployment not verified.
+
 ## v1.87 — Pure AI and illustrated formation atlas
 
 - Pure AI and player Auto value exact shape/color/tier matches, reserve fusion potential, deployed formation power, and public opponent traits. Easy uses a smaller search budget; intentionally weak levels remain weak.
