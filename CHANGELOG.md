@@ -1,5 +1,18 @@
 # ROOTED release history
 
+## v1.87 — Pure AI and illustrated formation atlas
+
+- Pure AI and player Auto value exact shape/color/tier matches, reserve fusion potential, deployed formation power, and public opponent traits. Easy uses a smaller search budget; intentionally weak levels remain weak.
+- Number-based pursuit and recruitment hints removed from the Pure planner. Harder AI can purchase a useful taunt shield when resources permit.
+- Pure Formation Atlas covers 2,933 engine-verified native recipe variants, with every named formation family, size filters, search, paged SVG recipes, rewards and Lab loading. Arbitrary wildcard substitutions are not exhaustively enumerated.
+- Tested 18 CPU/Auto turns across three deployment sizes and three difficulty levels, 2,933 recipes, and 103 previous prototype regressions. Both HTML outputs match the local build. Full browser and live deployment not verified.
+
+## v1.86 — ROOTED Pure prototype
+
+- Classic v1.85 remains default. Separate numberless Pure ruleset, local CPU and Formation Lab; independent local storage. No Pure multiplayer.
+- Fixed 10 ATK / 20 HP, Gold 3.5x and Platinum 10x before modifiers. Population no longer affects formations or combat. Shapes and colors define recipes.
+- Automatic evolution requires three adjacent identical shapes, colors and evolution tiers, including Rainbow. Shape/color merging and splitting retained.
+
 ## v1.85 — Progressive secondary color rarity
 
 - Secondary odds among ordinary primary/secondary rolls: 0/5/10/20/30/40% at shop tiers 1–6. With the unchanged 15% support share at tiers 3–6, base secondary odds per fresh slot are 0/5/8.5/17/25.5/34% before rare Rainbow replacement.

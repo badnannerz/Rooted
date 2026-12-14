@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production source release: v1.85.
+ROOTED Arcade. Production release: Classic v1.85 + experimental Pure v1.87.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -18,6 +18,8 @@ ROOTED Arcade. Production source release: v1.85.
 - `build183.py`, `modes183.js`: three/five/seven shape combat modes with seven construction slots.
 - `build184.py`, `taunt184.js`: Formation Lab hold-to-toggle taunt shield and grey outlines.
 - `build185.py`: progressive secondary recruitment rarity.
+- `build186.py`, `pure186.js`: separate numberless Pure prototype.
+- `build187.py`, `pure187.js`: Pure AI/Auto and searchable formation atlas.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
