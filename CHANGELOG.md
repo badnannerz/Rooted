@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v1.80 — Explicit bidirectional Battle Lab copy
+
+- Both Copy A → B and Copy B → A buttons always visible; no team switching required. Destination becomes editable. Exact independent roster copies with new recruit IDs; previous simulation results invalidated.
+- Browser tests passed for both directions, independent editing, simulation reset and mobile landscape. No balance changes. Version v1.80; ZIP CRC validated and deployment checks expected HTML SHA-256.
+
 ## v1.79 — Population mastery and Battle Lab matchup tools
 
 - Equal-number formations earn real additional per-recruit ATK and HP based on matched population and formation length; growth is linear through population 25 then slows and caps. Population 1 unchanged. Five Normal alternating Green/Purple Heptagons at population 25 improve from 1,520 to 2,250 estimated power; population 1 remains 1,112.
