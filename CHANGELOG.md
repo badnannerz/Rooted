@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.82 — Green and Purple balance
+
+- Green Cascade: 60% ATK per hit (was 54.46%), 11% adjacent splash per hit (was 9%); unchanged hit counts.
+- Purple Rupture: 110% ATK (was 117.39%), 42% adjacent splash (was 50%); both scale by evolution tier as before.
+- Battle Lab power and borrowed powers use the shared role coefficients. Updated tooltips and guide.
+- 600 targeted engine simulations across two releases and six scenarios, alternating starting side; Green improved in all six. No full-roster or browser validation.
+
 ## v1.81 — True powers and accelerating patterns
 
 - Exponential patterns use integer powers of the starting base; population 1 uses exponent zero and a selectable base.

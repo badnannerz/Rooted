@@ -6,6 +6,6 @@
     "directory": "./dist"
   },
   "build": {
-    "command": "python3 build181.py dist rooted.zip && test -f dist/index.html"
+    "command": "python3 build182.py dist rooted.zip && test -f dist/index.html"
   }
 }
