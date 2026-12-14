@@ -1,25 +1,25 @@
 # Deployment
 
-ROOTED v1.70 is built from the v1.69 base `rooted.zip` plus the committed `coach170.js` upgrade and `build170.py`. The base archive is intentionally unchanged. The build reproduces the standalone v1.70 distribution assets.
+The original v1.69 `rooted.zip` supplies the base game and music. `build171.py` calls `build170.py`, then inserts the verified v1.71 field guide and updates all visible version references. The final HTML SHA-256 is asserted during the build; the tested standalone v1.71 ZIP matches all output assets.
 
 ## Cloudflare Workers Builds
 
 Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 
-- GitHub repository: `badnannerz/Rooted`
+- Repository: `badnannerz/Rooted`
 - Production branch: `main`
 - Root directory: repository root (default)
-- Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or leave blank)
+- Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-The committed `wrangler.jsonc` runs `python3 build170.py dist rooted.zip` as its custom build command, extracting and upgrading the game before static assets deploy. No Worker script is required. No dashboard change is expected.
+`wrangler.jsonc` runs `python3 build171.py dist rooted.zip` before serving the static `dist` assets. No dashboard changes expected. For local reproduction: `python3 build171.py dist rooted.zip`.
 
-## Subsequent releases
+## Release workflow
 
-1. Bring `development` up to date with `main`.
-2. Commit a tested source patch or replace the base archive with a validated full release. When replacing the base archive, update or remove the version-specific patch and custom build command together.
-3. Update `CHANGELOG.md` and the in-game version.
-4. Review and promote validated changes to `main`.
-5. Verify Workers Builds and the public site.
+1. Update `development` from `main`.
+2. Apply a tested patch or replace the base archive; keep the build and expected hash aligned.
+3. Update all user-visible versions (header/footer/browser title/Formations title/guide), changelog and README.
+4. Verify recipe/behavior tests and standalone/deployment asset equality.
+5. Promote the tested commit to `main`. Verify Workers Builds and the live version. Do not retry an already successful build unnecessarily.
 
-Git history preserves prior versions. Keep previous successful deployments for rollback. Never commit credentials or private player data.
+Git history preserves prior versions. No credentials or private player data belong in the repository.

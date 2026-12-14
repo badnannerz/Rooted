@@ -1,5 +1,15 @@
 # ROOTED release history
 
+## v1.71 — Illustrated Formations field guide
+
+- Replace old scrolling Info with 12-section button navigation, persistent Home/Back/Close and match-independent overlay.
+- Add all 13 color profiles with engine-derived attack and support values, tier diagrams and matchups; shape timing and evolution charts.
+- Add 281 validated illustrated Almanac entries: 14 number rules, 7 same-shape, 21 alternating-shape, 51 ladder/pyramid examples, 18 color/special entries, 78 alliances, 9 Duals, 78 color-pair Grands plus Trinity, and 4 Mythics.
+- Add searchable recipes, number calculator, individual recruit editor and hypothetical formation lab, actual merge/split preview, strategy and current-army reference.
+- Update visible game header, footer, browser title, Formations title and guide to v1.71.
+- Browser test: 35 pages, 281 recipe previews, mobile portrait/landscape, navigation/search/number calculator/lab/merge and in-match isolation; no runtime errors observed. Standalone archive and deployment assets match exactly. Combat rules unchanged.
+- Build enforces expected HTML SHA-256; deployment verification is separate.
+
 ## v1.70 — Formations recruitment coach audit
 
 - Rank real purchase, replacement, rearrangement and selective split options by estimated army-power improvement and gold cost.
