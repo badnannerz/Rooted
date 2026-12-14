@@ -1,12 +1,13 @@
 # ROOTED
 
-ROOTED Arcade. Current imported baseline: v1.69.
+ROOTED Arcade. Production source release: v1.70.
 
-- `rooted.zip`: complete playable release, including game and audio.
+- `rooted.zip`: v1.69 base archive including game and audio.
+- `coach170.js` and `build170.py`: tested v1.70 upgrade applied at build time.
 - `main`: production release branch.
 - `development`: proposed changes and testing.
 - `CHANGELOG.md`: release history.
 - `DEPLOYMENT.md`: Cloudflare Workers setup and release instructions.
 - `wrangler.jsonc`: static assets deployment configuration.
 
-Expected game URL: https://rooted.sjanke1108.workers.dev/ (live deployment not yet verified).
+Game URL: https://rooted.sjanke1108.workers.dev/
