@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.75 — Compact two-team Battle Lab and exact-color preset browser
+
+- Sticky live army cards with power, active formation names and independent 3–7 recruit buttons. Resizing preserves recognized shape/number/color patterns where legal and explains necessary adjustments; the other team remains unchanged.
+- Single Shape, Number or Color tab replaces stacked editors. Manual recruit editing, battle comparison and lower pre-built formation browser remain available.
+- Preset filters combine 3–7 slots, Grand/non-Grand classification, search, exact physical color sets and check/uncheck all. All 13 colors included. Valid size and wildcard/bridge variants are checked by the actual resolver; Prismatic Link supports Brown, Umbral and Spectral bridges with Rainbow and an eligible donor.
+- Browser checks passed for live previews, both independent size controls, formation filters and bridge variants, pattern editing, portrait/landscape layout and battle simulation/reset. Combat rules unchanged. Visible version v1.75. ZIP and reconstructed Cloudflare assets match exactly.
+
 ## v1.74 — Quick Battle Lab configuration
 
 - Quick number pattern and direction controls: equal, alternating, additive, accelerating, exponential, ascending, descending, pyramid and inverted pyramid. Population slider preserves differences or exponential ratios while respecting individual evolution caps.
