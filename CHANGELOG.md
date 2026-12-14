@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.79 — Population mastery and Battle Lab matchup tools
+
+- Equal-number formations earn real additional per-recruit ATK and HP based on matched population and formation length; growth is linear through population 25 then slows and caps. Population 1 unchanged. Five Normal alternating Green/Purple Heptagons at population 25 improve from 1,520 to 2,250 estimated power; population 1 remains 1,112.
+- Descending additive ladder defense multiplier scales with minimum population, reaching 1.5x at base 13 and approaching 1.65x at high population. Five-slot 25–22–19–16–13 benchmark increases from 2,049 to 2,310 power. Existing power estimator consumes the updated combat stats; specific counter matchups can disagree with generic power.
+- Full live matchup title uses actual army names, including Grand titles. Copy other team button duplicates the exact roster into selected team with independent recruit objects and IDs, and invalidates previous simulations.
+- Browser tests passed for both copy directions, independent editing, slider/title updates, battle and portrait/landscape. Twenty battles per configuration verified the high-population army's combat improvement. Version v1.79; ZIP CRC verified and build asserts expected HTML SHA-256.
+
 ## v1.78 — Live total population
 
 - Number tab shows the sum of all recruit populations in the selected army, including live updates while dragging the base slider and after switching teams, changing patterns or editing recruits.
