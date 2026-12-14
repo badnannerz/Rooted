@@ -1,0 +1,5 @@
+// v1.78: total actual population on the Number tab, including live slider previews.
+const f178PanelBefore=f174Panel,f178InputBefore=f171Input;
+function f178Total(values){return values.reduce((a,n)=>a+n,0).toLocaleString('en-US');}
+f174Panel=function(){const t=document.createElement('template');t.innerHTML=f178PanelBefore();const slider=t.content.querySelector('[data-fg-quick-select="base"]');if(slider){const line=document.createElement('p');line.style.cssText='margin:6px 0;font-size:14px;color:#f2d59a';line.innerHTML='<b>Total population: <span id="fg178-total">'+f178Total(f171LabBoard.map(u=>u.n))+'</span></b>';slider.closest('label').after(line);}return t.innerHTML;};
+f171Input=function(e){const r=f178InputBefore(e);if(e.target.dataset.fgQuickSelect==='base'){const b=f171LabBoard,s=f174Scale(b,f174Info(b).kind==='geo'),base=Math.max(s.low,Math.min(s.max,+e.target.value)),total=document.querySelector('#fg178-total');if(total)total.textContent=f178Total(b.map((u,i)=>u.co===10?1:s.geo?s.unit[i]*base:s.unit[i]+base));}return r;};

@@ -1,5 +1,15 @@
 # ROOTED release history
 
+## v1.78 — Live total population
+
+- Number tab shows the sum of all recruit populations in the selected army, including live updates while dragging the base slider and after switching teams, changing patterns or editing recruits.
+- Includes v1.77 evolution taps and shape dropdown ordering. Browser tests passed for total preview, committed total, independent teams, tier cycling, population caps, slider, simulation invalidation and portrait/landscape. No combat changes. Version v1.78; ZIP CRC validated, build checks exact HTML hash.
+
+## v1.77 — Tap-to-evolve recruits
+
+- Tap any recruit in the live team preview to cycle Normal, Gold, Platinum and back to Normal. Population respects the new tier cap; Rainbow remains 1. Team header separately selects team; power and formations recalculate and old simulations clear.
+- Starting and second shape options sorted numerically (Lens correctly at two corners).
+
 ## v1.76 — Inclusive color discovery and reversible shapes
 
 - Single selected color matches every preset containing it; multiple selected colors retain exact-set matching. Length, Grand and search filters still apply. Valid Rainbow and Brown-style bridge variants retained.
