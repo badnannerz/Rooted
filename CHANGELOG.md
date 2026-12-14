@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.74 — Quick Battle Lab configuration
+
+- Quick number pattern and direction controls: equal, alternating, additive, accelerating, exponential, ascending, descending, pyramid and inverted pyramid. Population slider preserves differences or exponential ratios while respecting individual evolution caps.
+- Quick shape controls: same, alternating, ladders, pyramids, inverted pyramids, reverse, odd/even/consecutive corners. Inverted shape layouts are experimental and do not gain a dedicated combat bonus.
+- Same-color, alternating (independent first/second color selectors), Chromatic starting color/direction and distinct per-slot color choices. Actual active formation names, bonuses and army power recalculate after edits.
+- Independent team editing, existing presets and simulations retained. Browser tests passed for transformations, caps, colors, formation labels, team independence and simulation invalidation. Version v1.74. No changes to combat rules. Standalone ZIP and reconstructed build assets match byte for byte.
+
 ## v1.73 — Complete Battle Lab formation presets
 
 - Independent Team A and Team B dropdowns include all 281 Almanac recipes, grouped by nine families, including all 79 Grand entries.
