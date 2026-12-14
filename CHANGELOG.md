@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.92 — Dedicated Pure Formation Lab
+
+- Pure setup now has a direct Formation Lab button. Two independent editable armies (3–7 shapes), complete names, power, shape/color pattern controls, individual edits, evolution taps, long-press shield taunt and bidirectional copying.
+- Load recipes from the Pure atlas; exact starting stats and active rewards, real-engine 1/20/100-battle simulation and health-fill replay. No population fields. Classic Lab and combat unchanged.
+- In-memory Chromium mobile viewport: 26 assertions and 20 battles passed, including long-press, atlas loading and team independence. File navigation blocked; live deployment not verified.
+
 ## v1.91 — Pure shape recruitment progression
 
 - Pure fresh recruit shape weights, in Circle/Lens/Triangle/Square/Pentagon/Hexagon/Heptagon order: T1 60/40/0/0/0/0/0; T2 40/35/25/0/0/0/0; T3 34/32/26/8/0/0/0; T4 29/28/25/18/0/0/0; T5 23/21/22/22/12/0/0; T6 18/17/18/20/17/8/2.
