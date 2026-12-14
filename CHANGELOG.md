@@ -1,5 +1,13 @@
 # ROOTED release history
 
+## v1.81 — True powers and accelerating patterns
+
+- Exponential patterns use integer powers of the starting base; population 1 uses exponent zero and a selectable base.
+- Three-term doubling (1–2–4, 4–2–1 and scaled variants) and its mirrored peak/valley recipes count as accelerating, not exponential. Three-recruit accelerating ladders now receive bonuses.
+- Normal population cap 30; six recruitment tiers now span 1–5, 6–10, 11–15, 16–20, 21–25, 26–30.
+- Retuned exponential bonuses and mastery; combat and power estimate share the live resolver. Battle Lab and Field Guide generate power recipes and respect evolution caps.
+- Local JavaScript syntax and targeted pattern checks passed; browser integration and live deployment not yet verified.
+
 ## v1.80 — Explicit bidirectional Battle Lab copy
 
 - Both Copy A → B and Copy B → A buttons always visible; no team switching required. Destination becomes editable. Exact independent roster copies with new recruit IDs; previous simulation results invalidated.

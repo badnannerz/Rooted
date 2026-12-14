@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production source release: v1.80.
+ROOTED Arcade. Production source release: v1.81.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -13,6 +13,7 @@ ROOTED Arcade. Production source release: v1.80.
 - `tap177.js`, `total178.js`, `build178.py`: recruit evolution taps, sorted shapes and live population total.
 - `balance179.js`, `build179.py`: population mastery, full matchup names and copy team.
 - `copy180.js`, `build180.py`: explicit bidirectional team copy.
+- `powers181.js`, `build181.py`: true powers, acceleration classification and Normal cap 30.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
