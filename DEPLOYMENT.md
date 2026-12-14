@@ -1,6 +1,6 @@
 # Deployment
 
-The v1.69 base `rooted.zip` supplies the game and audio. `build172.py` calls `build171.py` (which calls `build170.py`), inserts the verified two-army lab, power estimator and tribe balance patch, and updates visible versions. Every new build asserts its expected HTML SHA-256; the v1.72 output matches the tested standalone ZIP assets.
+The v1.69 base `rooted.zip` supplies the game and audio. `build173.py` calls the prior validated release chain, then inserts the complete Battle Lab presets and updates visible versions. Every new build asserts its expected HTML SHA-256; the v1.73 output matches the tested standalone ZIP assets.
 
 ## Cloudflare Workers Builds
 
@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build172.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build172.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build173.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build173.py dist rooted.zip`.
 
 ## Release workflow
 

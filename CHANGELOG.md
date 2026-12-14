@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.73 — Complete Battle Lab formation presets
+
+- Independent Team A and Team B dropdowns include all 281 Almanac recipes, grouped by nine families, including all 79 Grand entries.
+- Selecting a recipe replaces only that team, opens its editable recruit controls and recalculates strength. Custom edits preserve both teams independently, mark edited presets as custom and invalidate old simulation results.
+- Removed the old family-only preset selector. Almanac loading remains supported. No changes to combat rules or formation balance.
+- Browser tests verified all 281 recipe loads, both dropdowns, every family, Grand selections, manual editing, team switching, simulation and result reset; no runtime errors. Visible version v1.73, tested standalone ZIP and reconstructed deployment assets match exactly.
+
 ## v1.72 — Two-army laboratory, power calibration and specialist tribes
 
 - Includes v1.71's new illustrated field guide, 281 validated recipes, navigation and 13-color codex.

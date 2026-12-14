@@ -1,11 +1,12 @@
 # ROOTED
 
-ROOTED Arcade. Production source release: v1.72.
+ROOTED Arcade. Production source release: v1.73.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
 - `fieldguide171.js`, `build171.py`: v1.71 illustrated Formations encyclopedia and almanac.
 - `lab172.js`, `build172.py`: v1.72 two-army battle lab, power calibration, specialist tribes.
+- `presets173.js`, `build173.py`: v1.73 complete Battle Lab presets.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
