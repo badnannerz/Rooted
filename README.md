@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production release: Classic and experimental Pure v1.88.
+ROOTED Arcade. Production release: Classic and experimental Pure v1.89.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -21,6 +21,7 @@ ROOTED Arcade. Production release: Classic and experimental Pure v1.88.
 - `build186.py`, `pure186.js`: separate numberless Pure prototype.
 - `build187.py`, `pure187.js`: Pure AI/Auto and searchable formation atlas.
 - `build188.py`: Pure Rainbow fusion and health fill; shield-only taunt in both rulesets.
+- `build189.py`: uncluttered Pure army name header.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

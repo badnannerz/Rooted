@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.89 — Pure army name layout
+
+- Pure: full-width wrapping army name, without the mode/build/reserve legend or last-action status text competing for space. Auto and journal controls remain on a separate row.
+- Classic gameplay and rendering unchanged; no health bar added. Pure retains color-draining health.
+- Both JavaScript scripts pass syntax checks and ZIP integrity verified; browser layout and live deployment not verified.
+
 ## v1.88 — Rainbow fusion, shield-only taunt, Pure health fill
 
 - Pure fusion allows Rainbow to substitute for any missing color while requiring matching shapes, evolution tiers and all non-Rainbow colors. CPU and Auto recognize wildcard opportunities.
