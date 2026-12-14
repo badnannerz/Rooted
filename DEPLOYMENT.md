@@ -1,6 +1,6 @@
 # Deployment
 
-The v1.69 base `rooted.zip` supplies the game and audio. `build184.py` calls the prior validated release chain, then adds Formation Lab hold-to-toggle taunt shields and grey outlines. Every new build asserts its expected HTML SHA-256; the v1.84 output matches the tested standalone ZIP assets.
+The v1.69 base `rooted.zip` supplies the game and audio. `build185.py` calls the prior validated release chain, then applies progressive secondary color recruitment rarity. Every new build asserts its expected HTML SHA-256; the v1.85 output matches the tested standalone ZIP assets.
 
 ## Cloudflare Workers Builds
 
@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build184.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build184.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build185.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build185.py dist rooted.zip`.
 
 ## Release workflow
 

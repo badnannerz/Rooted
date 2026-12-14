@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v1.85 — Progressive secondary color rarity
+
+- Secondary odds among ordinary primary/secondary rolls: 0/5/10/20/30/40% at shop tiers 1–6. With the unchanged 15% support share at tiers 3–6, base secondary odds per fresh slot are 0/5/8.5/17/25.5/34% before rare Rainbow replacement.
+- Removed guaranteed secondary recruits. Independent fresh-slot color rolls; held stock preserved. Special-color and Gold event probabilities unchanged; rare replacement now selects uniformly from fresh slots.
+- Applies to all combat sizes and updates in-game help and economy reference. No combat coefficient changes.
+- Validated JavaScript syntax, 1.2 million base color rolls and 180,000 shop refreshes. Browser and live deployment not verified.
+
 ## v1.84 — Formation Lab taunt toggle
 
 - Hold a recruit for at least 500 ms and release to toggle its real taunt shield. Tap still cycles evolution; Shift+Enter or Shift+Space is a keyboard alternative.
