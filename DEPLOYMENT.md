@@ -1,19 +1,25 @@
 # Deployment
 
-## First import
-
-Extract ROOTED v1.69 and upload the four original files to the repository root on `main`: `index.html`, `formations-theme.mp3`, `blade-step-theme.mp3`, and `banana-blitz-theme.mp3`. Do not upload the ZIP in place of its contents. Keep filenames unchanged. Initial import is pending.
+The full release is stored as `rooted.zip` at the repository root. The archive contains the playable index.html and music files. No manual extraction is needed for Git-based deployments.
 
 ## Cloudflare Pages
 
-Create a Pages project using Git integration and authorize the `badnannerz/Rooted` repository. Select `main` as production branch, no framework preset, build command `exit 0`, and build output directory `.` (repository root). Deploy after the game files are imported. Enable branch previews for `development` if desired.
+Create a Pages project using Git integration and authorize `badnannerz/Rooted`. Use:
+
+- Production branch: `main`
+- Framework preset: None
+- Build command: `python3 -m zipfile -e rooted.zip dist`
+- Build output directory: `dist`
+- Root directory: repository root (default)
+
+Enable development branch previews if desired. Verify the deployed game and music before announcing the site.
 
 ## Subsequent releases
 
 1. Bring `development` up to date with `main`.
-2. Make gameplay changes, update the in-game version, and validate the game.
-3. Update `CHANGELOG.md` with release notes and known limitations.
+2. Replace `rooted.zip` with the validated release archive; retain the stable filename.
+3. Update `CHANGELOG.md` and the in-game version.
 4. Open a pull request from `development` to `main`, review, and merge.
-5. Verify the Cloudflare production deployment and game functionality.
+5. Verify the Cloudflare production deployment.
 
-Keep the previous successful deployment available for rollback. The public repository contains browser-delivered code and assets; never commit credentials, API secrets, or private player data.
+Git history preserves prior versions. Keep previous successful deployments for rollback. Never commit credentials or private player data.

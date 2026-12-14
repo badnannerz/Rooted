@@ -1,12 +1,11 @@
 # ROOTED
 
-ROOTED Arcade.
+ROOTED Arcade. Current imported baseline: v1.69.
 
-## Release workflow
+- `rooted.zip`: complete playable release, including game and audio.
+- `main`: production release branch.
+- `development`: proposed changes and testing.
+- `CHANGELOG.md`: release history.
+- `DEPLOYMENT.md`: Cloudflare Pages setup and release instructions.
 
-- `main`: stable production releases.
-- `development`: gameplay changes and testing.
-- Merge tested changes into `main` to publish after Cloudflare Pages is connected.
-- Record each game version in `CHANGELOG.md`.
-
-Initial game import and hosting configuration are pending.
+The initial game archive is committed. Cloudflare deployment has not yet been verified.
