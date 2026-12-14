@@ -1,5 +1,15 @@
 # ROOTED release history
 
+## v1.72 — Two-army laboratory, power calibration and specialist tribes
+
+- Includes v1.71's new illustrated field guide, 281 validated recipes, navigation and 13-color codex.
+- Independently edit two hypothetical armies; run 1, 20 or 100 actual-engine battles, alternate starting sides, view win/draw counts and replay the first battle. No match state changes.
+- Blend prior army-power model with calibrated attack, health and retaliation estimates. In 300 held-out paired battles on final rules, predicted winner accuracy improved from 267/300 to 277/300; independent 180-battle random test tied the previous model at 170/180. Power is not win probability.
+- True same-color tribes receive tier-aware specialist rewards and increased native counter affinities. Hybrid and Rainbow substitutions retain base tribe rewards; the six native attack budgets are unchanged.
+- Matched seven-slot tribe vs alternating alliance benchmark (264 battles per tier): Normal 98 to 141 wins, mixed evolution 91 to 122, Gold/Platinum 84 to 133. More advanced mixed-color patterns remain formidable. Additional matched-structure comparison: five-slot evolved tribes won 101/264, seven-slot evolved ascending dual structures 168/264, pyramid structures 61/264. Matchup-dependent, not a universal tier list.
+- Tested all 281 recipes, 35 pages, landscape/portrait browser checks, team editing, battle replay, batch simulation, merge preview and match isolation. No runtime errors observed.
+- Visible release version v1.72; deployment script asserts the tested HTML hash and reproduces all standalone ZIP assets. Live deployment pending Cloudflare confirmation.
+
 ## v1.71 — Illustrated Formations field guide
 
 - Replace old scrolling Info with 12-section button navigation, persistent Home/Back/Close and match-independent overlay.
