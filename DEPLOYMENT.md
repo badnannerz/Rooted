@@ -1,18 +1,19 @@
 # Deployment
 
-The full release is stored as `rooted.zip` at the repository root. The archive contains the playable index.html and music files. No manual extraction is needed for Git-based deployments.
+ROOTED is packaged in `rooted.zip` at the repository root. Cloudflare Workers serves the extracted static HTML and audio assets.
 
-## Cloudflare Pages
+## Cloudflare Workers Builds
 
-Create a Pages project using Git integration and authorize `badnannerz/Rooted`. Use:
+Worker: `rooted`. Expected public URL: https://rooted.sjanke1108.workers.dev/ (live deployment not yet verified).
+
+Connect GitHub repository `badnannerz/Rooted` in the Worker Settings > Build section.
 
 - Production branch: `main`
-- Framework preset: None
-- Build command: `python3 -m zipfile -e rooted.zip dist`
-- Build output directory: `dist`
 - Root directory: repository root (default)
+- Build command: `python3 -m zipfile -e rooted.zip dist` (or leave blank to use the Wrangler custom build step)
+- Deploy command: `npx wrangler deploy`
 
-Enable development branch previews if desired. Verify the deployed game and music before announcing the site.
+The committed `wrangler.jsonc` identifies the existing Worker, extracts the release and validates that `dist/index.html` exists, and serves `dist` as static assets. No Worker script is required.
 
 ## Subsequent releases
 
@@ -20,6 +21,6 @@ Enable development branch previews if desired. Verify the deployed game and musi
 2. Replace `rooted.zip` with the validated release archive; retain the stable filename.
 3. Update `CHANGELOG.md` and the in-game version.
 4. Open a pull request from `development` to `main`, review, and merge.
-5. Verify the Cloudflare production deployment.
+5. Verify the Workers Builds result and test the public site and music.
 
 Git history preserves prior versions. Keep previous successful deployments for rollback. Never commit credentials or private player data.

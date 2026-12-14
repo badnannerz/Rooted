@@ -6,6 +6,7 @@ ROOTED Arcade. Current imported baseline: v1.69.
 - `main`: production release branch.
 - `development`: proposed changes and testing.
 - `CHANGELOG.md`: release history.
-- `DEPLOYMENT.md`: Cloudflare Pages setup and release instructions.
+- `DEPLOYMENT.md`: Cloudflare Workers setup and release instructions.
+- `wrangler.jsonc`: static assets deployment configuration.
 
-The initial game archive is committed. Cloudflare deployment has not yet been verified.
+Expected game URL: https://rooted.sjanke1108.workers.dev/ (live deployment not yet verified).
