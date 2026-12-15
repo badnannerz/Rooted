@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.40 — Offensive and defensive shapes
+
+- Pure and Speed: odd shapes receive 1.10× existing damage and 0.90× existing maximum HP; even shapes receive the inverse. Applied once after mode-specific shape scaling, shared by combat and power estimates. Attack timing, aggro, crafting and formation abilities unchanged. Classic unchanged.
+- 1,443 stat combinations checked and 576 before/after battle simulations in production and prototype. Controlled adjacent same-shape matchups favored the higher-corner even teams; not a comprehensive balance sweep. Live multiplayer and deployment unverified.
+
 ## v2.39 — Grand Ability attrition
 
 - Pure and Speed Grand Ability potency scales with the fraction of original members still alive, disabling below two. Revival restores the revived member's share. Starting formation stats and already-applied healing/armor remain intact; Classic unchanged.
