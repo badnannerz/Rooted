@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.19 — four-slot crafting benches, fusion confirmation, adaptive Pure AI and Build Paths; Pure Fives by default.
+ROOTED Arcade. Release v2.20 — Speed Formations timed elimination cabinet, free crafting and Fusion / Break station; regular Formations retained.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -41,6 +41,7 @@ ROOTED Arcade. Release v2.19 — four-slot crafting benches, fusion confirmation
 - `build217.py`, `source217.xz`: exact v2.17 release source, reconstructing embedded assets by content hash; previous build chain preserved.
 - `build218.py`, `coach218.js`, `style218.css`: adaptive recruitment, full-roster shop-to-army alchemy, persistent coaching preference and contextual build paths.
 - `build219.py`, `bench219.js`, `bench219.css`: four reserve slots in every army size, compact bench layout and manual fusion confirmation.
+- `build220.py`, `speed220.js`, `speed220.css`: separate Pure Speed Formations cabinet, timed CPU tournament and three-slot fusion/break station.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

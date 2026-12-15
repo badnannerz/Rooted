@@ -1,5 +1,13 @@
 # ROOTED release history
 
+## v2.20 — Speed Formations
+
+- Separate numberless arcade cabinet, default Fives and optional Threes. Eight-player offline CPU tournament, six timed tiers, one elimination per tier until the three-player finale. All survivors keep their recruits. No power threshold or gold economy.
+- Continuous conveyor adds one recruit every 1.15 game seconds, increasing from three visible slots to eight. Fives tier limits 22/24/26/28/30/32 seconds; Threes 16/18/20/22/24/26. Lock-in order grants 15/12/9/6/4/2/1/0% ATK and HP for the current tier; timeout grants zero. Highest power receives 5% opening armor. All contestants use the same seeded recruitment stream.
+- Four reserve slots, free shape/color/both merging and splitting. Normal even-corner recruits can split; Gold and Platinum cannot ordinarily split. Shape-based combat and estimated power scaling make easily crafted small shapes weaker, particularly evolved circles. Regular Formations retains its existing rules.
+- Separate three-slot Fusion / Break station. Three matching recruits evolve; Gold and Platinum may be reversed into three matching lower-tier recruits. Red + Yellow + Blue of the same shape and evolution combine into Brown; Brown breaks back into those primaries. Brown color/both splitting from the normal even-shape tool also produces three primaries. The tray never auto-fuses or fights; automatic board fusion remains optional.
+- Browser checks passed for cabinet entry, station controls, all 42 Brown shape/tier/mode round trips, ordinary split restrictions, evolution reversals, capacity, and live combat multipliers. Initial timer comparison covered 12 seeded CPU tournaments, 996 battles including tiebreakers, across three Fives timer profiles and one Threes profile. Initial tuning, not human playtest validation. Online Speed multiplayer is not implemented. Remote deployment unverified.
+
 ## v2.19 — Crafting bench and fusion confirmation
 
 - Pure and Classic now give every combat size four reserve crafting slots: Threes 7 total, Fives 9, Sevens 11. The bench is a compact second row beneath the deployed formation, with unified ordering and cross-boundary fusion. Reserves never participate in combat or appear in scouting snapshots.
