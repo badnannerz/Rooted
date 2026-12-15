@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.27 — Speed drag-and-drop
+
+- Drag recruits between conveyor, army/reserve and fusion station; occupied conveyor slots swap in Move mode. Merge mode combines the dragged ingredient into the target using Shape, Color or Both, including direct conveyor merges. Tap controls retained.
+- Touch and mouse pointer gestures; stable recruit IDs, host-validated atomic actions, expired or stale targets rejected. Practice changes remain isolated.
+- Browser tests passed for touch and mouse recruitment, merge, return, swap, station transfer, reset, live draft, duplicate/stale/locked action checks, and simulated two-browser guest recruitment and return. Live network transport and deployment not independently verified.
+
 ## v2.26 — Brown crafting and countdown
 
 - Speed-only ordinary Color/Both merges accept secondary + missing primary to produce Brown. Normal even-shape Brown color/both splits yield Red, Yellow and Blue; dedicated station color break works at all shapes and evolutions. No changes to regular Formations.
