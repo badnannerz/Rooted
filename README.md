@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production release: Classic and experimental Pure v1.95.
+ROOTED Arcade. Production release: Classic and experimental Pure v1.96.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -28,6 +28,7 @@ ROOTED Arcade. Production release: Classic and experimental Pure v1.95.
 - `build193.py`, `pure193.js`: Classic-style live Pure Formation Lab editor.
 - `build194.py`: Pure secondary-color parity and normalized tribe strike budgets.
 - `build195.py`, `pure195.js`: Pure three-recruit primary and shape matchup calibration.
+- `build196.py`, `pure196.js`: three-recruit secondary parity by evolution tier.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

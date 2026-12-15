@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v1.96 — Pure three-recruit secondary parity
+
+- Pure 3v3 only: Purple direct/splash multipliers 87.5% Normal, 93.5% Gold, 103.5% Platinum. Retaliation, Green, Orange and neutral secondary affinities unchanged. Power estimates and Field Guide updated.
+- Independent 4,320 battles per version: Purple over Orange 50.4%, Purple over Green 52.2%, Orange over Green 49.3%. Primary triangle reproduced exactly on the prior suite; shape directional rates 65.7/67.6/68.3/70.1%, diagonals 48.1/45.9%. All twelve larger-army seeded snapshots unchanged; Classic engine version-only. Syntax and ZIP integrity pass. Live deployment not verified.
+
 ## v1.95 — Pure three-recruit color triangle and shape counter square
 
 - Applies only when both armies start with three deployed recruits. Primary color matchup calibration targets 67/33; shape counter cycle Alternating → Down ladder → Same shape → Up ladder → Alternating, with opposite pairs near even. Opening shape class persists through casualties; regular and odd/even ladders qualify. Existing formation bonuses remain.
