@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.44 — Pure Trim/Add and typed opponent-aware CPU planning.
+ROOTED Arcade. Release v2.48 — shape-only Formation Lab matchup browser.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -62,6 +62,6 @@ ROOTED Arcade. Release v2.44 — Pure Trim/Add and typed opponent-aware CPU plan
 
 Play: https://rooted.sjanke1108.workers.dev/
 
-### Experimental Duality (v2.46)
+### Experimental Duality (v2.48)
 
-`python3 build246.py duality-dist rooted.zip` builds the optional standalone Duality experiment. The production Cloudflare build remains v2.44; standard Pure and Speed are not replaced. Flip costs one gold and changes the army, reserves, held recruit, shop and future offerings together. Trim and Add also cost 1 gold each and preserve stance. Both players should use the same experimental build; network interoperability is unverified.
+`python3 build248.py duality-dist rooted.zip --duality` builds the optional standalone Duality experiment. The production Cloudflare build is v2.48 standard Pure; standard Pure and Speed are not replaced. Flip costs one gold and changes the army, reserves, held recruit, shop and future offerings together. Trim and Add also cost 1 gold each and preserve stance. Both players should use the same experimental build; network interoperability is unverified.

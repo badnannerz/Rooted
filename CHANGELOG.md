@@ -1,5 +1,15 @@
 # ROOTED release history
 
+## v2.48 — Shape-only Formation Lab Matchups
+
+- Pure and experimental Duality: new Matchups tab with shape-only formation previews, 3–7-shape selector, ±5–50% estimated-power filter against the other team, closest-power/typed-counter/variety sorting, pagination and one-tap loading of the selected team.
+- Candidate pools use the actual power estimator, with legal shapes, color patterns and evolution levels; Duality includes both stances. Typed counter sorting is heuristic, not a simulated win-rate guarantee.
+- Node VM tests loaded both actual Pure engines and verified all five size pools, power filtering, sorting, preview markup, pagination, selected-team loading and original Bolt art. Browser navigation blocked by environment policy; visual/mobile and live network testing not independently verified.
+
+## v2.47 — Experimental Duality Bolt art
+
+- Restore the original flat-top seven-corner Lightning Bolt, leaving its defensive Heptagon and Star/Decagon unchanged.
+
 ## v2.46 — Experimental Duality: Flip plus Trim/Add
 
 - Restore one-gold Trim and Add alongside global Flip in the standalone experiment. Shape adjustment preserves stance, color, evolution and equipment, with normal fusion confirmation. Both CPU planners evaluate all three actions. 4,537 logic checks and browser control tests passed. Production remains v2.44; live multiplayer unverified.
