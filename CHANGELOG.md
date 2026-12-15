@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.93 — Live Pure Formation Lab layout
+
+- Sticky two-team comparison with responsive portrait/landscape layout, live shapes, full army names and power, independent size and copy controls.
+- Classic-style Shapes, Colors, Recruits and Battle tabs; immediate shape/color selector updates, reverse and inverted pyramids, selected-slot editing. Pure atlas, evolution, taunt and replay retained.
+- In-memory Chromium checks in 390×844 and 792×360 viewports: shape, color, evolution, sticky preview and single battle passed without page errors. ZIP integrity and source hashes verified. Live deployment not verified.
+
 ## v1.92 — Dedicated Pure Formation Lab
 
 - Pure setup now has a direct Formation Lab button. Two independent editable armies (3–7 shapes), complete names, power, shape/color pattern controls, individual edits, evolution taps, long-press shield taunt and bidirectional copying.
