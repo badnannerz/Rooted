@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.07 — Pure composite-only splits
+
+- Split costs a flat 1g; Normal composites with even corner counts divide into equal shapes and the two recipe ingredients. Red, Blue, Yellow, White, Black, Brown, Rainbow and evolved recruits cannot split. Shared resale credit and single shield preserved. Shape and Color selectors are now exclusive to Merge. No popup or duplicate touch action.
+- 1,092 eligibility checks plus portrait and landscape Chromium touch tests passed. Classic unchanged except release label; combat balance unchanged. ZIP integrity and JavaScript syntax checked. Live deployment not verified.
+
 ## v2.06 — Pure touch-friendly split controls
 
 - Pure shares Shape and Color selectors between Merge and Split. Tap a highlighted Normal recruit once to split exactly the selected attributes. No split popup; native click handler avoids pointer-release/click duplication. Costs and eligibility shown by selected scope; evolved splitting still prohibited, merging unchanged.

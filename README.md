@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production release: Classic and experimental Pure v2.06.
+ROOTED Arcade. Production release: Classic and experimental Pure v2.07.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -33,6 +33,7 @@ ROOTED Arcade. Production release: Classic and experimental Pure v2.06.
 - `build200.py`, `pure200.js`: Pure income caps, irreversible evolution and support balance.
 - `build205.py`, `patch205.json`: Pure support specialization and Spectral tuning.
 - `build206.py`: touch-friendly Pure split controls.
+- `build207.py`: Pure composite-only splits.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
