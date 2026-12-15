@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.08 — Unified Pure army-size balance
+
+- Apply Threes calibration across Pure: shape counters, primary and Purple adjustments, temporary opening armor, no Chromatic Alliance, Spectral link and adjacent buffs at 60% and 55%, Rainbow Prismatic multipliers 1/2.5/5. Existing Mythic recipes preserved. Pyramids and custom shapes have no new directional counter; smaller armies still qualify for all non-formation rules. Tier income caps 6/7/8/9/10/12 verified across Pure.
+- 279 targeted checks across one to seven recruits; ZIP verified. Classic unchanged except version label. Larger army win-rate calibration is not guaranteed by shared coefficients; live deployment unverified.
+
 ## v2.07 — Pure composite-only splits
 
 - Split costs a flat 1g; Normal composites with even corner counts divide into equal shapes and the two recipe ingredients. Red, Blue, Yellow, White, Black, Brown, Rainbow and evolved recruits cannot split. Shared resale credit and single shield preserved. Shape and Color selectors are now exclusive to Merge. No popup or duplicate touch action.
