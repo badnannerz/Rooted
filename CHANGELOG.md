@@ -1,5 +1,13 @@
 # ROOTED release history
 
+## v2.09 — Pure shape progression and formation cohesion
+
+- Fix inverted pyramids in Formation Lab and combat, with the same pyramid reward and central commander as upright pyramids.
+- Gold and Platinum damage and HP scale with corners; Circle retains faster initiative but is weakest overall in matched-color shape tests. Opening armor reduced to 12%/22% HP per additional corner. White vampirism uses a shallower shape curve.
+- Complete recognized shape patterns gain 10/12/15% average intrinsic ATK and HP cohesion based on lowest evolution tier, plus 8% direct/splash damage against irregular armies of at least three recruits.
+- Brown, Umbral and Spectral receive a shallow 0–10% high-corner support gradient; Spectral-specific reductions preserved.
+- Exact tested preview promoted without further balance changes. Release ZIP matches preview contents byte-for-byte; JavaScript syntax and ZIP integrity checked. Classic unchanged except version label. Live deployment unverified.
+
 ## v2.08 — Unified Pure army-size balance
 
 - Apply Threes calibration across Pure: shape counters, primary and Purple adjustments, temporary opening armor, no Chromatic Alliance, Spectral link and adjacent buffs at 60% and 55%, Rainbow Prismatic multipliers 1/2.5/5. Existing Mythic recipes preserved. Pyramids and custom shapes have no new directional counter; smaller armies still qualify for all non-formation rules. Tier income caps 6/7/8/9/10/12 verified across Pure.
