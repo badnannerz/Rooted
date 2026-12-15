@@ -1,5 +1,16 @@
 # ROOTED release history
 
+## v2.42 — Physical and magical combat
+
+- Pure and Speed: odd shapes alternate physical and magic penetration; even shapes alternate magic resistance and physical armor. Damage uses 100/(100+effective resistance), before temporary shield absorption. Physical/magic applies to direct, collateral and retaliation damage. White/Spectral magic, Black/Umbral physical, Astral mixed, Brown adapts to nearby living non-Brown allies. Existing color effects retained.
+- Selected resistance 16/28/40 and penetration 12/22/32%; color specialization adds 6/10/14 resistance and 5/8/10% penetration. Shield and resistance are separate. Power estimates account for resistance and penetration; guide and recruit labels updated.
+- Compared three profiles in 1,152 seeded battles; 192 matched damage-type counter tests; final 444 combat simulations with 51,335 assertions. Shape effect rendering checks passed. Controlled results are not a full tournament balance certification. Classic mechanics unchanged. Live multiplayer and remote deployment unverified.
+
+## v2.41 — Inherent shape abilities
+
+- Circle rush, Moon ally shields, Triangle personal and adjacent attack, Square innate taunt and HP, Pentagon extra hits, Hexagon ally vampirism, Bolt chain lightning, Octagon personal mitigation, Ninja Star outward ricochet, Star retaliation protection. Normal/Gold/Platinum progression. Positional 100/50 or 75/75 coverage and living-source auras.
+- Lightning Bolt replaces Heptagon in Pure as well as Speed; Classic retains Heptagon. Distinct combat graphics for all ten effects in regular battles and Speed replays.
+
 ## v2.40 — Offensive and defensive shapes
 
 - Pure and Speed: odd shapes receive 1.10× existing damage and 0.90× existing maximum HP; even shapes receive the inverse. Applied once after mode-specific shape scaling, shared by combat and power estimates. Attack timing, aggro, crafting and formation abilities unchanged. Classic unchanged.

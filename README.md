@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.40 — offensive odd shapes and defensive even shapes in Pure and Speed.
+ROOTED Arcade. Release v2.42 — shape abilities, physical/magic resistance and color specialization in Pure and Speed.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -53,6 +53,8 @@ ROOTED Arcade. Release v2.40 — offensive odd shapes and defensive even shapes 
 - `build238.py`: revised shape art, alternating and same-shape identities, wide formations and compact Grand Ability tooltip; supports `--prototype` for experimental Pure.
 - `build239.py`: surviving-member Grand Ability scaling; `--prototype` builds experimental ten-shape Pure.
 - `build240.py`: shape parity damage/HP tradeoff; `--prototype` builds experimental ten-shape Pure.
+- `build241.py`, `fx241.js`, `fx241.css`: shape abilities and combat effects.
+- `build242.py`: typed damage, resistance, penetration and color specialization; `--prototype` for ten-shape Pure.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
