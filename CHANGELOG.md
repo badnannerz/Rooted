@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.43 — Unified ten-shape Pure
+
+- Promote the complete v2.42 ten-shape Pure prototype into production. Retain Speed Formations, unique shape abilities/evolutions/graphics, typed damage, penetration/resistance, color specialization, shape parity, skip-three formations and Grand Ability attrition. Classic retains its existing rules.
+- Remove the prototype label and update the Pure guide version. Browser tests passed: 240 seeded combat simulations, 28,000 assertions, all ten combat visual effects, 30,000 shop rolls, crafting and Lab shape selection. Live multiplayer and remote deployment remain unverified.
+
 ## v2.42 — Physical and magical combat
 
 - Pure and Speed: odd shapes alternate physical and magic penetration; even shapes alternate magic resistance and physical armor. Damage uses 100/(100+effective resistance), before temporary shield absorption. Physical/magic applies to direct, collateral and retaliation damage. White/Spectral magic, Black/Umbral physical, Astral mixed, Brown adapts to nearby living non-Brown allies. Existing color effects retained.

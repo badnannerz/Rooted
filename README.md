@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.42 — shape abilities, physical/magic resistance and color specialization in Pure and Speed.
+ROOTED Arcade. Release v2.43 — unified ten-shape Pure and Speed Formations.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -49,12 +49,13 @@ ROOTED Arcade. Release v2.42 — shape abilities, physical/magic resistance and 
 - `build227.py`, `drag227.js`, `drag227.css`: Speed conveyor, army and station drag controls.
 - `build228.py` through `build236.py`: formation feedback, arrangement tools, automatic evolution, Moon art and extended Speed shape set.
 - `build237.py`: cumulative Speed shape pool, 3/5/7/9/10/10.
-- `build_pure10.py`: experimental separate Pure ten-shape build; not deployed by the production build command.
+- `build_pure10.py`: historical Pure ten-shape prototype; now included in the production build through build243.py.
 - `build238.py`: revised shape art, alternating and same-shape identities, wide formations and compact Grand Ability tooltip; supports `--prototype` for experimental Pure.
 - `build239.py`: surviving-member Grand Ability scaling; `--prototype` builds experimental ten-shape Pure.
 - `build240.py`: shape parity damage/HP tradeoff; `--prototype` builds experimental ten-shape Pure.
 - `build241.py`, `fx241.js`, `fx241.css`: shape abilities and combat effects.
 - `build242.py`: typed damage, resistance, penetration and color specialization; `--prototype` for ten-shape Pure.
+- `build243.py`: promote ten-shape Pure to the standard release, retaining the v2.42 combat systems.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
