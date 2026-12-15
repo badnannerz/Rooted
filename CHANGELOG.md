@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v1.97 — Pure 3v3 first-attack armor
+
+- Gold recruits gain 22% max HP per extra corner beyond Circle in separate temporary opening armor; Platinum gains 35.2%. Protects against the first incoming enemy action including repeated strikes and splash, excluding piercing damage. Expires after that action, the recruit's first action, or opening cycle; never refreshes. Cyan dashed outline and guide, Lab starting stats and power estimate updated. Power gives 35% credit for the temporary pool.
+- Primary and shape matchup coefficients recalibrated. Final Circle suite (2,592 battles): Normal 44.0%, Gold 53.5%, Platinum 55.6%. Final 9,216 matchup battles: primary 68.8/65.6/68.8%, secondary 53.9/47.9/47.9%, shape cycle 71.0/69.3/68.9/64.4%, diagonals 53.0/50.6%. Comparable aggregate targets, not every matchup. Twelve seeded larger-army snapshots identical to v1.96; Classic unchanged except version. Both scripts syntax checked, full ZIP integrity verified. Live deployment not verified.
+
 ## v1.96 — Pure three-recruit secondary parity
 
 - Pure 3v3 only: Purple direct/splash multipliers 87.5% Normal, 93.5% Gold, 103.5% Platinum. Retaliation, Green, Orange and neutral secondary affinities unchanged. Power estimates and Field Guide updated.
