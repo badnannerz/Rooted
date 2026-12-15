@@ -1,6 +1,6 @@
 # Deployment
 
-The historical v1.69 base `rooted.zip` and all prior build scripts remain intact. v2.17 uses `build217.py` and `source217.xz`: the compressed source template contains the exact tested release source, with embedded assets referenced by SHA-256. The builder reuses matching assets from the base archive, or reconstructs v2.12 using the historical build chain in a temporary directory if needed. All five v2.17 output files must match their known SHA-256 hashes. v2.18 uses `build218.py` to append the tested source and styles (`coach218.js`, `style218.css`) and verifies the resulting HTML hash. v2.19 uses `build219.py`, `bench219.js` and `bench219.css` to apply the verified crafting-bench and fusion-confirmation update. v2.20 uses `build220.py`, `speed220.js` and `speed220.css` for the separate Speed Formations cabinet and opt-in Pure combat multipliers. The four remaining release assets are unchanged.
+The historical v1.69 base `rooted.zip` and all prior build scripts remain intact. v2.17 uses `build217.py` and `source217.xz`: the compressed source template contains the exact tested release source, with embedded assets referenced by SHA-256. The builder reuses matching assets from the base archive, or reconstructs v2.12 using the historical build chain in a temporary directory if needed. All five v2.17 output files must match their known SHA-256 hashes. v2.18 uses `build218.py` to append the tested source and styles (`coach218.js`, `style218.css`) and verifies the resulting HTML hash. v2.19 uses `build219.py`, `bench219.js` and `bench219.css` to apply the verified crafting-bench and fusion-confirmation update. v2.20 uses `build220.py`, `speed220.js` and `speed220.css` for the separate Speed Formations cabinet and opt-in Pure combat multipliers. v2.21 uses `build221.py` to consolidate the Scripture cabinets in both embedded scripts and checks the resulting HTML hash. The four remaining release assets are unchanged.
 
 ## Cloudflare Workers Builds
 
@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build220.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build220.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build221.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build221.py dist rooted.zip`.
 
 ## Release workflow
 

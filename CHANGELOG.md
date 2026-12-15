@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.21 — Consolidated Scripture Arcade
+
+- Keep only the bottom-left Scripture cabinet at (5,10). It opens the full Scripture Arcade menu, with learning, reviews, sequencing, chapter mastery, whole-book trials and Psalms access. Remove the four redundant cabinets; the arcade keeper and all five other game cabinets remain.
+- Browser checks confirmed exactly six game cabinets, walkability of the four removed tiles, and the Scripture menu on initial entry and reentry. No study progress or combat rules changed. Remote deployment unverified.
+
 ## v2.20 — Speed Formations
 
 - Separate numberless arcade cabinet, default Fives and optional Threes. Eight-player offline CPU tournament, six timed tiers, one elimination per tier until the three-player finale. All survivors keep their recruits. No power threshold or gold economy.
