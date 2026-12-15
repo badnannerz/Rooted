@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.38 — Shape identities and wide formations
+
+- Moon crescent and Ninja Star reference-inspired art; Speed uses seven-corner Lightning Bolt, while Pure retains Heptagon. Octagon replaces the previous eight-corner Bolt. Experimental Pure retains ten shapes.
+- Skip-three (step four) ladders and pyramids, including evolved formation cohesion tuning. Skip-four excluded. Tested 144 Speed and 144 experimental Pure red-team matchups against same-shape comparators; results indicate strong wide formations, not comprehensive balance certification.
+- New same-shape specialties and alternating-pair identities for the extended shapes. Compact Grand Ability dialog.
+- Browser checks passed for shape art references, formation recognition, Lab controls, and ability dialog. Live multiplayer and remote deployment not independently verified.
+
 ## v2.37 — Shape tier progression
 
 - Speed shape pool now unlocks corners 1–3, 4–5, 6–7, 8–9, 10 at tiers 1–5 respectively; Tier 6 retains all ten with adjusted odds. Crafting remains unrestricted by tier. 60,000 seeded roll checks passed.
