@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.17 — dominant-color Grand Formations, balanced support coverage and Arena scouting; Pure Fives by default.
+ROOTED Arcade. Release v2.18 — adaptive Pure AI, full-roster shop alchemy, optional coach and Build Paths; Pure Fives by default.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -39,6 +39,7 @@ ROOTED Arcade. Release v2.17 — dominant-color Grand Formations, balanced suppo
 - `build211.py`, `patch211.json`: Pure alchemy, rarity and support timing.
 - `build212.py`, `patch212.json`: wide formations, reversal and Pure Fives defaults.
 - `build217.py`, `source217.xz`: exact v2.17 release source, reconstructing embedded assets by content hash; previous build chain preserved.
+- `build218.py`, `coach218.js`, `style218.css`: adaptive recruitment, full-roster shop-to-army alchemy, persistent coaching preference and contextual build paths.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

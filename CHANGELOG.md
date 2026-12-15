@@ -1,5 +1,13 @@
 # ROOTED release history
 
+## v2.18 — Adaptive Pure AI and Build Paths
+
+- Pure Normal/Hard arena AI and CPU Auto retain the established early recruitment planner. From round 7, a crowded army considers short multi-action plans for upgrades, evolution and rebuilding, including temporary formation disruption. The search uses current resources and previous opponent builds rather than hidden future shop rolls. Low health makes the search more conservative.
+- Shop-to-army merges work at seven occupied slots, using the normal valid recipe and evolution rules and costing the shop recruit purchase plus the selected merge attributes. Select an army and shop recruit in Merge mode, or drag the shop recruit onto the occupied army slot in Merge mode. Ordinary standalone recruitment and splitting still require capacity.
+- Persistent Coach ON/OFF in Formations setup and during recruitment. Disabling coaching hides unsolicited advice and recruit highlights without removing formation information.
+- Pure Build Paths opens an optional contextual panel with affordable next actions, matching-copy evolution targets, and reachable formation suggestions using owned units, shop stock, held units, round and tier. Estimated power is not a win probability.
+- Browser smoke tests for Pure and Classic passed. A controlled 20-round recruitment comparison (four seeds per army size, Normal difficulty, no battle losses) produced mean final power 862 → 1126 (Threes), 1190 → 1286 (Fives), 912 → 1149 (Sevens). This is an economy/heuristic comparison, not an arena win-rate test. No combat balance changes. Live multiplayer and remote deployment remain separately unverified.
+
 ## v2.17 — Arena scouting and dominant-color Grand Formations
 
 - Includes the v2.14 support coverage changes: outside supports reach the nearest teammate at 100% and the next at 50%; interior supports reach each adjacent teammate at 75%.
