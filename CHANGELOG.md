@@ -1,5 +1,19 @@
 # ROOTED release history
 
+## v2.26 — Brown crafting and countdown
+
+- Speed-only ordinary Color/Both merges accept secondary + missing primary to produce Brown. Normal even-shape Brown color/both splits yield Red, Yellow and Blue; dedicated station color break works at all shapes and evolutions. No changes to regular Formations.
+- After every practice phase, show 3, 2, 1, GO! with the restored army and initial conveyor visible.
+- Browser checks: 29 Brown recipe assertions, solo practice isolation and next-tier army retention, simulated two-browser practice ready gate and real guest draft after reset. Live transport and remote deployment not independently verified.
+
+## v2.25 — Practice before every tier
+
+- Twenty-second local mock drafting with the upcoming conveyor and a temporary copy of the army and station; no actual resources, scores or lock-in bonuses change. Ready skips practice, requiring both humans online or timeout. Reset before countdown. Includes first tier.
+
+## v2.24 — Shape-first drafting
+
+- Large conveyor and deployed army, four reserve slots and three fusion slots side by side. Remove draft roster and explanatory text; compact controls. Portrait and landscape browser layout checks.
+
 ## v2.23 — Speed Formations pacing and friend tournaments
 
 - Default initial tier duration 60 seconds, selectable 20/40/60 seconds; each subsequent tier adds five seconds. Five-second stationary preview and GO at each tier. Conveyor moves continuously, with Slow (half original speed) and Fast (original speed) settings.
