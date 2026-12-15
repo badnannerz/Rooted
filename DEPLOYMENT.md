@@ -1,6 +1,6 @@
 # Deployment
 
-The v1.69 base `rooted.zip` supplies the game and audio. `build209.py` calls the prior validated release chain, then refines Pure three-recruit secondary parity; Classic mechanics remain unchanged. Every new build asserts its expected HTML SHA-256; the Unified v2.09 entry and legacy Pure redirect match the tested standalone ZIP assets.
+The v1.69 base `rooted.zip` supplies the game and audio. `build211.py` calls the prior validated release chain, then refines Pure three-recruit secondary parity; Classic mechanics remain unchanged. Every new build asserts its expected HTML SHA-256; the Unified v2.11 entry and legacy Pure redirect match the tested standalone ZIP assets.
 
 ## Cloudflare Workers Builds
 
@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build209.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build209.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build211.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build211.py dist rooted.zip`.
 
 ## Release workflow
 

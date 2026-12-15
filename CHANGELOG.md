@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.11 — Pure alchemy, rarity and support timing
+
+- Includes v2.10: Brown-family adjacent ATK/armor support is spread over seven evenly timed pulses per cycle; ordinary White has additional small-shape guard; Prismatic amplification is 1/1.8/2.75. Black and formation cohesion unchanged.
+- Brown can be made from Red + Green, Blue + Orange or Yellow + Purple; its 1g split chooses one complementary recipe uniformly via game RNG. White and Black can split into two half-corner units of their own color. Normal and even-corner restrictions retained; primary and Rainbow splits prohibited.
+- Spectral is the rarest natural color where available. Rainbow refresh odds now 2.5/4/6% at shop tiers 4/5/6. Updated alchemy previews and rules.
+- Exact tested preview promoted. 13,876 engine checks, 12,000 Brown splits, 240,000 shop refreshes in validation; support balance tested in v2.10. Release rebuilt from v2.09 with matching SHA-256; JS syntax and ZIP checks passed. Classic unchanged except version label. Live deployment and multiplayer unverified.
+
 ## v2.09 — Pure shape progression and formation cohesion
 
 - Fix inverted pyramids in Formation Lab and combat, with the same pyramid reward and central commander as upright pyramids.
