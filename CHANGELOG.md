@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.23 — Speed Formations pacing and friend tournaments
+
+- Default initial tier duration 60 seconds, selectable 20/40/60 seconds; each subsequent tier adds five seconds. Five-second stationary preview and GO at each tier. Conveyor moves continuously, with Slow (half original speed) and Fast (original speed) settings.
+- Pure-style palette and controls, clearer lock-in button, individual battle results after each tier. No automatic continuation.
+- Two humans plus six CPUs use the existing Friend World transport. Host sets shared timers and conveyor speed, validates guest actions, and synchronizes results. Both humans must continue before the next tier.
+- Browser tests passed for countdown, preview, conveyor motion, all timer presets, results and continuation. Two-browser message-bridge tests passed for handshake, guest recruitment, results and ready gate. Live WebRTC transport could not be established in the test environment; actual two-device connections and remote deployment remain unverified.
+
 ## v2.22 — Speed cabinet interaction fix
 
 - Rebind the A / Interact button to the current interaction dispatcher rather than the pre-Speed captured function. Give Speed Formations its own action ID so it cannot fall through to Scripture's generic arcade action.

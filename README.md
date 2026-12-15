@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.22 — Speed Formations cabinet interaction fix; consolidated Scripture Arcade.
+ROOTED Arcade. Release v2.23 — paced Speed Formations, moving conveyor, configurable timers and two-player Friend World protocol.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -44,6 +44,7 @@ ROOTED Arcade. Release v2.22 — Speed Formations cabinet interaction fix; conso
 - `build220.py`, `speed220.js`, `speed220.css`: separate Pure Speed Formations cabinet, timed CPU tournament and three-slot fusion/break station.
 - `build221.py`: consolidate Scripture Arcade into the original bottom-left cabinet.
 - `build222.py`: route the mobile interaction button through the latest cabinet dispatcher and give Speed its own action ID.
+- `build223.py`, `speed223.js`, `speed223.css`: Speed Formations pacing, moving conveyor, ready gate, and two-player protocol.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
