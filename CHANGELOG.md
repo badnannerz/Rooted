@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.37 — Shape tier progression
+
+- Speed shape pool now unlocks corners 1–3, 4–5, 6–7, 8–9, 10 at tiers 1–5 respectively; Tier 6 retains all ten with adjusted odds. Crafting remains unrestricted by tier. 60,000 seeded roll checks passed.
+- Separate experimental Pure ten-shape builder retains the ordinary economy, extends shop pools and crafting, attack timing, aggro, HP/damage, and Lab shape choices. Browser checks passed for 30,000 shop rolls, 117 shape/color/evolution stat combinations, merge/split, formation detection, combat, and Lab selection. Prototype is not production Pure; no broad balance or live multiplayer certification.
+
 ## v2.36 — Three-point Ninja Star
 
 - Ninja Star uses a three-point starburst with six recessed vertices, for nine distinct corners. Flat-top Lightning Bolt retains eight corners; Star retains ten. Geometry and browser rendering checked.
