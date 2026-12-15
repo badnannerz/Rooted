@@ -1,0 +1,28 @@
+.f86 .p219-army{display:flex;flex-direction:column;min-height:0;gap:3px}
+.f86 .p219-army>.f86party:first-child{flex:1;min-height:34px}
+.f86 .p219-bench-label{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:10px;line-height:1.1;opacity:.9;min-height:13px;padding:0 4px}
+.f86 .p219-bench-label small{font-size:9px;white-space:nowrap}
+.f86 .p219-bench{grid-template-columns:repeat(4,minmax(0,1fr));flex:none;width:min(100%,330px);align-self:center;height:clamp(32px,6.2dvh,53px);padding:2px;gap:3px}
+.f86 .p219-bench>.f183boundary{box-shadow:none}
+.f86 .p219-bench .f86tile svg{width:min(62%,38px);max-height:76%}
+.f86 .p219-bench .f86tile b,.f86 .p219-bench .f86tile small{font-size:8px}
+.f86 .p219-fuse{font-size:10px;padding:2px 5px;min-height:18px;color:#ffe19a;white-space:nowrap}
+.p219-fusion-line{padding:7px 0;border-bottom:1px solid #8885;text-align:center}
+.p219-fusion-line>div{display:flex;align-items:center;justify-content:center;gap:7px}.p219-fusion-line svg{width:39px;height:39px}
+.p219-choice{display:flex;gap:8px}.p219-choice button{flex:1}
+/* Keep both rows visible without covering the existing controls on short screens. */
+@media(max-height:520px) and (min-width:560px){
+ .f86.f91board:has(.p219-army){grid-template-rows:36px minmax(40px,1fr) 25px 24px 28px minmax(81px,1.3fr) minmax(26px,auto) 27px!important;overflow-y:auto;overflow-x:hidden}
+ .f86 .f132armytitle.f189title{display:flex;flex-wrap:nowrap;gap:5px;align-items:center;text-align:left}
+ .f86 .f132armytitle.f189title>strong{flex:1;min-width:0;width:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+ .f86 .f132armytitle.f189title>[data-command=reversearmy]{min-height:22px!important;padding:2px 5px!important}
+ .f86 .f132armytitle.f189title>.f134controls{flex-wrap:nowrap}
+ .f86 .p219-bench{height:28px;max-width:280px}
+ .f86 .p219-army>.f86party:first-child{min-height:34px}
+ .f86 .p219-bench-label{min-height:10px;font-size:9px}
+ .f86 .f99strip{grid-template-rows:auto;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;align-items:center;gap:4px}
+ .f86 .f99strip .f99hint{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .f86 .f99strip .p218-tools{display:flex;gap:3px;white-space:nowrap}
+ .f86 .p219-bench .f86tile svg{max-height:65%;width:min(70%,28px)}
+ .f86 .f86overlay{position:fixed;inset:0;z-index:1100}
+}

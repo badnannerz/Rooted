@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.19 — Crafting bench and fusion confirmation
+
+- Pure and Classic now give every combat size four reserve crafting slots: Threes 7 total, Fives 9, Sevens 11. The bench is a compact second row beneath the deployed formation, with unified ordering and cross-boundary fusion. Reserves never participate in combat or appear in scouting snapshots.
+- Compatible triples are detected automatically, but manual players confirm before evolving. Keep separate leaves the recruits untouched and a Fusion ready button permits later confirmation. The host validates the current board signature. CPU opponents and CPU Auto retain automatic fusion.
+- Purchases, held purchases, splits, AI recruitment, shop-to-army alchemy, and Build Paths account for the expanded capacity. Order optimization uses bounded safe insertion search for inventories larger than seven.
+- Browser checks covered all sizes in both rulesets, confirmation/decline, CPU fusion, maximum capacity, bench-only and cross-boundary behavior, split capacity, full-roster alchemy, deployed-only combat, and compact landscape layout. No combat stat or Grand Ability balance changes. Live two-device multiplayer and remote deployment are unverified.
+
 ## v2.18 — Adaptive Pure AI and Build Paths
 
 - Pure Normal/Hard arena AI and CPU Auto retain the established early recruitment planner. From round 7, a crowded army considers short multi-action plans for upgrades, evolution and rebuilding, including temporary formation disruption. The search uses current resources and previous opponent builds rather than hidden future shop rolls. Low health makes the search more conservative.
