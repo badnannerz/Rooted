@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.21 — consolidated Scripture cabinet, Speed Formations timed elimination and regular Formations.
+ROOTED Arcade. Release v2.22 — Speed Formations cabinet interaction fix; consolidated Scripture Arcade.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -43,6 +43,7 @@ ROOTED Arcade. Release v2.21 — consolidated Scripture cabinet, Speed Formation
 - `build219.py`, `bench219.js`, `bench219.css`: four reserve slots in every army size, compact bench layout and manual fusion confirmation.
 - `build220.py`, `speed220.js`, `speed220.css`: separate Pure Speed Formations cabinet, timed CPU tournament and three-slot fusion/break station.
 - `build221.py`: consolidate Scripture Arcade into the original bottom-left cabinet.
+- `build222.py`: route the mobile interaction button through the latest cabinet dispatcher and give Speed its own action ID.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

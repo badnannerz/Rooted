@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.22 — Speed cabinet interaction fix
+
+- Rebind the A / Interact button to the current interaction dispatcher rather than the pre-Speed captured function. Give Speed Formations its own action ID so it cannot fall through to Scripture's generic arcade action.
+- Reproduced the bug on v2.21; browser regression checks on v2.22 passed for mobile A, direct cabinet tap, walk-to-cabinet tap, keyboard, Scripture and regular Formations. Cabinet positions and combat rules unchanged. Classic-to-Pure navigation and remote deployment not independently verified.
+
 ## v2.21 — Consolidated Scripture Arcade
 
 - Keep only the bottom-left Scripture cabinet at (5,10). It opens the full Scripture Arcade menu, with learning, reviews, sequencing, chapter mastery, whole-book trials and Psalms access. Remove the four redundant cabinets; the arcade keeper and all five other game cabinets remain.
