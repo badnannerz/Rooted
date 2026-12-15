@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.94 — Pure secondary-color parity
+
+- Pure only: neutral mutual affinity between Green, Purple and Orange. Purple 205% direct / 48% neighbor splash; Green 66% per strike / 6% splash; Orange 70% per strike. True Green and Orange tribe flat strike/splash bonuses shared across average native hit count.
+- Final actual-engine validation: 5,760 secondary-color battles across eight ladder arrangements and all evolution tiers, alternating sides. Purple vs Orange 48.8%; Green vs Purple 52.5%; Orange vs Green 49.3%. Size-specific variance remains. Primary colors unchanged; separate 5,760-battle audit confirms primary triangle is not consistently 67/33.
+- Guide updated; power and CPU consume shared role/formation coefficients. Both engine syntax checks and ZIP integrity pass; Classic unchanged except version label. Live deployment not verified.
+
 ## v1.93 — Live Pure Formation Lab layout
 
 - Sticky two-team comparison with responsive portrait/landscape layout, live shapes, full army names and power, independent size and copy controls.
