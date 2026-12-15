@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.00 — Pure economy and support balance
+
+- Pure only: round income caps by shop tier 6/7/8/9/10/12g, including round bonuses but excluding sales. Gold and Platinum recruits cannot split by any method; compatible same-tier merges remain allowed. Normal splitting unchanged.
+- Pure three-recruit armies: Chromatic Alliance disabled; Menagerie and other formations remain. Spectral link strength reduced to 85%, adjacent attack/armor buffs to 75%. Rainbow Prismatic package scales 1x/2.5x/5x instead of 1x/3x/9x. Native Rainbow support and fusion wildcard preserved. Ordinary supports unchanged.
+- Consolidates tested v1.98–v2.00 previews. Previous recruitment simulations (3,000 runs) estimated median round 23 for three Platinums under each of the three recruitment strategies with the new economy; simulations assume survival, no loss bonus, and common primary Circle fusion targets. Not a guarantee of actual matches.
+- Field Guide and support power estimates updated. Classic mechanics unchanged. Release HTML equals tested preview except release labels; syntax and full ZIP integrity verified. Live deployment not verified.
+
 ## v1.97 — Pure 3v3 first-attack armor
 
 - Gold recruits gain 22% max HP per extra corner beyond Circle in separate temporary opening armor; Platinum gains 35.2%. Protects against the first incoming enemy action including repeated strikes and splash, excluding piercing damage. Expires after that action, the recruit's first action, or opening cycle; never refreshes. Cyan dashed outline and guide, Lab starting stats and power estimate updated. Power gives 35% credit for the temporary pool.
