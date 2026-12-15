@@ -1,5 +1,13 @@
 # ROOTED release history
 
+## v2.52 — One-gold taunt toggle
+
+- Gray Shield toggles any effective taunt for 1g at Tier 3+, in Classic and Pure. CPU affordability and guide updated. Flip remains free. Local ZIP and all music retained; isolated action and syntax checks passed.
+
+## v2.51 — Taunt toggle and free Flip
+
+- Gray Shield can enable or disable innate taunt; explicit state persists through Flip and crafting. Flip costs no gold. Lab taunt toggles remain free.
+
 ## v2.50 — Optional Formations Flip
 
 - One full-game release, with optional Flip disabled by default. Home and Pure cabinet settings share a saved preference.
