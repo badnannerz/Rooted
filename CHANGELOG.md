@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.06 — Pure touch-friendly split controls
+
+- Pure shares Shape and Color selectors between Merge and Split. Tap a highlighted Normal recruit once to split exactly the selected attributes. No split popup; native click handler avoids pointer-release/click duplication. Costs and eligibility shown by selected scope; evolved splitting still prohibited, merging unchanged.
+- Verified shape-only, color-only and combined splits and subsequent merging in Chromium mobile touch emulation in portrait and landscape. Classic unchanged except release label; both scripts pass syntax checks and ZIP integrity verified. Live deployment not verified.
+
 ## v2.05 — Pure support specialization
 
 - Consolidates v2.01–v2.05 tested previews. Black, White and their hybrids regain innate taunt. Black-family self retaliation reduction 50/75/100%; direct guard ranges 20–21/25–26/28–29%, splash guard 7–8/9–10/11–12%, with a shallow corner gradient. Reduced follow-up guard, adjacent retaliation protection and counter damage.
