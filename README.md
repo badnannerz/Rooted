@@ -62,6 +62,6 @@ ROOTED Arcade. Release v2.44 — Pure Trim/Add and typed opponent-aware CPU plan
 
 Play: https://rooted.sjanke1108.workers.dev/
 
-### Experimental Duality (v2.45)
+### Experimental Duality (v2.46)
 
-`python3 build245.py duality-dist rooted.zip` builds the optional standalone Duality experiment. The production Cloudflare build remains v2.44; standard Pure and Speed are not replaced. Flip costs one gold and changes the army, reserves, held recruit, shop and future offerings together. Both players should use the same experimental build; network interoperability is unverified.
+`python3 build246.py duality-dist rooted.zip` builds the optional standalone Duality experiment. The production Cloudflare build remains v2.44; standard Pure and Speed are not replaced. Flip costs one gold and changes the army, reserves, held recruit, shop and future offerings together. Trim and Add also cost 1 gold each and preserve stance. Both players should use the same experimental build; network interoperability is unverified.
