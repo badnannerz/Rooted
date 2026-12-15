@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production release: Classic and experimental Pure v2.11.
+ROOTED Arcade. Production release: v2.12 — Pure Fives by default; Classic remains selectable.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -37,6 +37,7 @@ ROOTED Arcade. Production release: Classic and experimental Pure v2.11.
 - `build208.py`: unified Pure combat rules.
 - `build209.py`, `patch209.json`: Pure shape scaling and formation cohesion.
 - `build211.py`, `patch211.json`: Pure alchemy, rarity and support timing.
+- `build212.py`, `patch212.json`: wide formations, reversal and Pure Fives defaults.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

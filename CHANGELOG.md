@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.12 — Wider Pure formations, reverse controls and Pure Fives default
+
+- Pure now recognizes corner steps 1, 2 and 3 for valid ladders and pyramids, including inverted pyramids. Evolved wide-step cohesion calibrated; step two +24 points for Gold/Platinum, step three +24 Gold/+33 Platinum. Formation Lab reverses both directions reliably. Arena Reverse reorders deployed recruits only and leaves reserves intact.
+- Pure is the default ruleset and five deployed recruits are its default army size. Classic remains explicitly selectable, keeps its seven-recruit default, and both toggles carry the current setup selections. Classic combat unchanged.
+- Preview combat and touch checks retained. Final release verified with browser-engine startup/toggle checks, JavaScript syntax, ZIP integrity and reproducible SHA-256 from v2.11. Live deployment unverified.
+
 ## v2.11 — Pure alchemy, rarity and support timing
 
 - Includes v2.10: Brown-family adjacent ATK/armor support is spread over seven evenly timed pulses per cycle; ordinary White has additional small-shape guard; Prismatic amplification is 1/1.8/2.75. Black and formation cohesion unchanged.
