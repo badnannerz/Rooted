@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.44 — Shape adjustment and CPU counterplay
+
+- Pure only: Trim/Add adjusts a shop or owned recruit by one corner for one gold, preserving color, evolution and equipment. Host validates gold, identity, phase and bounds; human fusion confirmation retained. Speed and Classic crafting unchanged.
+- Pure Normal/Hard CPU evaluates typed resistances and prior-round damage mix, considers paid shape adjustment and can plan ten-corner patterns including skip-three formations. Speed CPU considers prior completed-round opponent profiles and active adjacent rearrangements without reading current hidden drafts.
+- 1,573 adjustment/counter assertions, browser UI checks, 30 Pure drafting rounds across before/after planners, 60 controlled head-to-head battles (48 updated planner wins), and two full Speed CPU tournaments (166 fights). Small controlled sample, not comprehensive AI certification. Live multiplayer and deployment remain unverified.
+
 ## v2.43 — Unified ten-shape Pure
 
 - Promote the complete v2.42 ten-shape Pure prototype into production. Retain Speed Formations, unique shape abilities/evolutions/graphics, typed damage, penetration/resistance, color specialization, shape parity, skip-three formations and Grand Ability attrition. Classic retains its existing rules.

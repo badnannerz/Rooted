@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.43 — unified ten-shape Pure and Speed Formations.
+ROOTED Arcade. Release v2.44 — Pure Trim/Add and typed opponent-aware CPU planning.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -56,6 +56,7 @@ ROOTED Arcade. Release v2.43 — unified ten-shape Pure and Speed Formations.
 - `build241.py`, `fx241.js`, `fx241.css`: shape abilities and combat effects.
 - `build242.py`: typed damage, resistance, penetration and color specialization; `--prototype` for ten-shape Pure.
 - `build243.py`: promote ten-shape Pure to the standard release, retaining the v2.42 combat systems.
+- `build244.py`: one-gold Pure shape adjustment, expanded coach patterns and opponent-aware CPU evaluation.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
