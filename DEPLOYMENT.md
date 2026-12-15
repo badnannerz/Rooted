@@ -1,6 +1,6 @@
 # Deployment
 
-The v1.69 base `rooted.zip` supplies the game and audio. `build212.py` calls the prior validated release chain, then refines Pure three-recruit secondary parity; Classic mechanics remain unchanged. Every new build asserts its expected HTML SHA-256; the Unified v2.12 entry and legacy Pure redirect match the tested standalone ZIP assets.
+The historical v1.69 base `rooted.zip` and all prior build scripts remain intact. v2.17 uses `build217.py` and `source217.xz`: the compressed source template contains the exact tested release source, with embedded assets referenced by SHA-256. The builder reuses matching assets from the base archive, or reconstructs v2.12 using the historical build chain in a temporary directory if needed. All five output files must match the known v2.17 SHA-256 hashes before they are written.
 
 ## Cloudflare Workers Builds
 
@@ -12,14 +12,14 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build212.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build212.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build217.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build217.py dist rooted.zip`.
 
 ## Release workflow
 
 1. Update `development` from `main`.
-2. Apply tested source patches or replace the base archive; align build script and hash.
-3. Update visible game version, browser title, Formations title and guide, changelog and README.
+2. Apply and validate source changes, including exact release output hashes.
+3. Update visible version and documentation.
 4. Verify behavior and standalone/deployment asset equality.
-5. Promote validated commit to `main`. Confirm Workers Builds and live version. Do not retry successful builds unnecessarily.
+5. Promote the validated commit to `main`. Confirm Workers Builds and live version.
 
 Git preserves previous versions. Never commit credentials or private player data.

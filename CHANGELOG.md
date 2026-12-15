@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.17 — Arena scouting and dominant-color Grand Formations
+
+- Includes the v2.14 support coverage changes: outside supports reach the nearest teammate at 100% and the next at 50%; interior supports reach each adjacent teammate at 75%.
+- Replaces the old Grand Formation passives with 36 core abilities based on six shape families and six underlying color identities. Secondary colors and support hybrids decompose into constituents; tied dominant colors divide potency equally. Grand abilities are available in Threes and scale with formation length and evolution. Ability names are clickable; the Almanac and Lab show their effects.
+- Arena standings support desktop hover and mobile tap to scout the last deployed enemy army, including shapes, colors, evolution, taunt, formation, and Grand Abilities. Current recruitment choices and reserves remain hidden.
+- Exact release assets verified against the tested v2.17 archive using the supplied v2.12 preview as the asset source. Production deployment and live two-device multiplayer require separate verification.
+
 ## v2.12 — Wider Pure formations, reverse controls and Pure Fives default
 
 - Pure now recognizes corner steps 1, 2 and 3 for valid ladders and pyramids, including inverted pyramids. Evolved wide-step cohesion calibrated; step two +24 points for Gold/Platinum, step three +24 Gold/+33 Platinum. Formation Lab reverses both directions reliably. Arena Reverse reorders deployed recruits only and leaves reserves intact.

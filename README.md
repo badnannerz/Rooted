@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Production release: v2.12 — Pure Fives by default; Classic remains selectable.
+ROOTED Arcade. Release v2.17 — dominant-color Grand Formations, balanced support coverage and Arena scouting; Pure Fives by default.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -38,6 +38,7 @@ ROOTED Arcade. Production release: v2.12 — Pure Fives by default; Classic rema
 - `build209.py`, `patch209.json`: Pure shape scaling and formation cohesion.
 - `build211.py`, `patch211.json`: Pure alchemy, rarity and support timing.
 - `build212.py`, `patch212.json`: wide formations, reversal and Pure Fives defaults.
+- `build217.py`, `source217.xz`: exact v2.17 release source, reconstructing embedded assets by content hash; previous build chain preserved.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 
