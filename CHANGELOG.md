@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.05 — Pure support specialization
+
+- Consolidates v2.01–v2.05 tested previews. Black, White and their hybrids regain innate taunt. Black-family self retaliation reduction 50/75/100%; direct guard ranges 20–21/25–26/28–29%, splash guard 7–8/9–10/11–12%, with a shallow corner gradient. Reduced follow-up guard, adjacent retaliation protection and counter damage.
+- White family replaces regular healing with adjacent vampirism, stronger at low corners, offsetting retaliation first. Resurrection preserved. Spectral receives 70% vampirism and 85% White direct guard; 3-recruit links at 60% and adjacent buffs at 55% native strength. Brown's original sharing preserved. Innate taunting support families no longer gain temporary opening armor in 3v3.
+- Tested preview unchanged except release labels. Classic unchanged. Previous preview simulations and targeted checks completed; release syntax and ZIP integrity verified. Live deployment not verified.
+
 ## v2.00 — Pure economy and support balance
 
 - Pure only: round income caps by shop tier 6/7/8/9/10/12g, including round bonuses but excluding sales. Gold and Platinum recruits cannot split by any method; compatible same-tier merges remain allowed. Normal splitting unchanged.
