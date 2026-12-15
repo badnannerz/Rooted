@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.38 — revised shape identities, skip-three formations and compact ability descriptions.
+ROOTED Arcade. Release v2.39 — live Grand Ability attrition in Pure and Speed.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -51,6 +51,7 @@ ROOTED Arcade. Release v2.38 — revised shape identities, skip-three formations
 - `build237.py`: cumulative Speed shape pool, 3/5/7/9/10/10.
 - `build_pure10.py`: experimental separate Pure ten-shape build; not deployed by the production build command.
 - `build238.py`: revised shape art, alternating and same-shape identities, wide formations and compact Grand Ability tooltip; supports `--prototype` for experimental Pure.
+- `build239.py`: surviving-member Grand Ability scaling; `--prototype` builds experimental ten-shape Pure.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

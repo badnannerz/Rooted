@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.39 — Grand Ability attrition
+
+- Pure and Speed Grand Ability potency scales with the fraction of original members still alive, disabling below two. Revival restores the revived member's share. Starting formation stats and already-applied healing/armor remain intact; Classic unchanged.
+- Browser tests in both production and prototype builds: 17,396 rate and combat assertions, 48 seeded battles, all tested formation sizes and ability families. No broad balance sweep or live multiplayer certification.
+
 ## v2.38 — Shape identities and wide formations
 
 - Moon crescent and Ninja Star reference-inspired art; Speed uses seven-corner Lightning Bolt, while Pure retains Heptagon. Octagon replaces the previous eight-corner Bolt. Experimental Pure retains ten shapes.
