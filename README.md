@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.27 — Speed Formations drag-and-drop crafting.
+ROOTED Arcade. Release v2.36 — Speed Formations with streamlined crafting, Moon, Lightning Bolt, Ninja Star and Star.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -47,6 +47,7 @@ ROOTED Arcade. Release v2.27 — Speed Formations drag-and-drop crafting.
 - `build223.py`, `speed223.js`, `speed223.css`: Speed Formations pacing, moving conveyor, ready gate, and two-player protocol.
 - `build224.py`, `layout224.html`, `layout224.css`, `build225.py`, `build226.py`: compact drafting, disposable practice, countdown and Brown recipes.
 - `build227.py`, `drag227.js`, `drag227.css`: Speed conveyor, army and station drag controls.
+- `build228.py` through `build236.py`: formation feedback, arrangement tools, automatic evolution, Moon art and extended Speed shape set.
 - `main`: production branch; `development`: tested development branch.
 - `CHANGELOG.md`: release history. `DEPLOYMENT.md`: build and release instructions.
 

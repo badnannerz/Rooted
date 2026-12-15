@@ -1,5 +1,19 @@
 # ROOTED release history
 
+## v2.36 — Three-point Ninja Star
+
+- Ninja Star uses a three-point starburst with six recessed vertices, for nine distinct corners. Flat-top Lightning Bolt retains eight corners; Star retains ten. Geometry and browser rendering checked.
+- No further combat or recruitment changes from v2.34.
+
+## v2.28–v2.35 — Speed Formations refinements
+
+- Muted formation recognition effects and a practice progress bar.
+- Optimize, Reverse and insertion gaps for army arrangement.
+- Automatic fusion, draggable evolution-break hammer, compact crafting bench and black/brown/teal background; Lightning Bolt mascot.
+- Moon replaces Lens naming and shape art across Formations modes.
+- Speed-only Lightning Bolt, Ninja Star and Star extend the shape progression to 8–10 corners. Natural availability: Bolt 1% at tier 4; Bolt 3% and Ninja Star 1% at tier 5; Bolt 5%, Ninja Star 3% and Star 2% at tier 6. Crafting can reach them earlier. Extended attack timing, damage, health and aggro.
+- Browser interaction, shape combat and geometry checks performed; live multiplayer transport and Cloudflare deployment not independently verified.
+
 ## v2.27 — Speed drag-and-drop
 
 - Drag recruits between conveyor, army/reserve and fusion station; occupied conveyor slots swap in Move mode. Merge mode combines the dragged ingredient into the target using Shape, Color or Both, including direct conveyor merges. Tap controls retained.
