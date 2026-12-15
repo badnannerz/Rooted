@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v1.95 — Pure three-recruit color triangle and shape counter square
+
+- Applies only when both armies start with three deployed recruits. Primary color matchup calibration targets 67/33; shape counter cycle Alternating → Down ladder → Same shape → Up ladder → Alternating, with opposite pairs near even. Opening shape class persists through casualties; regular and odd/even ladders qualify. Existing formation bonuses remain.
+- Final actual-engine comparison: 27,648 battles per version across all six attack colors, three evolution tiers, adjacent and skip ladders, both alternating orientations. Primary win rates 69.4/70.9/66.5%; shape directional rates 65.9/67.4/67.1/69.7%; diagonals 47.9/46.3%. Secondary color coefficients unchanged; three-recruit secondary parity remains imperfect.
+- CPU/Auto counter scoring, Lab matchup hint, combat labels and guide updated. 12 seeded five/seven-recruit battle outcomes and final snapshots identical to v1.94. Classic engine version-only change, both scripts syntax checked, ZIP verified. Live deployment not verified.
+
 ## v1.94 — Pure secondary-color parity
 
 - Pure only: neutral mutual affinity between Green, Purple and Orange. Purple 205% direct / 48% neighbor splash; Green 66% per strike / 6% splash; Orange 70% per strike. True Green and Orange tribe flat strike/splash bonuses shared across average native hit count.
