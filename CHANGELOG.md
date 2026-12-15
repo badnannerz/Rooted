@@ -1,5 +1,12 @@
 # ROOTED release history
 
+## v2.50 — Optional Formations Flip
+
+- One full-game release, with optional Flip disabled by default. Home and Pure cabinet settings share a saved preference.
+- Trim and Add remain available regardless of Flip. CPU and Lab respect the setting; Lab uses team-wide controls only.
+- All three music files retained; cabinet music uses the standard Formations name.
+- JavaScript syntax, ZIP integrity and isolated action tests passed; full browser gameplay and live deployment are unverified.
+
 ## v2.48 — Shape-only Formation Lab Matchups
 
 - Pure and experimental Duality: new Matchups tab with shape-only formation previews, 3–7-shape selector, ±5–50% estimated-power filter against the other team, closest-power/typed-counter/variety sorting, pagination and one-tap loading of the selected team.
