@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.45 — Experimental Duality (separate build)
+
+- Optional standalone Pure experiment replaces Trim/Add with a one-gold global Flip. All owned and shop recruits share the stance, future offers inherit it, and mixed-orientation merge/fusion is rejected. Teal/brown background follows the stance; Lab allows individual flips. Native damage type is preserved while offense/defense and shape abilities change. Star becomes offensive, Decagon defensive; Hexagon flips to a three-point star.
+- Browser tests: 376 assertions, 60 controlled mirror battles, draft UI and Lab checks, two CPU drafting smoke tests. Broader balance and live multiplayer remain unverified. Production remains v2.44.
+
 ## v2.44 — Shape adjustment and CPU counterplay
 
 - Pure only: Trim/Add adjusts a shop or owned recruit by one corner for one gold, preserving color, evolution and equipment. Host validates gold, identity, phase and bounds; human fusion confirmation retained. Speed and Classic crafting unchanged.
