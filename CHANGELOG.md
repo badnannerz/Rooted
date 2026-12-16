@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.62 — Casal Conduit
+
+- Preserves existing offensive color Echo; copies 80% of applicable personal support abilities before position weighting, strongest per ability. Converts weighted support power into splash, with Astral reactive healing and Reprisal. Splash bypasses physical and magic resistance, not shields or damage guards. Brown and Cyan unchanged.
+- Pure/Speed matched benchmarks vs Brown: support neighbors 32/96 to 41/96; offensive neighbors unchanged at 6/24. 846 assertions, syntax and ZIP checks passed. Live deployment unverified.
+
 ## v2.61 — Arcane Formations
 
 - 12 named Arcane formations across Moon, Circle, Triangle and high-corner primary anchors. Exact anchor color; companion colors unrestricted; coexist with Grand formations and end when the anchor falls. Lab and Almanac recipes added.
