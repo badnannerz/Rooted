@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.56 — Black and White support identities
+
+- Black: +50/80/120% personal extra retaliation, 30/45/60% healing reduction on actual HP damage. White: 50/75/100% personal retaliation protection and 20/30/40% vampirism. Each grants half to neighbors before positional weights. Strongest identical benefit wins. Umbral inherits 50% of Black, Spectral 70% of White, Astral 50% of both. Applies to Pure and shared Speed combat engine.
+- Focused paired benchmarks: Black Octagon 24/48 to 18/48, White Octagon 31/48 to 21/48; Umbral 2/24 to 0/24, Spectral 13/24 unchanged, Astral 12/24 to 16/24. Further tuning warranted. 138 ability checks, six engine smoke tests, JS syntax and archive integrity passed. Full browser and live deployment unverified.
+
 ## v2.55 — Pentagon and neighbor Flurry
 
 - Pentagon triples native strikes, granting living neighbors half the personal bonus at full positional coverage. Coverage caps at 100%, partial final strikes scale damage proportionally, and other Pentagons may receive the aura. Extra-hit damage remains 25/35/45%; penetration and flipped Shield unchanged. Power estimator updated.
