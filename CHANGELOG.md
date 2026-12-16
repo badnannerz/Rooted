@@ -1,3 +1,10 @@
+## v2.93 — Career & Achievements
+
+- Adds local cosmetic career levels, 40 achievements, Arena and Speed statistics and Formation Book discovery credit.
+- Deduplicates completed rounds and tiers; excludes practice, Lab and spectators from career battle XP.
+- Includes v2.91 visual/audio polish and v2.92 battle percussion and cinematic updates from the itch releases.
+- Reproducible source builder validates v2.90 and v2.93 hashes and preserves all three music tracks.
+
 ## v2.90 — CPU Arena checkpoints and tactical AI
 
 - Add one browser-local CPU Arena save slot, automatic checkpoints, Save & Exit, Continue Arena, overwrite confirmation and explicit abandon. Preserve recruits, shop, gold, round, standings, opponent and RNG state. Resolved battle resumes at next round; pause AUTO on resume. No online or Campaign checkpoints. Clear completed matches. Browser save/resume tests use a persistent-storage harness because live navigation is restricted.

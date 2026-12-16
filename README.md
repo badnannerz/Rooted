@@ -71,3 +71,8 @@ Current release: Pure is the sole Formations ruleset. Open index.html; pure.html
 
 
 Formation Book includes 1,293 unlockable recipes and personal Arena statistics saved locally.
+
+
+## Current release — v2.93
+
+Build with `python3 build293.py dist rooted.zip`. This incorporates v2.91 visual/audio polish, v2.92 cinematic and battle-music improvements, and v2.93 local career XP, 40 achievements and Arena/Speed lifetime statistics. The career system is cosmetic and does not change combat balance. The builder checks the exact source hash against the tested itch build.
