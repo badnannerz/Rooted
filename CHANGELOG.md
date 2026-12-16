@@ -1,3 +1,8 @@
+## v2.77 — Portrait Arena layout
+
+- Expandable Pure crafting toolbar, 44px portrait buttons in four columns, vertical scrolling on short screens, landscape support.
+- Browser checks pass at 320×568, 360×792, 390×844, 412×915 and 792×360 with 3/5/7-unit armies. No game-rule changes.
+
 ## v2.76 — Late-shape silhouettes
 
 - Standard Octagon uses eight outward-curved petals. Flipped Nonagon uses a nine-vertex castle shield with two battlements and a central recess, superseding the local v2.75 hollow prototype. Flipped Decagon keeps the ten-point concave Sun.
