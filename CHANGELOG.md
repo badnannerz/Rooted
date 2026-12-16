@@ -1,3 +1,10 @@
+## v2.70 — Pure balance and Arcane retest
+
+- Diamond damage +95/135/150%; Decagon personal retaliation protection 15/30/55%, ally 4/7/11%; Star damage +55/75/75%.
+- Event Horizon copying reduced; Conduit example recipes use White and Black companions.
+- Azure Seal heals from any recipe member’s counters at 18/30/45%; Sanctuary Seal adds 6/10/15 points vampirism and converts 24/40/60% of healing to armor (existing cap retained).
+- 4,320 focused before/after combats, 3,840 Arcane-versus-Arcane screening battles, 84,000 sampled shop slots, and all 60 activation/orientation/Speed exclusion checks passed. Tournament ranks depend on roster and opponent sampling, not just Arcane power.
+
 # ROOTED release history
 
 ## v2.69 — Pure Flip balance overhaul
