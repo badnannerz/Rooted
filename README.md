@@ -68,3 +68,6 @@ Build the full game with `python3 build250.py dist rooted.zip`. Flip is off by d
 
 
 Current release: Pure is the sole Formations ruleset. Open index.html; pure.html redirects for old links. VS Friend uses two human seats and up to six CPU opponents.
+
+
+Formation Book includes 1,293 unlockable recipes and personal Arena statistics saved locally.

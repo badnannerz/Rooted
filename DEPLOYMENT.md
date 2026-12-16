@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build286.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build286.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build287.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build287.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -86,3 +86,6 @@ v2.85 verifies the final consolidated HTML; pure.html is a backwards-compatible 
 
 
 v2.86 updates Arcane titles and Lab selection, with exact final HTML hash verification.
+
+
+v2.87 verifies the final collection HTML and compressed source hashes.

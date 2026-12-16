@@ -1,3 +1,9 @@
+## v2.87 — All-formation discovery collection and clearer triggers
+
+- Formation Book now includes 1,293 engine-verified named recipes: shape, color, combined and general. Discover in active Pure Arena, with deduplicated recruitment-round appearances and battles, win/loss/draw totals, win rate, highest evolution and results by formation length. Filter and sort, and load any example into either Lab team. Preserve the dedicated Arcane browser and migrate previously tracked Arcane discoveries/wins; historical missing counts cannot be reconstructed. Local browser persistence; Lab, Campaign, Speed and spectating excluded.
+- Formation tooltip and active strip explain exact matched colors/shapes and slots, including Siege Line's alternating Red/Blue sequence. No combat changes.
+- All 1,293 examples passed engine activation checks; browser search, status filtering, Lab loading, deduplication and draw/exclusion checks passed. ZIP integrity verified.
+
 ## v2.86 — Arcane names and Lab picker
 
 - Army titles prioritize active Arcane names rather than generic army labels; multiple Arcane names are joined. Preserve non-Arcane naming.
