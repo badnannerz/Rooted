@@ -1,3 +1,9 @@
+## v2.82 — Retaliation and specialized defense
+
+- Pure direct retaliation limited to once per distinct defender per attack action. Pink may also counter after surviving splash HP damage, at 30/40/50% strength, with the same per-action cap and existing retaliation protection. No chain counter. Speed unchanged.
+- Black follow-up direct damage reduction 22/40/55%; Umbral and Astral 12/24/35%. Defensive Sun follow-up guard 30/40/50% personal or 15/20/25% for teammates, strongest Sun guard only. No extra global counter damage.
+- 5,976 controlled battle simulations including candidate rules and final build; 6,169 combat assertions. Arcane recipes disabled during controlled balance comparisons. ZIP integrity verified. Broader competitive balance remains pending.
+
 ## v2.81 — Three-unit alliances, multihit targeting and navigation
 
 - All 96 named alternating-color alliances activate at three in Pure, with base perk rates 15/25/35/45/55% for lengths 3–7. Existing recipe modifiers and longer alliance strengths remain; no duplicate nested alliance. Speed retains four-unit minimum.
