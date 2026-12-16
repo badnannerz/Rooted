@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build274.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build274.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build276.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build276.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -59,3 +59,6 @@ v2.73 adds the Formation Book from book273.b64 and checks the exact release HTML
 
 
 v2.74 adds the local Arcane collection and Decagon art, verifying the final HTML hash.
+
+
+v2.76 adds the eight-petal Octagon and nine-corner castle Nonagon silhouettes; exact output hash checked.

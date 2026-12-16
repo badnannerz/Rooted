@@ -1,3 +1,8 @@
+## v2.76 — Late-shape silhouettes
+
+- Standard Octagon uses eight outward-curved petals. Flipped Nonagon uses a nine-vertex castle shield with two battlements and a central recess, superseding the local v2.75 hollow prototype. Flipped Decagon keeps the ten-point concave Sun.
+- Existing names, corner classification, stats, crafting and Arcane recipes unchanged. Shared renderer checks and ZIP integrity pass; Pure version updated.
+
 ## v2.74 — Arcane collection and Decagon art
 
 - Local Pure Arena discovery collection tracks each recipe's highest anchor evolution, battles and wins, with collection progress and discovery/evolution filters. Lab, Campaign and Speed excluded; auto-play counts; round results deduplicated.
