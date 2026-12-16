@@ -1,3 +1,8 @@
+## v2.84 — Damage type indicator
+
+- Reuse the Pure recruit attack indicator: crossed swords for physical, wand for magic, both for mixed. Respect actual damage type including color overrides, active Brown neighbors and combat snapshot data; independent of stance. No new badges or gameplay changes. Speed and Classic unchanged.
+- 440 color/shape/orientation checks and live Arena/shop rendering passed; ZIP integrity verified.
+
 ## v2.83 — Same-color merging fix
 
 - Pure shape merges are legal at Tier 1 and above. If Shape + Color is selected and matching colors or a hybrid-parent pair has no color-change recipe, merge shape only for 1g. A real combined recipe remains 2g. Color-only selection, matching evolution/orientation, corner cap and unrelated color restrictions unchanged.
