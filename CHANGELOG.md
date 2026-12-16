@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.57 — Umbral hybrid balance
+
+- Umbral inherits 75% of Black's counter and wound benefits, with 10% stronger Menagerie sharing and 15% stronger native retaliation. Spectral, Astral and parent colors unchanged. Applies to Pure and shared Speed engine.
+- Direct matched support battles: baseline 16/54, initial stronger proposal 40/54, selected moderated profile 30/54. Broader benchmarks: baseline 18/108, selected 20/108. 48 ability assertions, six combat smoke tests, JavaScript syntax and archive integrity passed. Full browser and live deployment unverified.
+
 ## v2.56 — Black and White support identities
 
 - Black: +50/80/120% personal extra retaliation, 30/45/60% healing reduction on actual HP damage. White: 50/75/100% personal retaliation protection and 20/30/40% vampirism. Each grants half to neighbors before positional weights. Strongest identical benefit wins. Umbral inherits 50% of Black, Spectral 70% of White, Astral 50% of both. Applies to Pure and shared Speed combat engine.
