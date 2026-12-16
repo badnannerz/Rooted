@@ -1,3 +1,8 @@
+## v2.86 — Arcane names and Lab picker
+
+- Army titles prioritize active Arcane names rather than generic army labels; multiple Arcane names are joined. Preserve non-Arcane naming.
+- Replace Lab Atlas shortcut with a recipe dropdown filtered by anchor shape, color and orientation. Load canonical three-unit Normal recipe into selected team only. All 60 recipes and both Lab team loading flows tested; ZIP integrity verified.
+
 ## v2.85 — One Formations engine, human multiplayer, stable Blitz HUD
 
 - Remove Classic engine and ruleset switch. Pure is the only Formations ruleset; old ruleset links resolve to the single game. Preserve Pure saves, Lab, Flip, Speed and arcade cabinets. pure.html is a compatibility redirect only.
