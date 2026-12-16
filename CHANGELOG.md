@@ -1,3 +1,10 @@
+## v2.72 — Pure merging overhaul
+
+- Shape merges cost 1g: same color, or hybrid plus direct parent (hybrid survives regardless of order).
+- Valid color recipes cost 1g, preserving the first shape; Shape + Color costs 2g. Unrelated colors cannot merge. Rainbow may shape-merge only with Rainbow and retains its evolution wildcard.
+- Army, shop and shop-to-army use the shared validator; equal evolution and orientation, ten-corner cap. Split, Trim, Add, Flip, Classic and free Speed crafting rules remain unchanged.
+- Updated crafting guide, buttons and ten-shape transformation preview. 20,876 assertions passed; 1,704 legal combinations, no browser script errors.
+
 ## v2.71 — Crafting difficulty and Arcane balance
 
 - All 60 Arcane recipes have a displayed difficulty rating and band, based on sampled shop availability and modeled crafting routes.

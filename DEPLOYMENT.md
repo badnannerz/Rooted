@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build271.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build271.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build272.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build272.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -50,3 +50,6 @@ v2.70 applies verified Pure shape and Arcane balance changes and checks the fina
 
 
 v2.71 applies the exact verified Arcane rating and balance patch from arcane271.json and checks the final HTML SHA-256.
+
+
+v2.72 applies the compressed, hash-verified Pure merging rules patch from merge272.b64.
