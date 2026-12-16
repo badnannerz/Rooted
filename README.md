@@ -76,3 +76,8 @@ Formation Book includes 1,293 unlockable recipes and personal Arena statistics s
 ## Current release — v2.93
 
 Build with `python3 build293.py dist rooted.zip`. This incorporates v2.91 visual/audio polish, v2.92 cinematic and battle-music improvements, and v2.93 local career XP, 40 achievements and Arena/Speed lifetime statistics. The career system is cosmetic and does not change combat balance. The builder checks the exact source hash against the tested itch build.
+
+
+## Current release — v2.96
+
+Build with `python3 build296.py dist rooted.zip`. Formation Journey now has a persistent eight-region map and twelve playable encounters across Seedling Grove and Chromatic Woods. Includes campaign checkpoints, three-star challenges, regional medals, color crafting tutorials, and prism-themed scenery. Other modes and all original music remain intact.

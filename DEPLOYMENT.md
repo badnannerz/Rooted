@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build293.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build293.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build296.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build296.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -98,3 +98,6 @@ v2.90 verifies the final HTML hash and packages all music; CPU Arena checkpoints
 
 
 v2.93 reconstructs the exact tested itch build from the verified v2.90 baseline and `rooted293-delta.md`. It validates both input and output SHA-256; all original audio assets are retained.
+
+
+v2.96 reconstructs the exact tested release using the verified v2.93 baseline and `rooted296-delta.md`. Input and output SHA-256 checks enforce source integrity.

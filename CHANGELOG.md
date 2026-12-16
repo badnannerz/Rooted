@@ -1,3 +1,10 @@
+## v2.96 — Chromatic Woods
+
+- Includes v2.94 campaign foundation and v2.95 Seedling Grove chapter.
+- Adds six Area 2 encounters, secondary-color crafting, three-player arenas, Prism Keeper and two achievements.
+- Adds animated prism forest scenery and themed battle lighting; preserves all original music.
+- Verifies the exact release source from the v2.93 build.
+
 ## v2.93 — Career & Achievements
 
 - Adds local cosmetic career levels, 40 achievements, Arena and Speed statistics and Formation Book discovery credit.
