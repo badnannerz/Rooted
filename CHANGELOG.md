@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.54 — Pentagon Flurry
+
+- Standard Pentagon gains one additional personal Flurry strike at its existing 25/35/45% extra-hit damage. Neighbor aura, penetration and flipped Shield unchanged. Power estimator uses the increased strike count.
+- 1,056 paired engine battles across v2.53/v2.54: armored benchmark wins 83/384 to 95/384; mixed formation wins unchanged at 66/144. 28,080 ability assertions, syntax and archive checks passed. Browser and live deployment unverified.
+
 ## v2.53 — Formations balance
 
 - Pure/Speed: Purple damage multipliers reduced 20%; Black grants living neighbors outgoing retaliation +25/40/60% at full coverage. Yellow, Green, Orange and standard Pentagon gain 10/15/20% physical armor penetration each, capped at 50% total. Bastion mitigation rises to 25/35/45%; flipped alternate unchanged.
