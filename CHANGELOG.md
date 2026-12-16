@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.69 — Pure Flip balance overhaul
+
+- Individual flipped shape tuning; Four-point Star direct attacks partially penetrate shape mitigation. Standard and Speed shape mechanics and 60 Arcane recipes unchanged; once-per-round arena Flip retained.
+- Matched mixed-army benchmarks with Arcane disabled: flipped wins increased from 158/432 to 227/432 across two sets of rosters. Diamond still struggles in same-shape comparisons; Decagon remains strong. 1,723 regression checks and 108 Arcane combat simulations passed; archive integrity verified. Live deployment unverified.
+
 ## v2.68 — All 60 Arcane formations and round-limited Flip
 
 - Nine new Pure-only flipped primary recipes for Four-point Star, Nonagon and Decagon; total 60 (30 standard, 30 flipped). Speed remains Arcane-free.

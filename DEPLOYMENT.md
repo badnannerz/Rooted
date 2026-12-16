@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build268.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build268.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build269.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build269.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -41,3 +41,6 @@ v2.67 appends the verified second flipped Arcane wave from arcane267.b64; final 
 
 
 v2.68 completes the Arcane collection and limits arena Flip to once per player per round; the final HTML hash is checked.
+
+
+v2.69 tunes base Pure flipped shape abilities independently of Arcane effects. The final HTML SHA-256 is checked.
