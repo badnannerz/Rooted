@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build282.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build282.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build283.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build283.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -74,3 +74,6 @@ v2.81 applies patch281.b64, a compressed, hash-verified delta from the tested v2
 
 
 v2.82 applies a verified combat rules delta from patch282.b64.
+
+
+v2.83 fixes compatible shape merges and validates the exact release HTML hash.

@@ -1,3 +1,8 @@
+## v2.83 — Same-color merging fix
+
+- Pure shape merges are legal at Tier 1 and above. If Shape + Color is selected and matching colors or a hybrid-parent pair has no color-change recipe, merge shape only for 1g. A real combined recipe remains 2g. Color-only selection, matching evolution/orientation, corner cap and unrelated color restrictions unchanged.
+- Updated crafting labels and guide. 22,562 automated assertions and 18 real Arena UI merge flows pass; ZIP integrity verified.
+
 ## v2.82 — Retaliation and specialized defense
 
 - Pure direct retaliation limited to once per distinct defender per attack action. Pink may also counter after surviving splash HP damage, at 30/40/50% strength, with the same per-action cap and existing retaliation protection. No chain counter. Speed unchanged.
