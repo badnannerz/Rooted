@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build280.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build280.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build281.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build281.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -68,3 +68,6 @@ v2.77 applies portrait277.css and verifies the exact release HTML SHA-256.
 
 
 v2.80 chains the menu, three-slot pattern, and shopkeeper advice changes; each build verifies the release HTML hash.
+
+
+v2.81 applies patch281.b64, a compressed, hash-verified delta from the tested v2.80 HTML; the final HTML SHA-256 is verified.

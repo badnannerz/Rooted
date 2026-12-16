@@ -1,3 +1,10 @@
+## v2.81 — Three-unit alliances, multihit targeting and navigation
+
+- All 96 named alternating-color alliances activate at three in Pure, with base perk rates 15/25/35/45/55% for lengths 3–7. Existing recipe modifiers and longer alliance strengths remain; no duplicate nested alliance. Speed retains four-unit minimum.
+- Orange, Vermillion and Amber reroll weighted targeting per direct strike. Other colors retain living targets; Pentagon inherits color targeting. Retaliation can occur per direct strike in Pure. Speed combat behavior unchanged.
+- Flip is enabled by default and located beside Reverse; once-per-round restriction and explicit saved disable setting retained. Quit confirmation covers Formations menu and matches, including Speed. Pure three-unit shape patterns are alternating, including Grand classification.
+- 1,924 alliance checks, 165 targeting assertions, and three viewport navigation tests passed. ZIP integrity checked. Competitive combat rebalance remains pending.
+
 ## v2.80 — On-demand shopkeeper advice
 
 - Move Coach and Build Paths from permanent Arena status strip into the clickable Sun shopkeeper. Preserve active formation status and optional shop highlights; responsive advice panel with back navigation.
