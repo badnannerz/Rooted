@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build266.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build266.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build267.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build267.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -35,3 +35,6 @@ v2.64 reconstructs the tested second Arcane wave via 57 text splices from source
 
 
 v2.65 appends the verified Arcane wave from arcane265.b64, checks the exact source hash, and completes all 30 standard recipes.
+
+
+v2.67 appends the verified second flipped Arcane wave from arcane267.b64; final HTML SHA-256 checked.

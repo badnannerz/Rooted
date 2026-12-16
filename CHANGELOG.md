@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.67 — Second flipped Arcane wave
+
+- Twelve new Pure-only flipped recipes across Diamond, Shield, Three-point Star and Heptagon. 51/60 total. Speed remains Arcane-free.
+- 144 matched combat simulations and 1,714 targeted checks; Lab, Almanac, JS syntax and ZIP checks passed. Initial numerical strength remains provisional. Live deployment unverified.
+
 ## v2.66 — First flipped Arcane wave
 
 - Nine Pure-only flipped recipes across Ring, Lens and Inverted Triangle. Standard and flipped anchors require matching orientation; companion corners remain orientation-neutral. Almanac previews and Lab loading support flipped recipes, explicitly enabling Flip on selection when off. 39/60 total recipes; Speed remains Arcane-free.
