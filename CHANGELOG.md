@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.58 — Astral Reprisal
+
+- Astral gains 25/20/10% extra retaliation damage and vampirism on actual counter HP damage, half to neighbors before positional weighting; strongest Reprisal applies, additive with Black counter bonus. Wounds reduce healing and Reprisal cannot revive lost population. Existing abilities unchanged; applies to Pure and shared Speed engine. Updated descriptions and power estimate.
+- Reproduced recommended 432-battle Pure benchmark: Normal 66/144, Gold 79/144, Platinum 112/144; overall 257/432 versus 229/432 baseline. 39 targeted ability assertions, JS syntax and ZIP integrity passed. Browser, dedicated Speed tournament and live deployment unverified.
+
 ## v2.57 — Umbral hybrid balance
 
 - Umbral inherits 75% of Black's counter and wound benefits, with 10% stronger Menagerie sharing and 15% stronger native retaliation. Spectral, Astral and parent colors unchanged. Applies to Pure and shared Speed engine.
