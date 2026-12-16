@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.60 — 22 colors
+
+- Pure and Speed: six craft-only tertiary colors (Chartreuse, Cyan, Magenta, Indigo, Vermillion, Amber) made by reinforcing secondaries with constituent primaries. Missing-primary + secondary still makes Brown. Pink, Olive and Casal are offensive support colors, craftable and rare Tier 4+ recruitment. Pink inherits 65% of White's vampirism/protection with half-strength neighbor coverage; Olive retaliates per direct incoming strike at 42/48/55% strength and inflicts 25/35/45% healing reduction on attackers that damage HP; Casal converts neighbors' native offensive budgets into additional splash and borrows limited healing/counter strength. No default taunt for these three.
+- 18 parent-to-new-color alliances, 22-color formation masks, weighted Grand votes (added primary twice), all color guides, Lab controls, Atlas and matchup pool updated. Speed merges deterministic; Pure recipes and prices retained.
+- Final 11,236 targeted checks, 324 matched Pure battles and 108 Pure/Speed-flagged combat smoke battles. Browser engine and Lab exercised via injected HTML; no page errors. JS syntax and ZIP integrity verified. Balance is provisional; full arena/economy and live deployment unverified. All three music tracks preserved.
+
 ## v2.59 — Crafting economy and Speed merge rules
 
 - Pure: Trim 1g, Add 2g; shape merge 1g for same color or 2g for different colors; color merge adds 1g. UI, shop-to-army merges and CPU planner use the updated costs.

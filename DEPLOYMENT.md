@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build259.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build259.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build260.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build260.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -23,3 +23,6 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 5. Promote the validated commit to `main`. Confirm Workers Builds and live version.
 
 Git preserves previous versions. Never commit credentials or private player data.
+
+
+v2.60 applies 113 UTF-8 text splices from `source260.delta.b64` to the verified v2.59 HTML and verifies the final SHA-256. This data-only delta contains the exact tested release changes.
