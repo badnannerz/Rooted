@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.66 — First flipped Arcane wave
+
+- Nine Pure-only flipped recipes across Ring, Lens and Inverted Triangle. Standard and flipped anchors require matching orientation; companion corners remain orientation-neutral. Almanac previews and Lab loading support flipped recipes, explicitly enabling Flip on selection when off. 39/60 total recipes; Speed remains Arcane-free.
+- 108 matched combat simulations, 1,303 targeted checks, browser Lab integration, JS syntax and archive checks passed. Initial ability values provisional. Live deployment unverified.
+
 ## v2.65 — Complete standard Arcane collection
 
 - Six new Pure-only recipes: Crimson Citadel, Azure Fortress, Crimson Ricochet, Golden Shuriken, Radiant Crown, Celestial Tide. Each of shapes 8–10 now has all three primary anchors. Total 30 standard recipes. Existing orientation rules retained; Speed stays Arcane-free.
