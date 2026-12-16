@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.64 — Second Arcane wave
+
+- Twelve new Pure-only recipes: Obsidian Fortress, Guardian Grove, Amethyst Aegis, Venom Cascade, Amber Tempest, Infernal Forge, Divine Sanctuary, Verdant Renewal, Crimson Communion, Midnight Storm, Crimson Thunder, Storm Circuit. All scale with anchor evolution. Almanac, Lab and power estimator now cover 24 recipes. Existing orientation matching retained. Speed remains Arcane-free.
+- 432 combat simulations and 1,552 targeted checks; syntax and ZIP integrity passed. Initial balance values are provisional. Live deployment unverified. Planned: remaining six standard recipes, then 30 distinct flipped recipes.
+
 ## v2.63 — Arcane formations Pure only
 
 - Disable Arcane formation detection, battle activation, titles and estimated Arcane power in Speed. Pure recipes and effects unchanged; guide specifies Pure-only. No changes to Grand Formations or ordinary alliances.

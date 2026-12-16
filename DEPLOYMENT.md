@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build263.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build263.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build264.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build264.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -29,3 +29,6 @@ v2.60 applies 113 UTF-8 text splices from `source260.delta.b64` to the verified 
 
 
 v2.61 reconstructs the verified Arcane release with 75 text splices from source261.delta.b64.
+
+
+v2.64 reconstructs the tested second Arcane wave via 57 text splices from source264.delta.b64. Future roadmap: 30 standard and 30 distinct flipped recipes; flipped-specific recipes are not yet implemented.
