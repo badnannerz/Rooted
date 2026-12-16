@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.61 — Arcane Formations
+
+- 12 named Arcane formations across Moon, Circle, Triangle and high-corner primary anchors. Exact anchor color; companion colors unrestricted; coexist with Grand formations and end when the anchor falls. Lab and Almanac recipes added.
+- Ordinary outside splash gains a half-strength second neighbor; Vermillion strike damage -6%, Casal borrowed splash +15%, Pink vampirism +15%. Pure and Speed share the combat changes. ZIP and source SHA-256 verified; live deployment not verified.
+
 ## v2.60 — 22 colors
 
 - Pure and Speed: six craft-only tertiary colors (Chartreuse, Cyan, Magenta, Indigo, Vermillion, Amber) made by reinforcing secondaries with constituent primaries. Missing-primary + secondary still makes Brown. Pink, Olive and Casal are offensive support colors, craftable and rare Tier 4+ recruitment. Pink inherits 65% of White's vampirism/protection with half-strength neighbor coverage; Olive retaliates per direct incoming strike at 42/48/55% strength and inflicts 25/35/45% healing reduction on attackers that damage HP; Casal converts neighbors' native offensive budgets into additional splash and borrows limited healing/counter strength. No default taunt for these three.
