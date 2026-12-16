@@ -1,3 +1,9 @@
+## v2.74 — Arcane collection and Decagon art
+
+- Local Pure Arena discovery collection tracks each recipe's highest anchor evolution, battles and wins, with collection progress and discovery/evolution filters. Lab, Campaign and Speed excluded; auto-play counts; round results deduplicated.
+- Flipped Decagon now uses a ten-point sun silhouette with concave curved sides. No combat or crafting changes; standard Star and Speed art unchanged.
+- All 60 recipe activations and collection browser tests passed, including persistence, both player seats, duplicate prevention and the shared shape renderer.
+
 ## v2.73 — Formation Book
 
 - Dedicated searchable visual book of all 60 standard and flipped Arcane recipes, difficulty ratings, evolution previews, favorites and direct loading into either Lab team.
