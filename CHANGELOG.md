@@ -1,3 +1,9 @@
+## v2.85 — One Formations engine, human multiplayer, stable Blitz HUD
+
+- Remove Classic engine and ruleset switch. Pure is the only Formations ruleset; old ruleset links resolve to the single game. Preserve Pure saves, Lab, Flip, Speed and arcade cabinets. pure.html is a compatibility redirect only.
+- Restore VS Friend: two human seats with 2–8 total contestants, 3/5/7 shapes, host-authoritative settings and combat, version checks and chunked message transport. Local bridge tests cover all 21 lobby settings and duel progression; public WebRTC signaling unverified.
+- Banana Blitz VS HUD has fixed height and wraps/clips status text within it; canvas geometry remains constant at five tested viewports.
+
 ## v2.84 — Damage type indicator
 
 - Reuse the Pure recruit attack indicator: crossed swords for physical, wand for magic, both for mixed. Respect actual damage type including color overrides, active Brown neighbors and combat snapshot data; independent of stance. No new badges or gameplay changes. Speed and Classic unchanged.

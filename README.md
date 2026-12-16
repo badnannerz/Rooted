@@ -65,3 +65,6 @@ Play: https://rooted.sjanke1108.workers.dev/
 ### Formations Flip
 
 Build the full game with `python3 build250.py dist rooted.zip`. Flip is off by default and can be enabled on the home screen or Pure Formations menu. Trim and Add remain available either way. Flip costs 1 gold and switches the entire army, bench, held recruit and shop. Classic and Speed retain their existing rules.
+
+
+Current release: Pure is the sole Formations ruleset. Open index.html; pure.html redirects for old links. VS Friend uses two human seats and up to six CPU opponents.

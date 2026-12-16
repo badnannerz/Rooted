@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build284.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build284.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build285.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build285.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -80,3 +80,6 @@ v2.83 fixes compatible shape merges and validates the exact release HTML hash.
 
 
 v2.84 updates attack indicators and verifies the exact release HTML hash.
+
+
+v2.85 verifies the final consolidated HTML; pure.html is a backwards-compatible redirect only.
