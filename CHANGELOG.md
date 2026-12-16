@@ -1,3 +1,11 @@
+## v2.89 — Evolved crafting prices and live costs
+
+- Trim 1/2/3g and Add 2/4/6g for Normal/Gold/Platinum. Host action, affordability, CPU and advisor use identical cost. Inspecting a recruit shows exact crafting prices; eligible crafting tiles temporarily replace combat stats with exact price, including donor purchase for cross-zone merges. 1,416 rule assertions and browser pricing tests passed.
+
+## v2.88 — Mixed evolution crafting (included in v2.89)
+
+- Mixed evolution merges retain higher evolution and add 1g per tier difference. Evolved splits cost 2g/3g and preserve one evolved ingredient, with choice of retained color or Brown recipe; other ingredient Normal. Existing corner and compatibility rules retained. Local v2.88 was not published; both changes are included in v2.89.
+
 ## v2.87 — All-formation discovery collection and clearer triggers
 
 - Formation Book now includes 1,293 engine-verified named recipes: shape, color, combined and general. Discover in active Pure Arena, with deduplicated recruitment-round appearances and battles, win/loss/draw totals, win rate, highest evolution and results by formation length. Filter and sort, and load any example into either Lab team. Preserve the dedicated Arcane browser and migrate previously tracked Arcane discoveries/wins; historical missing counts cannot be reconstructed. Local browser persistence; Lab, Campaign, Speed and spectating excluded.
