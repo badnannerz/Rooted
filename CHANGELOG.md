@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.55 — Pentagon and neighbor Flurry
+
+- Pentagon triples native strikes, granting living neighbors half the personal bonus at full positional coverage. Coverage caps at 100%, partial final strikes scale damage proportionally, and other Pentagons may receive the aura. Extra-hit damage remains 25/35/45%; penetration and flipped Shield unchanged. Power estimator updated.
+- 5,760 paired homogeneous benchmark battles: wins 1,300/2,880 to 1,657/2,880 (45.1% to 57.5%). Another 288 mixed benchmark battles: 65/144 to 84/144. 24,648 ability assertions, JS syntax and archive checks passed. Live deployment and browser gameplay unverified.
+
 ## v2.54 — Pentagon Flurry
 
 - Standard Pentagon gains one additional personal Flurry strike at its existing 25/35/45% extra-hit damage. Neighbor aura, penetration and flipped Shield unchanged. Power estimator uses the increased strike count.
