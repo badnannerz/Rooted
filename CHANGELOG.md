@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.53 — Formations balance
+
+- Pure/Speed: Purple damage multipliers reduced 20%; Black grants living neighbors outgoing retaliation +25/40/60% at full coverage. Yellow, Green, Orange and standard Pentagon gain 10/15/20% physical armor penetration each, capped at 50% total. Bastion mitigation rises to 25/35/45%; flipped alternate unchanged.
+- 4,680 homogeneous, 10,368 mixed and 1,440 finalist battles completed; 768 additional paired Pentagon matchups. ZIP and syntax checks passed. Browser and remote deployment unverified.
+
 ## v2.52 — One-gold taunt toggle
 
 - Gray Shield toggles any effective taunt for 1g at Tier 3+, in Classic and Pure. CPU affordability and guide updated. Flip remains free. Local ZIP and all music retained; isolated action and syntax checks passed.
