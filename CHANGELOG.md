@@ -1,3 +1,9 @@
+## v2.73 — Formation Book
+
+- Dedicated searchable visual book of all 60 standard and flipped Arcane recipes, difficulty ratings, evolution previews, favorites and direct loading into either Lab team.
+- Full Formation Atlas remains accessible. All 60 recipes validated against engine; browser filter, favorites and independent Team B loading tests passed.
+- No combat balance or crafting changes.
+
 ## v2.72 — Pure merging overhaul
 
 - Shape merges cost 1g: same color, or hybrid plus direct parent (hybrid survives regardless of order).
