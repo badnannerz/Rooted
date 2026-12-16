@@ -1,5 +1,10 @@
 # ROOTED release history
 
+## v2.63 — Arcane formations Pure only
+
+- Disable Arcane formation detection, battle activation, titles and estimated Arcane power in Speed. Pure recipes and effects unchanged; guide specifies Pure-only. No changes to Grand Formations or ordinary alliances.
+- 396 targeted browser-engine assertions and 36 Speed combat smoke tests covering all 12 recipes and three evolution levels; no page errors. JavaScript syntax and ZIP integrity passed. Live deployment unverified.
+
 ## v2.62 — Casal Conduit
 
 - Preserves existing offensive color Echo; copies 80% of applicable personal support abilities before position weighting, strongest per ability. Converts weighted support power into splash, with Astral reactive healing and Reprisal. Splash bypasses physical and magic resistance, not shields or damage guards. Brown and Cyan unchanged.
