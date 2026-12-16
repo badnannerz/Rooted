@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.68 — All 60 Arcane formations and round-limited Flip
+
+- Nine new Pure-only flipped primary recipes for Four-point Star, Nonagon and Decagon; total 60 (30 standard, 30 flipped). Speed remains Arcane-free.
+- Flip stays free, but each arena player can flip only once per round. CPU and coach respect the restriction; Lab toggles remain unlimited.
+- 108 matched combat simulations and 1,723 checks; syntax and archive verification passed. Numerical balance remains provisional. Live deployment unverified.
+
 ## v2.67 — Second flipped Arcane wave
 
 - Twelve new Pure-only flipped recipes across Diamond, Shield, Three-point Star and Heptagon. 51/60 total. Speed remains Arcane-free.
