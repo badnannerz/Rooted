@@ -1,3 +1,9 @@
+## v2.71 — Crafting difficulty and Arcane balance
+
+- All 60 Arcane recipes have a displayed difficulty rating and band, based on sampled shop availability and modeled crafting routes.
+- 25 recipes receive targeted changes or evolution-effect tuning. Spirit Trident gains shared vampirism and stronger healing; Crimson Edge adds direct damage; Briar Rampart adds modest mitigation; Venom Cascade gains stacking penetration and damage.
+- 7,200 baseline and 3,600 candidate combat simulations (including reverted and superseded candidates); all 60 activation, orientation, and Speed exclusion checks pass. Mean absolute distance from provisional rarity-based target falls from 7.45 to 5.65 percentage points. Spirit Trident remains a follow-up target.
+
 ## v2.70 — Pure balance and Arcane retest
 
 - Diamond damage +95/135/150%; Decagon personal retaliation protection 15/30/55%, ally 4/7/11%; Star damage +55/75/75%.
