@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build289.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build289.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build290.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build290.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -92,3 +92,6 @@ v2.87 verifies the final collection HTML and compressed source hashes.
 
 
 v2.89 applies a verified combined v2.88/v2.89 delta, and packages the final HTML and music.
+
+
+v2.90 verifies the final HTML hash and packages all music; CPU Arena checkpoints use browser localStorage.

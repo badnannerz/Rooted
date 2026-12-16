@@ -1,3 +1,8 @@
+## v2.90 — CPU Arena checkpoints and tactical AI
+
+- Add one browser-local CPU Arena save slot, automatic checkpoints, Save & Exit, Continue Arena, overwrite confirmation and explicit abandon. Preserve recruits, shop, gold, round, standings, opponent and RNG state. Resolved battle resumes at next round; pause AUTO on resume. No online or Campaign checkpoints. Clear completed matches. Browser save/resume tests use a persistent-storage harness because live navigation is restricted.
+- Normal/Hard tactical crafting evaluates evolved splits and shop-to-army merges with power, counter potential, evolution value, slot safety and gold cost. Respect planned upgrades and scale pressure threshold to arena shape count. In 15 controlled recruitment scenarios, candidate boards scored 137/180 against old planner; no full tournament validation.
+
 ## v2.89 — Evolved crafting prices and live costs
 
 - Trim 1/2/3g and Add 2/4/6g for Normal/Gold/Platinum. Host action, affordability, CPU and advisor use identical cost. Inspecting a recruit shows exact crafting prices; eligible crafting tiles temporarily replace combat stats with exact price, including donor purchase for cross-zone merges. 1,416 rule assertions and browser pricing tests passed.
