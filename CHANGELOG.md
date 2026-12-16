@@ -1,3 +1,10 @@
+## v2.80 — On-demand shopkeeper advice
+
+- Move Coach and Build Paths from permanent Arena status strip into the clickable Sun shopkeeper. Preserve active formation status and optional shop highlights; responsive advice panel with back navigation.
+- v2.79: Pure 3s A–B–A shape patterns count as alternating, not pyramids; build paths exclude three-slot pyramids. Full 5/7 pyramids and Speed unchanged.
+- v2.78: Persistent Main Menu button with leave-match confirmation; collection progress retained.
+- Browser tests pass for nine viewport/army combinations; ZIP integrity passes.
+
 ## v2.77 — Portrait Arena layout
 
 - Expandable Pure crafting toolbar, 44px portrait buttons in four columns, vertical scrolling on short screens, landscape support.

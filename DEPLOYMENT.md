@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build277.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build277.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build280.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build280.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -65,3 +65,6 @@ v2.76 adds the eight-petal Octagon and nine-corner castle Nonagon silhouettes; e
 
 
 v2.77 applies portrait277.css and verifies the exact release HTML SHA-256.
+
+
+v2.80 chains the menu, three-slot pattern, and shopkeeper advice changes; each build verifies the release HTML hash.
