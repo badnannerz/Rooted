@@ -1,5 +1,11 @@
 # ROOTED release history
 
+## v2.59 — Crafting economy and Speed merge rules
+
+- Pure: Trim 1g, Add 2g; shape merge 1g for same color or 2g for different colors; color merge adds 1g. UI, shop-to-army merges and CPU planner use the updated costs.
+- Speed: one free merge combines corners and deterministic color; matching colors, hybrid plus parent, primary plus primary, and any primary plus secondary (Brown) are legal. Other pairs blocked. Equal evolution and 10-corner cap retained. Separate split scopes unchanged; CPU uses the same merge recipe.
+- 276 Pure and 5,623 Speed targeted pricing, recipe and action assertions passed with unrelated runtime hooks mocked. JavaScript syntax and ZIP integrity verified. Full browser checks blocked by environment; live deployment and arena economy balance unverified.
+
 ## v2.58 — Astral Reprisal
 
 - Astral gains 25/20/10% extra retaliation damage and vampirism on actual counter HP damage, half to neighbors before positional weighting; strongest Reprisal applies, additive with Black counter bonus. Wounds reduce healing and Reprisal cannot revive lost population. Existing abilities unchanged; applies to Pure and shared Speed engine. Updated descriptions and power estimate.
