@@ -1,3 +1,8 @@
+## v3.33 — Shape assembly difficulty
+
+- Shape rarity uses base corners, shop availability, length, skip width and inverted-pyramid construction. Alternating pairs rank one tier above either matching host; consecutive ladders and pyramids cap at Epic.
+- All 217 shape recipes checked for matching book/Arena rarity, reverse ladder consistency and alternating-vs-host ordering. 84 ratings changed; existing rarity-scaled rewards follow the new ratings. Added 'Why this rarity?' explanations. No new full combat tournament in this release.
+
 ## v3.32 — Shape rarity and skip-level patterns
 
 - Shape hosts and alternating shapes capped at Epic. Consecutive pyramids capped at Epic; Legendary shape recipes include 29 skip-step pyramids and 8 difficult ladders.
