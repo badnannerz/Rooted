@@ -1,3 +1,8 @@
+## v3.27 — Grove Arena shading
+
+- Optional Grove Arena now mirrors the title-screen dark gradient, with an additional 15% dark wash and a portrait-specific gradient. Foreground controls and recruits are unaffected; background animation is retained.
+- No gameplay changes. Local browser Arena startup and ZIP integrity verified.
+
 ## v3.26 — Formation rarity overhaul
 
 - Recipe difficulty estimates use shop tier availability, relative crafting effort, shape requirements and grand color-vote likelihood; thresholds are calibrated by family without splitting equal scores.
