@@ -1,3 +1,10 @@
+## v2.98 — Confluence Valley and Formation Workshops
+
+- Adds seven Area 4 encounters, five-recruit armies, Tier 4, Lightning Bolts, Rainbow evolution, ladder/pyramid puzzles and a three-player championship.
+- Adds exact-army crafting workshops in Areas 1–4 with fixed shops, budgets, live target slot feedback, restart and three-star objectives.
+- Adds animated turquoise river and emerald geometric scenery; original music preserved.
+- Five scripted combat trials and four workshops tested with three-star solutions; controlled championship victory verifies progression.
+
 ## v2.97 — Ironroot Mountains
 
 - Adds six Area 3 encounters, White/Black/Brown support lessons, Hexagons, Guardian Grove and Divine Sanctuary challenges.

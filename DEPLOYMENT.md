@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build297.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build297.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build298.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build298.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -104,3 +104,6 @@ v2.96 reconstructs the exact tested release using the verified v2.93 baseline an
 
 
 v2.97 reconstructs the tested release from the verified v2.96 baseline and `rooted297-delta.md`; SHA-256 checks enforce source integrity.
+
+
+v2.98 reconstructs the tested release from the verified v2.97 baseline and `rooted298-delta.md`; SHA-256 checks enforce source integrity.

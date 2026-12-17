@@ -86,3 +86,8 @@ Build with `python3 build296.py dist rooted.zip`. Formation Journey now has a pe
 ## Current release — v2.97
 
 Build with `python3 build297.py dist rooted.zip`. Formation Journey's Foundations act now contains 18 encounters across three completed regions, culminating in Ironroot Mountains, the 3s Mastery Medal, and Confluence Valley preview. Adds support lessons, Arcane puzzles and a four-player championship. All original music and other modes remain intact.
+
+
+## Current release — v2.98
+
+Build with `python3 build298.py dist rooted.zip`. Formation Journey includes four complete regions, 28 encounters and 84 possible stars. Confluence Valley introduces five-recruit armies, Lightning Bolts, Rainbow evolution, and a three-player championship. Every playable region now includes a fixed-shop crafting puzzle with exact target slots, budget, restart and persistent stars. All original music and other modes remain intact.
