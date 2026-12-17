@@ -1,3 +1,9 @@
+## v3.35 — Arcade audio startup reliability
+
+- Arcade Cozy compressed to 48 kbps stereo, 313 KB, full 52 seconds retained. New asset name avoids stale cached audio.
+- Preload before playback; respect first user activation, including touch release and click. Bounded automatic retry after transient playback failure; recover on subsequent interactions.
+- Local Chromium test with actual audio bytes and injected transient failure passed cold startup, retry, mute/resume and cabinet switching. ZIP and audio checksums verified. Live hosting not tested.
+
 ## v3.34 — Color formation assembly rarity
 
 - Models actual shop odds, legal color merge paths, recruitment consumption, support splits, compatible substitutions and tier access for tribes, color alliances and Menagerie links.
