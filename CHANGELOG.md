@@ -1,3 +1,11 @@
+## v3.24 — Resonant Collective and formation collection
+
+- All-Casal deployed tribes mirror opposing native powers at 90% and share 45% with adjacent living allies, with caps and no recursive copies.
+- Targeted Olive, Casal support and selected offensive alliance tuning.
+- Formation Book includes rarity filters and discovery/win tracking for 21 tribes and 231 alliances. All 252 recipes tested.
+- Added tribe and collection milestone achievements; existing records retained.
+- Exact release HTML checksum verified by build324.py.
+
 ## v3.23 — Base-color balance
 
 - Isolated formation-free combat tests: 4,320 baseline, 4,320 first-pass, 4,320 final battles, all completed without engine errors.
