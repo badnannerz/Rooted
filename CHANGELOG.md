@@ -1,3 +1,9 @@
+## v3.20 — Grove Arena
+
+- Grove is the default Arena appearance: black background, geometric trees, understated recruit tiles, plain-text controls.
+- Settings > Arena appearance selects Grove or Original; choice persists locally.
+- Journey world styling and game rules unchanged. Exact release SHA-256 validated by build320.py.
+
 ## v3.19 — Alliances, tribes and Sunny
 
 - 231 named color alliances, including 135 new pairings, and nine specialized tribe identities.
