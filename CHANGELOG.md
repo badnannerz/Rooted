@@ -1,3 +1,9 @@
+## v3.31 — Shape formation balance and Arcane orientation
+
+- Rarity-scaled starting stat budgets for shape hosts, alternating shape alliances, ladders and pyramids; preserves stat distributions while limiting extreme mastery stacking. Speed excluded.
+- Every Arcane recipe explicitly identifies its required anchor orientation; companions accept either orientation. All 60 recognized in browser tests.
+- Sampled 217 shape recipes with individual bonuses enabled/disabled, 1,736 battles per final comparison version. Normal and Gold; not exhaustive. Existing collection and rarity assignments retained.
+
 ## v3.30 — Formation Book combat benefits
 
 - Expanded details for every recipe: actual Grand effects, tribe and alliance perks, shape tactics, Menagerie links, Arcane abilities, and stat bonuses.

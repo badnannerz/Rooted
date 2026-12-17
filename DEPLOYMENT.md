@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build330.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build330.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build331.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build331.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -194,3 +194,6 @@ v3.29 applies the checksum-verified Grove animation fix.
 
 
 v3.30 adds the checksum-verified Formation Book descriptions.
+
+
+v3.31 applies checksum-verified shape formation balance and Arcane orientation text.
