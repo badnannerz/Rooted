@@ -1,3 +1,10 @@
+## v2.97 — Ironroot Mountains
+
+- Adds six Area 3 encounters, White/Black/Brown support lessons, Hexagons, Guardian Grove and Divine Sanctuary challenges.
+- Adds the 3s Mastery Medal, two career achievements, and Confluence Valley unlock.
+- Adds animated crystalline mountains and themed battle scenery; all original audio preserved.
+- Five scripted challenges tested with winning three-star solutions; controlled championship victory verifies unlock and save flow.
+
 ## v2.96 — Chromatic Woods
 
 - Includes v2.94 campaign foundation and v2.95 Seedling Grove chapter.

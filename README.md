@@ -81,3 +81,8 @@ Build with `python3 build293.py dist rooted.zip`. This incorporates v2.91 visual
 ## Current release — v2.96
 
 Build with `python3 build296.py dist rooted.zip`. Formation Journey now has a persistent eight-region map and twelve playable encounters across Seedling Grove and Chromatic Woods. Includes campaign checkpoints, three-star challenges, regional medals, color crafting tutorials, and prism-themed scenery. Other modes and all original music remain intact.
+
+
+## Current release — v2.97
+
+Build with `python3 build297.py dist rooted.zip`. Formation Journey's Foundations act now contains 18 encounters across three completed regions, culminating in Ironroot Mountains, the 3s Mastery Medal, and Confluence Valley preview. Adds support lessons, Arcane puzzles and a four-player championship. All original music and other modes remain intact.
