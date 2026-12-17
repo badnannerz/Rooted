@@ -1,3 +1,10 @@
+# v3.42
+
+- Support odds 18/20/22/24% at tiers 3–6.
+- Pink, Olive, Casal each 1.2667/1.7/2.2% at tiers 4–6; greater supports individually rarer than these hybrids.
+- Arena and Speed use the same new color progression; Formation Book rarity calculator and guide updated. Shape, Rainbow, Gold and audio assets unchanged.
+- Tier 5 Pink chance per full refresh: 9.7138%, including the existing 4% Rainbow replacement. 200,000 simulated refreshes: 9.6235%.
+
 # v3.41
 
 - Persistent Arena drag controller and cleanup; drag recruits into shop to sell.

@@ -168,9 +168,12 @@ Build with `python3 build312.py dist rooted.zip`. Portrait Journey maps are stre
 Build with `python3 build313.py dist rooted.zip`. The Crossroads expands with campaign unlocks, including regional art, bridge and mountain connections, and a separate celestial hub beyond the Citadel. Shorter stage gaps, zoom toggle, clickable Sunny with 32 world-specific tips and jokes, nine assigned adventure tracks and independent Formations menu/Arena music selectors. Eight new tracks compressed to 3,415,805 bytes total.
 
 
-## Current release — v3.41
+## Current release — v3.42
 
-Build with `python3 build341.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
+Build with `python3 build342.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
 
 
-v3.41: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
+v3.42: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
+
+
+v3.42: progressive support availability 18/20/22/24% at tiers 3–6; lesser hybrids prioritized above greater supports.
