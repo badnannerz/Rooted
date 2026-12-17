@@ -1,3 +1,10 @@
+## v3.32 — Shape rarity and skip-level patterns
+
+- Shape hosts and alternating shapes capped at Epic. Consecutive pyramids capped at Epic; Legendary shape recipes include 29 skip-step pyramids and 8 difficult ladders.
+- All 162 existing ladders/pyramids expose their exact searchable sequence, orientation, step and tactical reward. Existing discovery keys preserved.
+- Rarity-scaled stat and tactic rewards include evolution scaling and reduced overlapping side-ladder bonuses. Speed excluded from combat tuning.
+- 50,916 round-robin battles across 217 recipes in their smallest compatible arena size, all three evolution levels and both starting sides, with no errors. Separate bonus-off checks confirm several outliers still need tuning.
+
 ## v3.31 — Shape formation balance and Arcane orientation
 
 - Rarity-scaled starting stat budgets for shape hosts, alternating shape alliances, ladders and pyramids; preserves stat distributions while limiting extreme mastery stacking. Speed excluded.
