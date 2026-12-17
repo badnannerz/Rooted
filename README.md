@@ -116,3 +116,8 @@ Build with `python3 build302.py dist rooted.zip`. Formation Journey now includes
 ## Current release — v3.03
 
 Build with `python3 build303.py dist rooted.zip`. Beyond the Root adds Champion's Gauntlet, a separate New Game+ replay of all 56 encounters with Expert Arenas, and Endless Root survival with independent 3s/5s/7s saves and personal records. Unlocks after defeating the Eternal Root. Original campaign and music are preserved.
+
+
+## Current release — v3.04
+
+Build with `python3 build304.py dist rooted.zip`. Campaign refinement adds the defensive Four-point Crown without changing its abilities, gentler early championships, corrected campaign CPU difficulty and preserved rare/frozen shop recruits. Recruitment shows star objectives; Endless Root has coordinated late Platinum waves and explicit victory fatigue from wave 30. All eight workshops retain their verified solutions. Original campaign progress and music are preserved.

@@ -1,3 +1,11 @@
+## v3.04 — Campaign Refinement
+
+- Renames defensive Nonagon to Four-point Crown, with four peaks and nine vertices; preserves stance, stats and Arcane recipes.
+- Eases Grove, Woods and first 5s championships, changes the first mastery objective, respects encounter CPU difficulty, preserves rare and frozen recruits, and recomputes shop base stats.
+- Displays star objectives during recruitment and highlights champion identity.
+- Adds coordinated Platinum formations and disclosed victory fatigue from Endless wave 30.
+- All eight workshop solutions, 56 encounters, 168 star objectives, 60 Arcane recipes, frozen stock, fatigue checkpoint recovery and Crown rendering verified in Chromium. All 13 inline scripts pass syntax checks. Single-seed championship simulations are preliminary; full balance certification remains open.
+
 ## v3.03 — Beyond the Root
 
 - Adds persistent five-recruit Champion's Gauntlet against eight escalating champion rosters.
