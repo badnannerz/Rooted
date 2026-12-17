@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build344.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build344.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build345.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build345.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -236,3 +236,6 @@ v3.43 applies the checksum-verified career progression update.
 
 
 v3.44 adds the Formation Builder via checksum-verified compressed JavaScript and validates the final release HTML.
+
+
+v3.45 applies the checksum-verified Lab strategic search and tier-cost update.

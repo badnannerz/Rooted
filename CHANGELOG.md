@@ -1,3 +1,10 @@
+# v3.45
+
+- Quick/Deep/Expert search depths, up to 30/90/180 candidates, independent finalist and original-team comparisons, up to three ranked recommendations.
+- Optimize existing formations with individual slot locks, fixed evolution budgets, cancellation and matchup statistics.
+- Restored starting shop upgrade costs 5/6/8/10/12g; loser gold remains disabled through recruitment round 5. Other assets unchanged.
+- Verified final ZIP integrity and deterministic reconstruction from v3.44.
+
 # v3.44
 
 - Offline Formation Builder: natural-language descriptions, named recipes, patterns, evolution and flipped shapes; preview before applying to either team.
