@@ -151,3 +151,8 @@ Build with `python3 build309.py dist rooted.zip`. Pure Formations now has round 
 ## Current release — v3.10
 
 Build with `python3 build310.py dist rooted.zip`. All eight Journey regions now have walkable tile-based overworlds, a bouncing Circle avatar with fading hyphen trails, branching encounter paths, slowly breathing geometry and ephemeral flowers. Sunny accompanies the player; victories advance the avatar to the next main stage. Developer preview reveals all maps without unlocking battles or awarding progress.
+
+
+## Current release — v3.11
+
+Build with `python3 build311.py dist rooted.zip`. Journey now has the Crossroads hub, eight world portals and three persistent landmark discoveries. Portrait maps occupy the full viewport and scroll vertically; dedicated roads avoid unrelated stage markers. The player is a faceless bouncing Circle with fading trails. Binary Grove is the shared adventure theme, compressed to 551,227 bytes, with per-world music configuration. Battle music is unchanged.

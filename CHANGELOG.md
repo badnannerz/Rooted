@@ -1,3 +1,10 @@
+## v3.11 — The Crossroads
+
+- Adds an explorable central hub with eight portals and three discoverable landmarks, Sunny commentary, persistent discoveries and locked-world preview support.
+- Adds full-screen vertical portrait maps, camera follow, landscape layout, faceless Circle and dedicated travel junctions separating stage nodes from through-roads.
+- Adds the shared Binary Grove adventure theme, 24 kbps MP3 (551,227 bytes), with per-world configuration. Original three music assets unchanged.
+- Chromium tests verify hub exploration, locks, portrait and landscape layout, forge entry and developer preview. All 1,160 origin/destination routes tested for connectivity and clearance from unrelated encounter markers. Source and audio checksums verified.
+
 ## v3.10 — The Little Circle's Journey
 
 - Keeps the eight-region world menu and introduces distinct walkable layouts for all eight worlds, preserving regional art and encounters.
