@@ -1,3 +1,8 @@
+## v3.38 — Restore Arcade Cozy audio quality
+
+- Rebuilt the two-second equal-power crossfade directly from the original 192 kbps stereo MP3, exporting at 192 kbps stereo (1.20 MB, 50 seconds). Retains mobile audio activation and retry fixes. Seedling Grove and other soundtracks unchanged pending original recording.
+- ZIP integrity and audio/HTML checksums verified; live playback not tested.
+
 ## v3.37 — Journey briefing pop-ups and Grove Arena
 
 - Sunny's overworld and encounter narration, lessons, star objectives and workshop target armies are dismissible modal pages rather than persistent Arena panels. Objectives can be reopened from the top bar; workshop reset remains available.
