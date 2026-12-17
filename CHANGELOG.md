@@ -1,3 +1,10 @@
+## v3.19 — Alliances, tribes and Sunny
+
+- 231 named color alliances, including 135 new pairings, and nine specialized tribe identities.
+- Casal alliances emphasize support borrowing, with nonrecursive sharing; Bloodpetal Eclipse replaces the proposed Blood Moon name.
+- Long-press recruit inspection presents Sunny's simplified color and shape explanations with a More details button.
+- Build verifies exact release HTML SHA-256; existing audio preserved.
+
 ## v3.18 — Title, economy and compact Arena
 
 - Title screen uses Seedling Grove scenery and grouped navigation.
