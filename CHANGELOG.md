@@ -1,3 +1,10 @@
+## v3.25 — Unified formation rarity
+
+- All 675 tribes, color and shape alliances, and grand recipes have rarity classifications and collection progress tracking. Other catalog families also have rarity labels.
+- Shared rarity colors in Formation Book titles, active formation names, recruitment celebrations, and battle introduction effects. Higher rarities use more elaborate celebrations.
+- Existing discovery and battle records retained. All 675 recipes verified for recognition, collection, wins and rarity consistency.
+- No combat balance changes. Exact release checksum verified by build325.py.
+
 ## v3.24 — Resonant Collective and formation collection
 
 - All-Casal deployed tribes mirror opposing native powers at 90% and share 45% with adjacent living allies, with caps and no recursive copies.
