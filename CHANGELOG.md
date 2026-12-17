@@ -1,3 +1,10 @@
+## v3.12 — A Longer Journey
+
+- Extends portrait maps with 270-unit spacing between destination rows, slow travel, and repeated regional scenery bands.
+- Adds square hub return portals at all eight world entrances, returning to the matching hub destination.
+- Restores Sunny's original geometric silhouette for shop, scouting, narration and report portraits.
+- Chromium verifies eight return portals, Sunny's three expressions, portrait sizing and all 1,160 routes; syntax and ZIP integrity checks passed. Audio unchanged.
+
 ## v3.11 — The Crossroads
 
 - Adds an explorable central hub with eight portals and three discoverable landmarks, Sunny commentary, persistent discoveries and locked-world preview support.

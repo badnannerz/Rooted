@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build311.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build311.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build312.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build312.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -146,3 +146,6 @@ v3.10 reconstructs the verified v3.09 source with `rooted310-delta.md`; SHA-256 
 
 
 v3.11 reconstructs the verified v3.10 source from `rooted311-delta.md` and includes the compressed `binary-grove.mp3`; SHA-256 checks validate both assets.
+
+
+v3.12 reconstructs the verified v3.11 source with `rooted312-delta.md`; SHA-256 checks validate the source and existing Binary Grove audio.

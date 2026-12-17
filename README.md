@@ -156,3 +156,8 @@ Build with `python3 build310.py dist rooted.zip`. All eight Journey regions now 
 ## Current release — v3.11
 
 Build with `python3 build311.py dist rooted.zip`. Journey now has the Crossroads hub, eight world portals and three persistent landmark discoveries. Portrait maps occupy the full viewport and scroll vertically; dedicated roads avoid unrelated stage markers. The player is a faceless bouncing Circle with fading trails. Binary Grove is the shared adventure theme, compressed to 551,227 bytes, with per-world music configuration. Battle music is unchanged.
+
+
+## Current release — v3.12
+
+Build with `python3 build312.py dist rooted.zip`. Portrait Journey maps are stretched vertically with staggered destinations, slower travel, and more ambient scenery. Each world has a square Crossroads return portal; returning places the player beside the matching world portal. Sunny consistently uses the original six-ray hexagonal design. Original audio and gameplay preserved.
