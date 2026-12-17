@@ -1,3 +1,10 @@
+## v3.03 — Beyond the Root
+
+- Adds persistent five-recruit Champion's Gauntlet against eight escalating champion rosters.
+- Adds New Game+ with separate unlocks and stars, Expert Arenas and all shape/tier availability; fixed challenges retain original solutions.
+- Adds Endless Root survival for 3s, 5s and 7s, with separate checkpoints and records, evolving enemy rosters and health attrition.
+- Chromium tests verify Gauntlet opening, controlled stage transitions, elimination, all survival sizes, save/resume and New Game+ record isolation. Full natural runs remain untested.
+
 ## v3.02 — The Eternal Root
 
 - Completes the eight-region Formation Journey with seven final encounters, Tier 6, returning champions, half-health challenge and eight-player final championship.

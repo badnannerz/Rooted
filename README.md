@@ -111,3 +111,8 @@ Build with `python3 build301.py dist rooted.zip`. Formation Journey includes sev
 ## Current release — v3.02
 
 Build with `python3 build302.py dist rooted.zip`. Formation Journey now includes all eight regions, 56 encounters, 168 possible stars and eight crafting workshops. The Eternal Root adds Tier 6, returning champions, reduced-health and Platinum trials, an eight-player championship, 7s Mastery and Rootkeeper career title. Original music and other modes remain intact.
+
+
+## Current release — v3.03
+
+Build with `python3 build303.py dist rooted.zip`. Beyond the Root adds Champion's Gauntlet, a separate New Game+ replay of all 56 encounters with Expert Arenas, and Endless Root survival with independent 3s/5s/7s saves and personal records. Unlocks after defeating the Eternal Root. Original campaign and music are preserved.
