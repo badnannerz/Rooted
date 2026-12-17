@@ -1,3 +1,10 @@
+## v2.99 — Astral Marsh
+
+- Adds seven Area 5 encounters, Bastion, Astral/Spectral/Umbral lessons, a support-free trial and a four-player championship.
+- Adds Celestial Forge, the fifth fixed-shop workshop, with a 20-gold target involving hybrid and shape merges.
+- Adds animated violet and turquoise celestial marsh scenery, two achievements and Gilded Citadel unlock.
+- Five scripted combat trials and the workshop tested with three-star solutions; controlled championship victory verifies progression.
+
 ## v2.98 — Confluence Valley and Formation Workshops
 
 - Adds seven Area 4 encounters, five-recruit armies, Tier 4, Lightning Bolts, Rainbow evolution, ladder/pyramid puzzles and a three-player championship.

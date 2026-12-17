@@ -91,3 +91,8 @@ Build with `python3 build297.py dist rooted.zip`. Formation Journey's Foundation
 ## Current release — v2.98
 
 Build with `python3 build298.py dist rooted.zip`. Formation Journey includes four complete regions, 28 encounters and 84 possible stars. Confluence Valley introduces five-recruit armies, Lightning Bolts, Rainbow evolution, and a three-player championship. Every playable region now includes a fixed-shop crafting puzzle with exact target slots, budget, restart and persistent stars. All original music and other modes remain intact.
+
+
+## Current release — v2.99
+
+Build with `python3 build299.py dist rooted.zip`. Formation Journey includes five complete regions, 35 encounters and 105 possible stars. Astral Marsh adds Tier 5, Bastion, hybrid support lessons, a fixed-shop hybrid workshop, and a four-player championship. All original music and other modes remain intact.
