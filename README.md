@@ -168,30 +168,33 @@ Build with `python3 build312.py dist rooted.zip`. Portrait Journey maps are stre
 Build with `python3 build313.py dist rooted.zip`. The Crossroads expands with campaign unlocks, including regional art, bridge and mountain connections, and a separate celestial hub beyond the Citadel. Shorter stage gaps, zoom toggle, clickable Sunny with 32 world-specific tips and jokes, nine assigned adventure tracks and independent Formations menu/Arena music selectors. Eight new tracks compressed to 3,415,805 bytes total.
 
 
-## Current release — v3.48
+## Current release — v3.49
 
-Build with `python3 build348.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
-
-
-v3.48: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
+Build with `python3 build349.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
 
 
-v3.48: progressive support availability 18/20/22/24% at tiers 3–6; lesser hybrids prioritized above greater supports.
+v3.49: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
 
 
-v3.48: slower career XP curve; level 50 cap at 142,100 XP; existing XP retained.
+v3.49: progressive support availability 18/20/22/24% at tiers 3–6; lesser hybrids prioritized above greater supports.
 
 
-v3.48: Formation Builder in Pure Lab, with descriptive previews, named recipes and bounded real-combat strategic searches.
+v3.49: slower career XP curve; level 50 cap at 142,100 XP; existing XP retained.
 
 
-v3.48: deeper Formation Lab strategic searches, ranked alternatives and locked slots; restored shop tier costs 5/6/8/10/12, catch-up gold from round 6.
+v3.49: Formation Builder in Pure Lab, with descriptive previews, named recipes and bounded real-combat strategic searches.
 
 
-v3.48: show all scripted Journey shop stock up front; depleted slots remain visible.
+v3.49: deeper Formation Lab strategic searches, ranked alternatives and locked slots; restored shop tier costs 5/6/8/10/12, catch-up gold from round 6.
 
 
-v3.48: Arena health defaults 100/125/150 for 3/5/7 recruits; custom HP remains supported.
+v3.49: show all scripted Journey shop stock up front; depleted slots remain visible.
 
 
-v3.48: dedicated Counters tab, shape/color/formation filters, paginated tested counters, either-team loading and measured explanations.
+v3.49: Arena health defaults 100/125/150 for 3/5/7 recruits; custom HP remains supported.
+
+
+v3.49: dedicated Counters tab, shape/color/formation filters, paginated tested counters, either-team loading and measured explanations.
+
+
+v3.49: provisional Phase 2 Pure secondary counter triangle and consecutive-ladder matchup bonus.

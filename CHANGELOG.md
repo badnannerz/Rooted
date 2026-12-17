@@ -1,3 +1,10 @@
+# v3.49
+
+- Pure: Green > Purple > Orange > Green; calibrate Green and Purple base damage and add conditional consecutive ladder vs same-corner formation advantage.
+- 64 paired-side battles per focused case before and after; 5-6-7 favorable matchup aggregate win rates Green 63.5%, Orange 71.9%, Purple 75%. Not all evolution-specific targets met.
+- Normal Green Star spam fell from 80/80 to 57/80 in a 21-color round robin; Cyan is now highest in this limited test (72/80).
+- Speed unaffected by new modifiers. Formation Book and counter effect labels updated. Phase 3 will examine primary specialization and chromatic tertiaries.
+
 # v3.48
 
 - Dedicated Counters tab with target A/B, shape/color inclusion and formation filters, no shop-tier restriction.
