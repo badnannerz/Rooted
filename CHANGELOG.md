@@ -1,3 +1,10 @@
+## v3.02 — The Eternal Root
+
+- Completes the eight-region Formation Journey with seven final encounters, Tier 6, returning champions, half-health challenge and eight-player final championship.
+- Adds Eternal Forge, a 44-gold seven-slot workshop requiring Platinum and Gold evolution, color and hybrid merges, and shape crafting.
+- Adds 7s Mastery, Rootkeeper career title, finale presentation, two achievements and golden-violet geometric world-tree art.
+- Two fixed combat trials and the workshop verified with three-star solutions; ten natural Arena rounds verify adaptive and economic recruitment; controlled Arena victories verify checkpoint and completion flow.
+
 ## v3.01 — Shattered Expanse
 
 - Adds seven Area 7 encounters, seven-recruit armies, Star, Solar Crown and Tidal Constellation lessons, and a four-player championship.
