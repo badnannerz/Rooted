@@ -1,3 +1,8 @@
+## v3.30 — Formation Book combat benefits
+
+- Expanded details for every recipe: actual Grand effects, tribe and alliance perks, shape tactics, Menagerie links, Arcane abilities, and stat bonuses.
+- All 1,428 catalog entries returned nonempty descriptions in browser checks. Rarity, discoveries, and combat remain unchanged.
+
 ## v3.29 — Continuous Grove breathing
 
 - Arena uses the menu's real 4-second scale/opacity pulse and 5-second floating motif animation. Corrected the undefined drift keyframe on both menu and Arena.
