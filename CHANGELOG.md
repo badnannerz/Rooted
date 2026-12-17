@@ -1,3 +1,9 @@
+## v3.37 — Journey briefing pop-ups and Grove Arena
+
+- Sunny's overworld and encounter narration, lessons, star objectives and workshop target armies are dismissible modal pages rather than persistent Arena panels. Objectives can be reopened from the top bar; workshop reset remains available.
+- Seedling Grove encounters automatically use the same shaded, animated Grove Arena artwork, independent of the regular Arena appearance preference. Other Journey world themes remain unchanged.
+- Compact portrait top bar preserves normal Arena board height. Browser verified pop-up sequence, dismissal across redraws, objective reopening, map Sunny, workshop target preview, landscape/portrait board and shop dimensions, and continuous Grove animation. No combat or save-format changes.
+
 ## v3.36 — Arcade music crossfade
 
 - Arcade Cozy now has a baked two-second equal-power overlap between the original ending and opening. The approximately one-measure overlap produces a 50-second, 301 KB stereo MP3 at 48 kbps; first playback starts at the second measure. No second audio stream required.
