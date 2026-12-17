@@ -1,3 +1,11 @@
+## v3.23 — Base-color balance
+
+- Isolated formation-free combat tests: 4,320 baseline, 4,320 first-pass, 4,320 final battles, all completed without engine errors.
+- Reduced Chartreuse, Cyan, Magenta and Indigo attack/splash coefficients; improved Amber.
+- Olive counters each incoming direct strike while alive at 52/60/68% strength with extra native-type penetration; counter damage cannot trigger another counter. Enemy retaliation protection still applies.
+- Casal copies 100% of weighted native support abilities and converts 115% of its support-power budget into splash. No named alliance or tribe recipes changed.
+- Exact tested release checksum verified by build323.py.
+
 ## v3.22 — Mirrored animated Grove Arena
 
 - Optional Grove Arena reuses the exact live title-screen SVG, horizontally mirrored with the sun on the left, including drifting details and breathing animation.
