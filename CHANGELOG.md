@@ -1,3 +1,8 @@
+## v3.40 — Full Journey soundtrack restoration
+
+- Restored all eight remaining Journey tracks from supplied originals at approximately 173–201 kbps stereo, 48 kHz. Audio streams preserved without re-encoding; checksums verified. All 13 soundtracks now retain high quality. Arcade Cozy's crossfade preserved.
+- Build reconstructs eight original-quality files from 50 checksum-verified binary parts. ZIP integrity passed; no gameplay changes.
+
 ## v3.39 — Restore Binary Grove music
 
 - Main menu and Seedling Grove now use the supplied original Binary Grove audio stream, approximately 179 kbps stereo at 48 kHz. Metadata removed without re-encoding; stream hash verified.
