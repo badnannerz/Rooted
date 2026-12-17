@@ -1,3 +1,8 @@
+# v3.47
+
+- Arena starting HP defaults to 100/125/150 for 3s/5s/7s. Changing recruit size updates recommended starting HP; manual override remains supported.
+- Explicit scripted health and saved games unchanged. Verified health mapping, UI change handler, script syntax and ZIP integrity.
+
 # v3.46
 
 - Scripted Journey shops display every predetermined recruit instead of hiding excess stock behind tier slots. Purchased offers leave empty slots; standard Arena shop behavior is unchanged.
