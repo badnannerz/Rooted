@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build340.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build340.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build341.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build341.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -224,3 +224,6 @@ v3.39 reconstructs the original-quality Binary Grove soundtrack from seven check
 
 
 v3.40 reconstructs eight original-quality Journey tracks from checksum-verified assets.
+
+
+v3.41 applies the checksum-verified Arena interaction and economy update.

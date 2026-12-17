@@ -1,3 +1,9 @@
+# v3.41
+
+- Persistent Arena drag controller and cleanup; drag recruits into shop to sell.
+- Preserve opponent scouting on recruitment updates; hide friend microphone; reversible readiness; corner count labels.
+- Loss bonus starts in recruitment round 6. Upgrade costs 5/7/9/11/13g, same round discount.
+
 ## v3.40 — Full Journey soundtrack restoration
 
 - Restored all eight remaining Journey tracks from supplied originals at approximately 173–201 kbps stereo, 48 kHz. Audio streams preserved without re-encoding; checksums verified. All 13 soundtracks now retain high quality. Arcade Cozy's crossfade preserved.
