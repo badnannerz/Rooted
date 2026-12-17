@@ -1,3 +1,8 @@
+## v3.36 — Arcade music crossfade
+
+- Arcade Cozy now has a baked two-second equal-power overlap between the original ending and opening. The approximately one-measure overlap produces a 50-second, 301 KB stereo MP3 at 48 kbps; first playback starts at the second measure. No second audio stream required.
+- Preserves v3.35 startup and retry behavior. Local Chromium playback and loop-boundary tests passed; ZIP integrity verified. Live deployment not tested.
+
 ## v3.35 — Arcade audio startup reliability
 
 - Arcade Cozy compressed to 48 kbps stereo, 313 KB, full 52 seconds retained. New asset name avoids stale cached audio.
