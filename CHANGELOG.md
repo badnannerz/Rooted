@@ -1,3 +1,9 @@
+## v3.39 — Restore Binary Grove music
+
+- Main menu and Seedling Grove now use the supplied original Binary Grove audio stream, approximately 179 kbps stereo at 48 kHz. Metadata removed without re-encoding; stream hash verified.
+- Audio audit: Arcade Cozy 192 kbps stereo; Banana Blitz, Blade & Step and Formations approximately 175–179 kbps stereo. Hub World and seven remaining Journey world tracks are 24 kbps mono, pending original recordings. No other audio modified.
+- ZIP integrity and audio/HTML checksums verified. Live deployment not tested.
+
 ## v3.38 — Restore Arcade Cozy audio quality
 
 - Rebuilt the two-second equal-power crossfade directly from the original 192 kbps stereo MP3, exporting at 192 kbps stereo (1.20 MB, 50 seconds). Retains mobile audio activation and retry fixes. Seedling Grove and other soundtracks unchanged pending original recording.
