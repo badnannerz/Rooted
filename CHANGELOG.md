@@ -1,3 +1,9 @@
+## v3.00 — Gilded Citadel
+
+- Adds seven Area 6 encounters, Ninja Star, Gold and Platinum fusion lessons, normal-only challenge, and six-player championship.
+- Adds economic AI strategies, Royal Mint fixed-shop workshop with a 32-gold budget, golden scenery, two achievements, and 5s Mastery unlock.
+- Three scripted combat trials and workshop tested with three-star solutions; controlled Arena victories verify progression. Nine rounds of a six-player match verify economic differentiation.
+
 ## v2.99 — Astral Marsh
 
 - Adds seven Area 5 encounters, Bastion, Astral/Spectral/Umbral lessons, a support-free trial and a four-player championship.

@@ -96,3 +96,8 @@ Build with `python3 build298.py dist rooted.zip`. Formation Journey includes fou
 ## Current release — v2.99
 
 Build with `python3 build299.py dist rooted.zip`. Formation Journey includes five complete regions, 35 encounters and 105 possible stars. Astral Marsh adds Tier 5, Bastion, hybrid support lessons, a fixed-shop hybrid workshop, and a four-player championship. All original music and other modes remain intact.
+
+
+## Current release — v3.00
+
+Build with `python3 build300.py dist rooted.zip`. Formation Journey includes six complete regions, 42 encounters and 126 possible stars. Gilded Citadel adds Ninja Star, Gold and Platinum lessons, distinct economic rivals, Royal Mint crafting workshop and six-player championship. All original music and other modes remain intact.
