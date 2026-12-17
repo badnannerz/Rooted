@@ -1,3 +1,8 @@
+## v3.28 — Arcade Cozy
+
+- Added the supplied 52-second Arcade Cozy track, compressed to 80 kbps stereo MP3 (521 KB), looping in the arcade hub.
+- Existing cabinet and Journey music, audio preferences and combat remain unchanged. Build validates HTML and audio checksums.
+
 ## v3.27 — Grove Arena shading
 
 - Optional Grove Arena now mirrors the title-screen dark gradient, with an additional 15% dark wash and a portrait-specific gradient. Foreground controls and recruits are unaffected; background animation is retained.

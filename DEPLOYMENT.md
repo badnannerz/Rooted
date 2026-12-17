@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build327.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build327.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build328.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build328.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -185,3 +185,6 @@ v3.26 updates formation rarity thresholds and Arcane browser using a checksum-ve
 
 
 v3.27 updates the optional Grove shading with a checksum-verified patch.
+
+
+v3.28 adds the checksum-verified Arcade Cozy MP3 and hub music routing.
