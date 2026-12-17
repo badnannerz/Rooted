@@ -168,15 +168,18 @@ Build with `python3 build312.py dist rooted.zip`. Portrait Journey maps are stre
 Build with `python3 build313.py dist rooted.zip`. The Crossroads expands with campaign unlocks, including regional art, bridge and mountain connections, and a separate celestial hub beyond the Citadel. Shorter stage gaps, zoom toggle, clickable Sunny with 32 world-specific tips and jokes, nine assigned adventure tracks and independent Formations menu/Arena music selectors. Eight new tracks compressed to 3,415,805 bytes total.
 
 
-## Current release — v3.43
+## Current release — v3.44
 
-Build with `python3 build343.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
-
-
-v3.43: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
+Build with `python3 build344.py dist rooted.zip`. World music continues through Journey recruitment, battles, crafting and results without restarting. Regular Arena and menu music selectors are unchanged. All audio assets and tier-up prices are unchanged.
 
 
-v3.43: progressive support availability 18/20/22/24% at tiers 3–6; lesser hybrids prioritized above greater supports.
+v3.44: stable multiplayer drag/scouting, reversible readiness, corner labels, shop-drop selling, revised gold progression.
 
 
-v3.43: slower career XP curve; level 50 cap at 142,100 XP; existing XP retained.
+v3.44: progressive support availability 18/20/22/24% at tiers 3–6; lesser hybrids prioritized above greater supports.
+
+
+v3.44: slower career XP curve; level 50 cap at 142,100 XP; existing XP retained.
+
+
+v3.44: Formation Builder in Pure Lab, with descriptive previews, named recipes and bounded real-combat strategic searches.

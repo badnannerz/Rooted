@@ -1,3 +1,9 @@
+# v3.44
+
+- Offline Formation Builder: natural-language descriptions, named recipes, patterns, evolution and flipped shapes; preview before applying to either team.
+- Strategic generator interprets supported goal phrases and uses configurable roster, evolution, color, shop-tier and power constraints. Screens up to 30 candidates, validates up to five finalists with eight independent-seed battles each.
+- Browser-tested descriptive examples, preview/apply and constrained search. Existing gameplay and music unchanged.
+
 # v3.43
 
 - Career progression starts at 500 XP and increases by 100 XP per level. Level 50 is the maximum, requiring 142,100 total XP.
