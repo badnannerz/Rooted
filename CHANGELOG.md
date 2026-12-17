@@ -1,3 +1,9 @@
+## v3.26 — Formation rarity overhaul
+
+- Recipe difficulty estimates use shop tier availability, relative crafting effort, shape requirements and grand color-vote likelihood; thresholds are calibrated by family without splitting equal scores.
+- Grand and Arcane begin at Rare; 29 of 378 grand recipes and 18 of 231 color alliances are Legendary. 98 of 1,428 catalog recipes are Legendary overall.
+- Arcane browser uses unified rarity filters and colors; book and Arena use shared rarity lookup. All 1,428 entries verified for recognition and rarity agreement. No combat changes.
+
 ## v3.25 — Unified formation rarity
 
 - All 675 tribes, color and shape alliances, and grand recipes have rarity classifications and collection progress tracking. Other catalog families also have rarity labels.
