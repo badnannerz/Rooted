@@ -146,3 +146,8 @@ Build with `python3 build308.py dist rooted.zip`. Both split recruits sell for a
 ## Current release — v3.09
 
 Build with `python3 build309.py dist rooted.zip`. Pure Formations now has round and tournament reports featuring peak deployed army, highest estimated power, actual damage MVP, achievements and existing career XP/rank progress. Sunny narrates all eight Journey worlds and encounter openings, with dismissible reactions. Manual CPU battles offer Continue; automated and online play retain automatic pacing and can review the last battle during recruitment.
+
+
+## Current release — v3.10
+
+Build with `python3 build310.py dist rooted.zip`. All eight Journey regions now have walkable tile-based overworlds, a bouncing Circle avatar with fading hyphen trails, branching encounter paths, slowly breathing geometry and ephemeral flowers. Sunny accompanies the player; victories advance the avatar to the next main stage. Developer preview reveals all maps without unlocking battles or awarding progress.

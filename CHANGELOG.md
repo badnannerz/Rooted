@@ -1,3 +1,10 @@
+## v3.10 — The Little Circle's Journey
+
+- Keeps the eight-region world menu and introduces distinct walkable layouts for all eight worlds, preserving regional art and encounters.
+- Adds bouncing Circle, fading hyphen trail, breathing scenery, sprouting geometric flowers, keyboard and touch navigation, automatic advancement after a main-stage victory, and Sunny narration.
+- Adds persistent developer preview for exploring locked maps; actual locked encounters cannot be started and real campaign progress is not changed.
+- Chromium verifies eight maps, stage entry, movement trail, controlled victory advancement and preview isolation. All 16 scripts pass syntax checks; original audio and secondary entry file preserved.
+
 ## v3.09 — Sunny's Journey & Battle Reports
 
 - Adds read-only damage attribution, battle and cumulative run MVP, highest estimated deployed power, peak army snapshot, W/L/D, career achievement unlocks and XP/rank progress.
