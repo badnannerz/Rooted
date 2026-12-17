@@ -1,3 +1,9 @@
+# v3.48
+
+- Dedicated Counters tab with target A/B, shape/color inclusion and formation filters, no shop-tier restriction.
+- Page ten validated recommendations at a time; load either team. Rank by actual win rate, exclude exact mirrors, explain wins and losses using measured combat effects and stats.
+- Independent paired battle seeds. Browser-tested Purple Star matchup, pagination and loading into Team A.
+
 # v3.47
 
 - Arena starting HP defaults to 100/125/150 for 3s/5s/7s. Changing recruit size updates recommended starting HP; manual override remains supported.
