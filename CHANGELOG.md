@@ -1,3 +1,10 @@
+## v3.14 — Continuous World Music
+
+- Resolves Journey stage music from its parent region, preserving the same looping audio element across overworld, recruitment, combat and results.
+- Preserves regular Arena/menu selections, sound settings and existing audio assets.
+- Chromium verified Binary Grove playback continuity and theme selection for all 116 encounter definitions; ZIP and inline JS syntax checks passed.
+- No changes to tier-up costs or combat balance.
+
 ## v3.13 — A Growing World
 
 - Adds progressive compact terrestrial hub, regional scenery reveals, bridge and mountain routes, and separate celestial hub for Worlds 7–8.
