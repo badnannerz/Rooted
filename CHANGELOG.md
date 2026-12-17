@@ -1,3 +1,9 @@
+## v3.29 — Continuous Grove breathing
+
+- Arena uses the menu's real 4-second scale/opacity pulse and 5-second floating motif animation. Corrected the undefined drift keyframe on both menu and Arena.
+- Animation phase survives Arena board redraws; mirrored sun, dark gradient and foreground controls unchanged. Reduced-motion preferences respected.
+- Browser verified changing transforms over time and continuity through a real Arena rerender; no combat changes.
+
 ## v3.28 — Arcade Cozy
 
 - Added the supplied 52-second Arcade Cozy track, compressed to 80 kbps stereo MP3 (521 KB), looping in the arcade hub.
