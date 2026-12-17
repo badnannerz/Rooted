@@ -1,3 +1,9 @@
+# v3.46
+
+- Scripted Journey shops display every predetermined recruit instead of hiding excess stock behind tier slots. Purchased offers leave empty slots; standard Arena shop behavior is unchanged.
+- Preserves all scripted inventories and puzzle solutions, with responsive multirow shop display.
+- Verified fixed-stock slot invariants for 36 scripted stages, JavaScript syntax, ZIP integrity and unchanged non-HTML assets. Physical mobile layout not verified.
+
 # v3.45
 
 - Quick/Deep/Expert search depths, up to 30/90/180 candidates, independent finalist and original-team comparisons, up to three ranked recommendations.
