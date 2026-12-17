@@ -136,3 +136,8 @@ Build with `python3 build306.py dist rooted.zip`. Formation explanations, army p
 ## Current release — v3.07
 
 Build with `python3 build307.py dist rooted.zip`. Sunny is an expressive Pure Formations shopkeeper companion with selective glowing upgrade recommendations, concise army summaries, named rival warnings and scout-specific counter suggestions based only on last revealed armies.
+
+
+## Current release — v3.08
+
+Build with `python3 build308.py dist rooted.zip`. Both split recruits sell for at least 1 gold, including old zero-credit recruits. Normal splits return 1g each; evolved splits retain the previous remaining credit on the evolved piece. Split fees remain unchanged.

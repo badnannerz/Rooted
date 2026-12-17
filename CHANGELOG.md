@@ -1,3 +1,10 @@
+## v3.08 — Split resale floor
+
+- Normal splits produce two recruits with 1g resale each; evolved splits retain at least 1g on both pieces.
+- Existing zero-credit recruits now sell for 1g, with no save migration required.
+- Split fees remain 1/2/3g; split-and-sell cannot exceed the original recruit's resale value in tested cases.
+- Updates guide text. Chromium tested actual split and sell actions for all three evolutions and legacy zero-credit Blue Square; all 15 scripts pass syntax checks.
+
 ## v3.07 — Sunny, your tactical buddy
 
 - Adds expressive geometric sun shopkeeper, concise own-army summaries and contextual quips.
