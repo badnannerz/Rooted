@@ -1,3 +1,11 @@
+## v3.07 — Sunny, your tactical buddy
+
+- Adds expressive geometric sun shopkeeper, concise own-army summaries and contextual quips.
+- Selective gold glow for substantial affordable estimated improvements, not routine recruitment.
+- Names particularly strong rivals and suggests two counter-building paths using last revealed builds only.
+- Adds Sunny scouting speech bubbles; retains opponent tiers, detailed coach and Build Paths.
+- Chromium portrait/landscape interaction checks and hidden-state isolation passed; all 15 inline scripts pass syntax checks. Audio assets preserved.
+
 ## v3.06 — Compact Formation & Crafting UI
 
 - Collapses formation descriptions, Army All breakdowns, and Lab stat information; Grand ability retains a separate info button.

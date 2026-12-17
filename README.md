@@ -131,3 +131,8 @@ Build with `python3 build305.py dist rooted.zip`. Arena opponents now display sh
 ## Current release — v3.06
 
 Build with `python3 build306.py dist rooted.zip`. Formation explanations, army power and Lab stat breakdowns are collapsed by default. Crafting buttons show concise action names; hold for rules and evolution-dependent prices. Recruit tiles retain their normal stats during crafting.
+
+
+## Current release — v3.07
+
+Build with `python3 build307.py dist rooted.zip`. Sunny is an expressive Pure Formations shopkeeper companion with selective glowing upgrade recommendations, concise army summaries, named rival warnings and scout-specific counter suggestions based only on last revealed armies.
