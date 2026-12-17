@@ -1,3 +1,10 @@
+# v3.43
+
+- Career progression starts at 500 XP and increases by 100 XP per level. Level 50 is the maximum, requiring 142,100 total XP.
+- Existing career XP and achievements retained; displayed levels recalculated, and saved run baselines use the new curve.
+- Maximum rank indicators replace next-level text at level 50. In-match shop progression and all XP awards unchanged.
+- All 50 rank boundaries, all script syntax and ZIP integrity verified; all other packaged assets byte-identical.
+
 # v3.42
 
 - Support odds 18/20/22/24% at tiers 3–6.
