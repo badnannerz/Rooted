@@ -126,3 +126,8 @@ Build with `python3 build304.py dist rooted.zip`. Campaign refinement adds the d
 ## Current release — v3.05
 
 Build with `python3 build305.py dist rooted.zip`. Arena opponents now display shop tiers and a gold Tier Up graphic, with current tier in the scouting dialog. Occupied holding spots accept a free swap, returning the old recruit to the shop. Ordinary recruit taps select; press and hold opens details. Dedicated crafting tools retain their behavior.
+
+
+## Current release — v3.06
+
+Build with `python3 build306.py dist rooted.zip`. Formation explanations, army power and Lab stat breakdowns are collapsed by default. Crafting buttons show concise action names; hold for rules and evolution-dependent prices. Recruit tiles retain their normal stats during crafting.

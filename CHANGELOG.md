@@ -1,3 +1,10 @@
+## v3.06 — Compact Formation & Crafting UI
+
+- Collapses formation descriptions, Army All breakdowns, and Lab stat information; Grand ability retains a separate info button.
+- Removes crafting gold labels from Split, Merge, Trim, Add and Shape/Color buttons; eligible recruits keep normal stats.
+- Hold crafting buttons for 475 ms to reveal rules and evolution prices without activating tools. Shape details retain exact crafting prices and selected merge price when applicable.
+- Chromium landscape and portrait interaction checks passed; all inline scripts pass syntax checks. Original audio preserved.
+
 ## v3.05 — Arena Controls & Scouting
 
 - Displays all Arena contestants' current shop tiers, with an animated gold Tier Up indicator when rivals upgrade.
