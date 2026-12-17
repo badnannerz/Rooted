@@ -1,3 +1,9 @@
+## v3.21 — Grove Arena refinement
+
+- Original Arena restored as the default; explicit saved Grove or Original preferences remain intact.
+- Grove features faceted trees, layered woodland silhouettes, a golden sun and dark green shop/bench recruit mats.
+- Existing controls, combat, audio and economy unchanged. Verified browser menu and CPU Arena startup. Exact HTML hash enforced by build321.py.
+
 ## v3.20 — Grove Arena
 
 - Grove is the default Arena appearance: black background, geometric trees, understated recruit tiles, plain-text controls.
