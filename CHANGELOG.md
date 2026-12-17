@@ -1,3 +1,9 @@
+## v3.34 — Color formation assembly rarity
+
+- Models actual shop odds, legal color merge paths, recruitment consumption, support splits, compatible substitutions and tier access for tribes, color alliances and Menagerie links.
+- Grand and Arcane rarity incorporates color votes and shape constraints. Grand and Arcane start at Rare. Updated 1,203 color-related ratings; 71 Legendary.
+- Formation Book includes difficulty explanations and modeled scores, sharing rarity with Arena names and effects. All 1,428 entries passed recognition and rarity checks. Existing combat coefficients and shape rarity unchanged; model is an acquisition estimate, not observed recruitment frequency.
+
 ## v3.33 — Shape assembly difficulty
 
 - Shape rarity uses base corners, shop availability, length, skip width and inverted-pyramid construction. Alternating pairs rank one tier above either matching host; consecutive ladders and pyramids cap at Epic.

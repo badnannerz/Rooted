@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build333.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build333.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build334.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build334.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -203,3 +203,6 @@ v3.32 applies checksum-verified shape rarity, pattern details and combat reward 
 
 
 v3.33 applies checksum-verified shape rarity and explanation changes.
+
+
+v3.34 applies checksum-verified color rarity and Formation Book explanation changes.
