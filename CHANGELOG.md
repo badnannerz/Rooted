@@ -1,3 +1,11 @@
+## v3.18 — Title, economy and compact Arena
+
+- Title screen uses Seedling Grove scenery and grouped navigation.
+- Tier-up prices: 5/6/8/10/12g; all tier income caps increased by 1g.
+- Compact crafting, Reverse/Flip and top navigation; Journey label vertically aligned.
+- Default menu music is Seedling Grove; saved selections and Arena default retained.
+- Exact release HTML SHA-256 verified by build318.py; existing audio unchanged.
+
 ## v3.14 — Continuous World Music
 
 - Resolves Journey stage music from its parent region, preserving the same looping audio element across overworld, recruitment, combat and results.
