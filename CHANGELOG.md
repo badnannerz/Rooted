@@ -1,3 +1,11 @@
+## v3.05 — Arena Controls & Scouting
+
+- Displays all Arena contestants' current shop tiers, with an animated gold Tier Up indicator when rivals upgrade.
+- Shows current tier alongside the previous army in opponent scouting.
+- Allows free occupied holding-slot swaps; returns the previously held recruit to the selected shop slot.
+- Ordinary tap selects or deselects; 475 ms hold opens recruit details, and dragging remains available. Explicit crafting modes retain their actions.
+- Chromium interaction tests passed; all 13 inline scripts passed syntax checks. Audio assets preserved.
+
 ## v3.04 — Campaign Refinement
 
 - Renames defensive Nonagon to Four-point Crown, with four peaks and nine vertices; preserves stance, stats and Arcane recipes.

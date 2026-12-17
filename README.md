@@ -121,3 +121,8 @@ Build with `python3 build303.py dist rooted.zip`. Beyond the Root adds Champion'
 ## Current release — v3.04
 
 Build with `python3 build304.py dist rooted.zip`. Campaign refinement adds the defensive Four-point Crown without changing its abilities, gentler early championships, corrected campaign CPU difficulty and preserved rare/frozen shop recruits. Recruitment shows star objectives; Endless Root has coordinated late Platinum waves and explicit victory fatigue from wave 30. All eight workshops retain their verified solutions. Original campaign progress and music are preserved.
+
+
+## Current release — v3.05
+
+Build with `python3 build305.py dist rooted.zip`. Arena opponents now display shop tiers and a gold Tier Up graphic, with current tier in the scouting dialog. Occupied holding spots accept a free swap, returning the old recruit to the shop. Ordinary recruit taps select; press and hold opens details. Dedicated crafting tools retain their behavior.
