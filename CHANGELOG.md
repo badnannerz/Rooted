@@ -1,3 +1,11 @@
+## v3.13 — A Growing World
+
+- Adds progressive compact terrestrial hub, regional scenery reveals, bridge and mountain routes, and separate celestial hub for Worlds 7–8.
+- Adds zoom toggle, shorter portrait spacing and forward camera framing.
+- Adds clickable original geometric Sunny in all eight worlds with 32 rotating strategic, humorous and scenic comments.
+- Assigns nine Journey tracks by world, including Binary Grove in World 1, and adds persistent independent Menu Music and Arena Music selectors. Eight new MP3s total 3,415,805 bytes.
+- Chromium checks verified all nine music assignments, playback and mute, saved selectors, eight Sunny stops, portal visibility and 1,128 routes. All 17 scripts passed syntax checks; ZIP passed integrity checks.
+
 ## v3.12 — A Longer Journey
 
 - Extends portrait maps with 270-unit spacing between destination rows, slow travel, and repeated regional scenery bands.

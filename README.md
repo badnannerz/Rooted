@@ -161,3 +161,8 @@ Build with `python3 build311.py dist rooted.zip`. Journey now has the Crossroads
 ## Current release — v3.12
 
 Build with `python3 build312.py dist rooted.zip`. Portrait Journey maps are stretched vertically with staggered destinations, slower travel, and more ambient scenery. Each world has a square Crossroads return portal; returning places the player beside the matching world portal. Sunny consistently uses the original six-ray hexagonal design. Original audio and gameplay preserved.
+
+
+## Current release — v3.13
+
+Build with `python3 build313.py dist rooted.zip`. The Crossroads expands with campaign unlocks, including regional art, bridge and mountain connections, and a separate celestial hub beyond the Citadel. Shorter stage gaps, zoom toggle, clickable Sunny with 32 world-specific tips and jokes, nine assigned adventure tracks and independent Formations menu/Arena music selectors. Eight new tracks compressed to 3,415,805 bytes total.
