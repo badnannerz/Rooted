@@ -1,0 +1,16 @@
+
+<style id="r322-grove-title-art">
+html[data-r320-arena=grove] #panel.f78-full:has(.f91board,.f86battle):not(:has(.j294-match)) {isolation:isolate;background:#030a09!important;}
+#panel>.r322-grove-art{display:none;position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 32% 38%,#143c2b,#050b09 70%);}
+html[data-r320-arena=grove] #panel.f78-full:has(.f91board,.f86battle):not(:has(.j294-match))>.r322-grove-art{display:block;}
+.r322-grove-art>svg{position:absolute;right:0;bottom:0;width:100%;height:100%;opacity:.90;filter:saturate(1.1);transform:scaleX(-1);}
+.r322-grove-art:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#03090870,transparent 35%),linear-gradient(90deg,transparent,#03090830 65%,#03090880);}
+.r322-grove-art .j294-drift{animation:j294Drift 16s ease-in-out infinite alternate;transform-origin:center;}
+.r322-grove-art .j294-motif{animation:r322Breathe 9s ease-in-out infinite alternate;transform-origin:center;}
+@keyframes r322Breathe{from{opacity:.85}to{opacity:1}}
+.quiet-motion .r322-grove-art *{animation:none!important;}
+@media(prefers-reduced-motion:reduce){.r322-grove-art *{animation:none!important;}}
+</style>
+<script id="r322-grove-title-art-script">
+(()=>{const panel=document.getElementById('panel');if(!panel)return;const sync=()=>{const active=document.documentElement.dataset.r320Arena==='grove'&&panel.classList.contains('f78-full')&&panel.querySelector('.f91board,.f86battle')&&!panel.querySelector('.j294-match');const current=panel.querySelector(':scope > .r322-grove-art');if(!active){current?.remove();return;}if(current)return;const art=document.createElement('div');art.className='r322-grove-art';art.setAttribute('aria-hidden','true');art.innerHTML=window.p294Journey.titleArt().replaceAll('grove-light','r322-grove-light');panel.prepend(art);};const observer=new MutationObserver(sync);observer.observe(panel,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});observer.observe(document.documentElement,{attributes:true,attributeFilter:['data-r320-arena']});sync();})();
+</script>

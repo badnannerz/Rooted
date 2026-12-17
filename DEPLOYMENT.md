@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build321.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build321.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build322.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build322.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -167,3 +167,6 @@ v3.20 applies a checksum-verified menu and CSS patch to v3.19 using rooted320-de
 
 
 v3.21 applies a checksum-verified appearance refinement and default setting to v3.20.
+
+
+v3.22 reuses the title-scene renderer and validates the exact release HTML checksum.

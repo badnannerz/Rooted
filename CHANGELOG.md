@@ -1,3 +1,9 @@
+## v3.22 — Mirrored animated Grove Arena
+
+- Optional Grove Arena reuses the exact live title-screen SVG, horizontally mirrored with the sun on the left, including drifting details and breathing animation.
+- Original remains default; green recruit mats and plain controls retained. Animation respects reduced-motion preferences.
+- 4,032 actual combat-engine battles across 231 alliances and 21 tribes, 3 and 5 shapes; no runtime errors. No combat tuning in this release.
+
 ## v3.21 — Grove Arena refinement
 
 - Original Arena restored as the default; explicit saved Grove or Original preferences remain intact.
