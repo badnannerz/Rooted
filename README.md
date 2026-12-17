@@ -141,3 +141,8 @@ Build with `python3 build307.py dist rooted.zip`. Sunny is an expressive Pure Fo
 ## Current release — v3.08
 
 Build with `python3 build308.py dist rooted.zip`. Both split recruits sell for at least 1 gold, including old zero-credit recruits. Normal splits return 1g each; evolved splits retain the previous remaining credit on the evolved piece. Split fees remain unchanged.
+
+
+## Current release — v3.09
+
+Build with `python3 build309.py dist rooted.zip`. Pure Formations now has round and tournament reports featuring peak deployed army, highest estimated power, actual damage MVP, achievements and existing career XP/rank progress. Sunny narrates all eight Journey worlds and encounter openings, with dismissible reactions. Manual CPU battles offer Continue; automated and online play retain automatic pacing and can review the last battle during recruitment.

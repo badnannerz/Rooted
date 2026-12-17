@@ -1,3 +1,10 @@
+## v3.09 — Sunny's Journey & Battle Reports
+
+- Adds read-only damage attribution, battle and cumulative run MVP, highest estimated deployed power, peak army snapshot, W/L/D, career achievement unlocks and XP/rank progress.
+- Sunny narrates world entrances, encounter openings and results; dismissible narration, concise quips.
+- Manual CPU rounds pause for Continue; last-battle review available during recruitment without slowing online or automatic play.
+- Chromium tests verified narration, dismissal, actual combat report, Continue, peak snapshot retention, career XP and level-up, final report; all 16 inline scripts pass syntax checks. Audio preserved.
+
 ## v3.08 — Split resale floor
 
 - Normal splits produce two recruits with 1g resale each; evolved splits retain at least 1g on both pieces.
