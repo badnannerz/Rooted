@@ -101,3 +101,8 @@ Build with `python3 build299.py dist rooted.zip`. Formation Journey includes fiv
 ## Current release — v3.00
 
 Build with `python3 build300.py dist rooted.zip`. Formation Journey includes six complete regions, 42 encounters and 126 possible stars. Gilded Citadel adds Ninja Star, Gold and Platinum lessons, distinct economic rivals, Royal Mint crafting workshop and six-player championship. All original music and other modes remain intact.
+
+
+## Current release — v3.01
+
+Build with `python3 build301.py dist rooted.zip`. Formation Journey includes seven complete regions, 49 encounters and 147 possible stars. Shattered Expanse introduces seven-recruit armies, Star, dual-Arcane lessons, adaptive scout-based counter recruitment, Rift Foundry and a four-player championship. All original music and other modes remain intact.

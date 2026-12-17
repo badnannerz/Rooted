@@ -1,3 +1,9 @@
+## v3.01 — Shattered Expanse
+
+- Adds seven Area 7 encounters, seven-recruit armies, Star, Solar Crown and Tidal Constellation lessons, and a four-player championship.
+- Adds scout-based adaptive counter recruitment, Rift Foundry workshop on 32 gold, animated fractured scenery, two career achievements and Eternal Root unlock.
+- Five scripted combat trials and the workshop verified with three-star solutions; eight natural rounds verify adaptive recruitment; controlled championship victory verifies checkpoint and unlock flow.
+
 ## v3.00 — Gilded Citadel
 
 - Adds seven Area 6 encounters, Ninja Star, Gold and Platinum fusion lessons, normal-only challenge, and six-player championship.
