@@ -943,3 +943,8 @@
 ## Future releases
 
 Record the version, gameplay changes, balance tests, known issues and deployment status. Develop on `development`; merge validated changes into `main` for production deployment.
+
+
+## v3.64 — Journey Reborn
+
+See [release notes](RELEASE-3.64.md).

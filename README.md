@@ -1,5 +1,7 @@
 # ROOTED
 
+Current release: **v3.64 — Journey Reborn**. See [release notes](RELEASE-3.64.md).
+
 ROOTED Arcade. Release v3.63 — consolidated Pure balance-overhaul beta.
 
 - `rooted.zip`: v1.69 base game and audio archive.
