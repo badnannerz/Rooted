@@ -1,6 +1,6 @@
 # ROOTED
 
-Current release: **v3.64 — Journey Reborn**. See [release notes](RELEASE-3.64.md).
+Current release: **v3.65 — Living Crossroads**. See [release notes](RELEASE-3.65.md).
 
 ROOTED Arcade. Release v3.63 — consolidated Pure balance-overhaul beta.
 

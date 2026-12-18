@@ -948,3 +948,8 @@ Record the version, gameplay changes, balance tests, known issues and deployment
 ## v3.64 — Journey Reborn
 
 See [release notes](RELEASE-3.64.md).
+
+
+## v3.65 — Living Crossroads
+
+See [release notes](RELEASE-3.65.md).

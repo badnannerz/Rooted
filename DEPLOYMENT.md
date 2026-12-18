@@ -12,7 +12,7 @@ Worker: `rooted`. Public URL: https://rooted.sjanke1108.workers.dev/
 - Dashboard build command: `python3 -m zipfile -e rooted.zip dist` (or blank)
 - Deploy command: `npx wrangler deploy`
 
-`wrangler.jsonc` runs `python3 build364.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build364.py dist rooted.zip`.
+`wrangler.jsonc` runs `python3 build365.py dist rooted.zip` before serving static `dist` assets. No dashboard changes expected. Local reproduction: `python3 build365.py dist rooted.zip`.
 
 ## Release workflow
 
@@ -257,3 +257,6 @@ v3.63 reconstructs the exact tested balance-overhaul beta from verified v3.49 us
 
 
 v3.64 applies a checksum-verified Journey curriculum and UI patch.
+
+
+v3.65 applies the checksum-verified Living Crossroads patch.
