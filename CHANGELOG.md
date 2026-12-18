@@ -953,3 +953,8 @@ See [release notes](RELEASE-3.64.md).
 ## v3.65 — Living Crossroads
 
 See [release notes](RELEASE-3.65.md).
+
+
+## v3.66 — Original black hub
+
+See [release notes](RELEASE-3.66.md).

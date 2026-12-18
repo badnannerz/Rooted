@@ -1,6 +1,6 @@
 # ROOTED
 
-Current release: **v3.65 — Living Crossroads**. See [release notes](RELEASE-3.65.md).
+Current release: **v3.66 — Original black hub**. See [release notes](RELEASE-3.66.md).
 
 ROOTED Arcade. Release v3.63 — consolidated Pure balance-overhaul beta.
 
