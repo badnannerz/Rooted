@@ -1,3 +1,12 @@
+# v3.63 — Consolidated balance-overhaul beta
+
+- Pure secondary counter cycle Green > Purple > Orange > Green; refined chromatic specialization, support counter coverage, and formation bonuses for 3/5/7 recruits across evolutions.
+- Pink and Olive specialize in their personal inherited powers. Casal collects living allies' native abilities: 100% primary budget, 75% combined other eligible color budget, component-weighted; inherits White/Black personal and neighboring effects and Brown bridging without recursive copying.
+- Tune larger ladders, pyramids, Mythic bonuses, Flip shape balance and selected Arcane recipes; conditional mixed-color Arcane Counter Coordination rewards appropriate living companions.
+- Retain existing shop, crafting and gold economy, existing audio, and previous Arena/UI changes.
+- Final acceptance: 2,484 fresh combat battles and three completed CPU Arena matches; 60 Arcane recipes activated across all evolutions. All 15 packaged files match the locally reconstructed release byte for byte.
+- Beta limitations: some army-size, tertiary and Flip matchups remain uneven; Formation Book examples need improvement. Physical Android multiplayer and persistent-save regression not verified.
+
 # v3.49
 
 - Pure: Green > Purple > Orange > Green; calibrate Green and Purple base damage and add conditional consecutive ladder vs same-corner formation advantage.

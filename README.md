@@ -1,6 +1,6 @@
 # ROOTED
 
-ROOTED Arcade. Release v2.50 — optional Flip in the full Formations game.
+ROOTED Arcade. Release v3.63 — consolidated Pure balance-overhaul beta.
 
 - `rooted.zip`: v1.69 base game and audio archive.
 - `coach170.js`, `build170.py`: v1.70 recruitment coach.
@@ -198,3 +198,8 @@ v3.49: dedicated Counters tab, shape/color/formation filters, paginated tested c
 
 
 v3.49: provisional Phase 2 Pure secondary counter triangle and consecutive-ladder matchup bonus.
+
+
+## Current release — v3.63
+
+Build with `python3 build363.py dist rooted.zip`. Consolidates the tested v3.50–v3.63 experimental balance changes, including secondary and tertiary counters, Casal collector/conduit, formation scaling, Arcane coordination and Flip tuning. Audio and economy unchanged. Beta: physical mobile and online regression still outstanding.
