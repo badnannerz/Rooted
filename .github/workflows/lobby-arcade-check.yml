@@ -1,0 +1,33 @@
+name: Kintroop arcade lobby checks
+on:
+  push:
+    branches: [kintroop-arcade-lobby]
+    paths:
+      - '.github/workflows/lobby-arcade-check.yml'
+      - 'lobby-arcade.py'
+      - 'lobby-arcade.js'
+      - 'test-lobby-arcade.cjs'
+permissions:
+  contents: read
+jobs:
+  lobby:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact existing Rooted v3.66 and direct routes
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+      - name: Install browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Existing direct routes and real local two-player connections
+        run: |
+          node test-direct-arcade.cjs dist/index.html
+          node test-lobby-arcade.cjs dist/index.html
