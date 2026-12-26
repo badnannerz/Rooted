@@ -2,6 +2,8 @@
 (()=>{
 'use strict';
 const PARENT_ORIGIN='https://chimpn.fly.dev';
+const directButton=({'#arcade-banana':'bvFriend58','#arcade-blade':'duelOnline46','#arcade-pickle':'pickleFriend55'})[location.hash];
+if(directButton&&window.parent===window){const panel=document.getElementById('panel');const bind=()=>{const b=document.getElementById(directButton);if(!b)return;if(b.textContent!=='Play together in Kintroop')b.textContent='Play together in Kintroop';b.onclick=()=>location.replace(PARENT_ORIGIN+'/?open=games')};bind();if(panel)new MutationObserver(bind).observe(panel,{childList:true,subtree:true});return}
 const game=({'#kintroop-lobby-banana':'banana','#kintroop-lobby-blade':'blade','#kintroop-lobby-pickle':'pickle'})[location.hash];
 if(!game||window.parent===window)return;
 const panel=document.getElementById('panel'),overlay=document.getElementById('overlay');
