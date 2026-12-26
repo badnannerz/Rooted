@@ -1,0 +1,30 @@
+name: Direct arcade checks
+on:
+  push:
+    branches: [kintroop-direct-arcade]
+    paths:
+      - '.github/workflows/direct-arcade-check.yml'
+      - 'direct-arcade.py'
+      - 'arcade-launch.js'
+      - 'test-direct-arcade.cjs'
+permissions:
+  contents: read
+jobs:
+  direct-arcade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact existing Rooted v3.66
+        run: python3 build366.py dist rooted.zip
+      - name: Apply and verify direct arcade routes
+        run: python3 direct-arcade.py dist --archive rooted.zip
+      - name: Browser test tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Exercise direct routes at phone widths and ordinary Rooted routes
+        run: node test-direct-arcade.cjs dist/index.html
