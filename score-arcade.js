@@ -6,7 +6,7 @@ const game=({'#kintroop-solo-banana':'banana','#kintroop-solo-blade':'blade','#k
 if(!game||window.parent===window)return;
 let port=null,ending=false;const queued=[];
 const html=document.documentElement,panel=document.getElementById('panel'),overlay=document.getElementById('overlay');
-const ranked={banana:'bananaSolo2',blade:'bladeEndless',pickle:'pickleRally1'};
+const ranked={banana:'bananaSolo2',blade:'bladeEndless',pickle:'pickleRally2'};
 function send(d){if(port)port.postMessage(d);else if(d.type==='score'&&queued.length<3)queued.push(d)}
 function exit(destination='games'){if(ending)return;ending=true;send({type:'exit',destination})}
 function decorate(){
