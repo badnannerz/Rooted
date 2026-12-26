@@ -1,0 +1,35 @@
+name: Kintroop spectator checks
+on:
+  push:
+    branches: [kintroop-arcade-spectators]
+    paths:
+      - '.github/workflows/spectator-arcade-check.yml'
+      - 'spectator-arcade.py'
+      - 'spectator-arcade.js'
+      - 'test-spectator-arcade.cjs'
+permissions:
+  contents: read
+jobs:
+  spectator:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact existing Rooted and stage1 multiplayer, then observer adapter
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+      - name: Install browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Direct routes, normal two-player matches and real read-only viewers
+        run: |
+          node test-direct-arcade.cjs dist/index.html
+          node test-lobby-arcade.cjs dist/index.html
+          node test-spectator-arcade.cjs dist/index.html
