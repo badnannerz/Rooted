@@ -1,0 +1,38 @@
+name: Kintroop solo score checks
+on:
+  push:
+    branches: [kintroop-arcade-scores-release]
+    paths:
+      - '.github/workflows/score-arcade-check.yml'
+      - 'score-arcade.py'
+      - 'score-arcade.js'
+      - 'test-score-arcade.cjs'
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact Rooted base and additive score adapter
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+          python3 score-arcade.py dist --archive rooted.zip
+      - name: Browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Native solo completion and result isolation
+        run: node test-score-arcade.cjs dist/index.html
+      - name: Existing direct routes and multiplayer/spectator regression
+        run: |
+          node test-direct-arcade.cjs dist/index.html
+          node test-lobby-arcade.cjs dist/index.html
+          node test-spectator-arcade.cjs dist/index.html
