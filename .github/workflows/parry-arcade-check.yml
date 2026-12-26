@@ -1,0 +1,42 @@
+name: Blade and Step parry checks
+on:
+  push:
+    branches: [kintroop-blade-parry]
+    paths:
+      - '.github/workflows/parry-arcade-check.yml'
+      - 'parry-arcade.py'
+      - 'test-parry-arcade.cjs'
+permissions:
+  contents: read
+jobs:
+  parry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact Rooted live base
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+          python3 score-arcade.py dist --archive rooted.zip
+      - name: Browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Confirm old edge frames then patch and test new frames
+        run: |
+          node test-parry-arcade.cjs dist/index.html old
+          python3 parry-arcade.py dist --archive rooted.zip
+          node test-parry-arcade.cjs dist/index.html new
+      - name: Existing direct routes and multiplayer/spectator regression
+        run: |
+          node test-direct-arcade.cjs dist/index.html
+          node test-lobby-arcade.cjs dist/index.html
+          node test-spectator-arcade.cjs dist/index.html
+      - name: Native solo completion and score isolation
+        run: node test-score-arcade.cjs dist/index.html
