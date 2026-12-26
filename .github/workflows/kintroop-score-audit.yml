@@ -1,0 +1,40 @@
+name: Kintroop score audit
+on:
+  push:
+    branches: [kintroop-arcade-scores]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact existing game
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+      - name: Audit score fields only, without exporting assets
+        run: |
+          python3 - <<'PY'
+          import re,pathlib
+          s=pathlib.Path('dist/index.html').read_text()
+          seen=set()
+          pattern=r'(?:bv58|duel46|pickle55)\.[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)?'
+          for game in ('bv58','duel46','pickle55'):
+              print('GAME',game)
+              fields=sorted(set(m.group() for m in re.finditer(pattern,s) if m.group().startswith(game+'.')))
+              print('FIELDS',', '.join(fields))
+              for m in re.finditer(pattern,s):
+                  if not m.group().startswith(game+'.') or not re.search('score|win|best|point|round|over|result|mode|time|level',m.group(),re.I):continue
+                  ctx=s[max(0,m.start()-90):m.end()+110]
+                  if re.search(r'data:|base64',ctx,re.I):continue
+                  function=re.findall(r'function\s+([\w$]+)\s*\(',s[max(0,m.start()-12000):m.start()])
+                  out=(function[-1] if function else '',ctx.replace('\n',' '))
+                  if out in seen:continue
+                  seen.add(out)
+                  if len(seen)>180:break
+                  print(out[0],out[1])
+          PY
