@@ -1,0 +1,47 @@
+name: Blade soundtrack, help and hop evasion
+on:
+  push:
+    branches: [blade-rounded-square-wave]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact previous Rooted and apply Blade changes
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+          python3 score-arcade.py dist --archive rooted.zip
+          python3 parry-arcade.py dist --archive rooted.zip
+          python3 identity-controls-arcade.py dist --archive rooted.zip
+          python3 blade-analog-arcade.py dist --archive rooted.zip
+          python3 blade-swipe-hop-arcade.py dist --archive rooted.zip
+          python3 blade-song-help-arcade.py dist --archive rooted.zip
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "1af0499e46bc9c67d74dcaca272646b9fec0b6ae6071157d0abdb1d5388bad12"
+          test "$(sha256sum dist/blade-step-rounded-square-wave.mp3 | cut -d' ' -f1)" = "5a40f459cc806ad4f9e9d1b92130e7b3a4cc3d80eb990117e132f11fe37ecb4e"
+      - name: Browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Audio and concise help in actual game
+        run: node test-blade-song-help.cjs dist/index.html
+      - name: Fixed frame immunity, touch and rollback
+        run: |
+          node test-blade-hop-iframes.cjs dist/index.html
+          node test-blade-swipe-hop.cjs dist/index.html
+          node test-blade-analog-arcade.cjs dist/index.html
+          node test-parry-arcade.cjs dist/index.html new
+      - name: Verify actual named rollback multiplayer and spectator
+        run: |
+          node test-swipe-lobby-arcade.cjs dist/index.html
+          node test-identity-spectator-arcade.cjs dist/index.html
+      - name: Native score and isolation
+        run: node test-score-arcade.cjs dist/index.html
