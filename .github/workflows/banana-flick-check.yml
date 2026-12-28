@@ -1,0 +1,61 @@
+name: Banana Blitz flick and Endless score checks
+on:
+  push:
+    branches: [banana-flick-release]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build verified Rooted and apply Pickle Pop local mode
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist
+          python3 lobby-arcade.py dist
+          python3 spectator-arcade.py dist
+          python3 score-arcade.py dist
+          python3 parry-arcade.py dist
+          python3 identity-controls-arcade.py dist
+          python3 blade-analog-arcade.py dist
+          python3 blade-swipe-hop-arcade.py dist
+          python3 blade-song-help-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "1af0499e46bc9c67d74dcaca272646b9fec0b6ae6071157d0abdb1d5388bad12"
+          python3 pickle-local-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "14a89c37d3ebf73d0c27d27d0bdc448d042613a4b166124055d2ad29b302cb92"
+          python3 blade-dash-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "4c3f65f217b6290b08a6489e0a18713e6d1345c41ce10e7b8e8883bc94578352"
+          python3 blade-dash8-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "8d7e38336c141a57b5169bf52ecfc6f5d92642d9dc81d574ffc3adc91cb01aff"
+          python3 blade-armor-ai-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "edc210d9b7984309e20c84ea3abba684a8b3d3b76931a9c9c58f389d1b0754a2"
+          python3 blade-instant-parry-arcade.py dist
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "336e781e9ea367e80d2b6ac0c06613a0c26492171a0207e22c035ba7e60941d4"
+          python3 banana-swipe-arcade.py dist --archive rooted.zip
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "253ba17ed1eae4e90092194c5a6930013ebdcddf5a8ce3857d36500252509d0e"
+          test "$(sha256sum dist/blade-step-rounded-square-wave.mp3 | cut -d' ' -f1)" = "5a40f459cc806ad4f9e9d1b92130e7b3a4cc3d80eb990117e132f11fe37ecb4e"
+      - name: Browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Native dash and lunge including afterimage and post-parry punish
+        run: node test-blade-instant-parry.cjs dist/index.html
+      - name: Native Banana mobile flicks and complete-run score bridge
+        run: |
+          node test-banana-flick.cjs dist/index.html
+          node test-banana-endless-score.cjs dist/index.html
+      - name: Native three-size mobile movement and parry
+        run: node test-blade-instant-touch.cjs dist/index.html
+      - name: Seeded CPU encounter and reaction checks
+        run: node test-blade-ai.cjs dist/index.html
+      - name: Same-device multi-touch in portrait, landscape and tablet
+        run: node test-pickle-local.cjs dist/index.html
+      - name: Existing named rollback multiplayer and spectator
+        run: |
+          node test-banana-flick-online.cjs dist/index.html
+          node test-identity-spectator-arcade.cjs dist/index.html
