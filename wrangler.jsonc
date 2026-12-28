@@ -6,6 +6,6 @@
     "directory": "./dist"
   },
   "build": {
-    "command": "python3 build366.py dist rooted.zip && python3 direct-arcade.py dist --archive rooted.zip && python3 lobby-arcade.py dist --archive rooted.zip && python3 spectator-arcade.py dist --archive rooted.zip && python3 score-arcade.py dist --archive rooted.zip && python3 parry-arcade.py dist --archive rooted.zip && python3 identity-controls-arcade.py dist --archive rooted.zip && python3 blade-analog-arcade.py dist --archive rooted.zip && python3 blade-swipe-hop-arcade.py dist --archive rooted.zip && python3 blade-song-help-arcade.py dist --archive rooted.zip && test -f dist/index.html && test -f dist/pure.html"
+    "command": "python3 build366.py dist rooted.zip && python3 direct-arcade.py dist --archive rooted.zip && python3 lobby-arcade.py dist --archive rooted.zip && python3 spectator-arcade.py dist --archive rooted.zip && python3 score-arcade.py dist --archive rooted.zip && python3 parry-arcade.py dist --archive rooted.zip && python3 identity-controls-arcade.py dist --archive rooted.zip && python3 blade-analog-arcade.py dist --archive rooted.zip && python3 blade-swipe-hop-arcade.py dist --archive rooted.zip && python3 blade-song-help-arcade.py dist --archive rooted.zip && python3 pickle-local-arcade.py dist --archive rooted.zip && test -f dist/index.html && test -f dist/pure.html"
   }
 }
