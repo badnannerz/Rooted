@@ -16,7 +16,7 @@ def patch(s):
     # Only the backward lean receives the initial six invincible frames, independent of wall contact.
     rep("if(gap>(a.heavy?DUEL46.heavyReach:DUEL46.reach)){","if(gap>(a.heavy?DUEL46.heavyReach:DUEL46.reach)||(b.state==='hop'&&b.hopDir===(j===0?-1:1)&&b.hopFrames>=1&&b.hopFrames<=DUEL46.dashBackIFrames)){")
     # Rotate the torso/head/arms around the hips, mirrored with the fighter; feet continue the retreat.
-    rep("x.translate(Math.round(lunge),0);r(-10,-42,22,27,dark);","x.translate(Math.round(lunge),0);if(a.state==='hop'&&a.hopDir===-dir){const lean=.34*Math.min(1,(a.hopFrames+1)/3)*Math.min(1,(DUEL46.dashBackFrames-a.hopFrames)/6);x.translate(0,-20);x.rotate(-lean);x.translate(0,20)}r(-10,-42,22,27,dark);")
+    rep("x.translate(Math.round(lunge),0);r(-10,-42,22,27,dark);","x.translate(Math.round(lunge),0);if(a.state==='hop'){const back=a.hopDir===-dir,span=back?DUEL46.dashBackFrames:DUEL46.dashFrames,weight=Math.min(1,(a.hopFrames+1)/3)*Math.min(1,(span-a.hopFrames)/6);x.translate(0,-20);x.rotate((back?-.34:.30)*weight);if(!back)x.scale(1,1-.13*weight);x.translate(0,20)}r(-10,-42,22,27,dark);")
     # Consume buffer only after the eighth movement frame, never at/after dash end.
     rep("if(a.state!=='idle')a.age+=dt;if(a.state==='charge'", "if(a.state!=='idle')a.age+=dt;if(a.state==='hop'&&a.dashStrikeQueued&&a.hopFrames>=DUEL46.dashLungeMin&&a.hopFrames<DUEL46.dashFrames){a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;duelThrust50(g,i)}if(a.state==='charge'")
     rep("const KT_BLADE_RULES=\"blade-dash-lunge-3\";","const KT_BLADE_RULES=\"blade-dash-lunge-4\";")

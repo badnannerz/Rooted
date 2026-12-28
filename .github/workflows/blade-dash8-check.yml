@@ -31,7 +31,7 @@ jobs:
           python3 blade-dash-arcade.py dist
           test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "4c3f65f217b6290b08a6489e0a18713e6d1345c41ce10e7b8e8883bc94578352"
           python3 blade-dash8-arcade.py dist --archive rooted.zip
-          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "50b80904f6c59022e83aba41ef9db6a4aa7baeb39d5070f4f0758351b5caaeca"
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "8d7e38336c141a57b5169bf52ecfc6f5d92642d9dc81d574ffc3adc91cb01aff"
           test "$(sha256sum dist/blade-step-rounded-square-wave.mp3 | cut -d' ' -f1)" = "5a40f459cc806ad4f9e9d1b92130e7b3a4cc3d80eb990117e132f11fe37ecb4e"
       - name: Browser tooling
         run: |
