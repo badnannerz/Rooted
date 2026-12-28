@@ -1,0 +1,33 @@
+from pathlib import Path
+import argparse,hashlib,json,zipfile
+BASE='4c3f65f217b6290b08a6489e0a18713e6d1345c41ce10e7b8e8883bc94578352'
+def patch(s):
+    def rep(a,b):
+        nonlocal s
+        assert s.count(a)==1,(a,s.count(a))
+        s=s.replace(a,b)
+    rep('dashFrames:30,dashStep:1.5','dashFrames:30,dashLungeMin:8,dashStep:1.5')
+    rep("a.state='hop';a.age=0;a.hopFrames=0;","a.state='hop';a.age=0;a.hopFrames=0;a.dashStrikeQueued=false;")
+    rep("if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}","if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){if(a.hopFrames<DUEL46.dashLungeMin){a.dashStrikeQueued=true;return true}a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}")
+    # Consume buffer only after the eighth movement frame, never at/after dash end.
+    rep("if(a.state!=='idle')a.age+=dt;if(a.state==='charge'", "if(a.state!=='idle')a.age+=dt;if(a.state==='hop'&&a.dashStrikeQueued&&a.hopFrames>=DUEL46.dashLungeMin&&a.hopFrames<DUEL46.dashFrames){a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;duelThrust50(g,i)}if(a.state==='charge'")
+    rep("const KT_BLADE_RULES=\"blade-dash-lunge-3\";","const KT_BLADE_RULES=\"blade-dash-lunge-4\";")
+    rep("double tap or forward dash + tap to lunge;", "double tap or forward dash + tap to lunge (8-frame delay);")
+    rep("?'tap to LUNGE':'hold to charge'","?(a.dashStrikeQueued?'LUNGE QUEUED':a.hopFrames<DUEL46.dashLungeMin?'tap to queue LUNGE':'tap to LUNGE'):'hold to charge'")
+    return s
+def main():
+    p=argparse.ArgumentParser();p.add_argument('out',type=Path);p.add_argument('--archive',type=Path);a=p.parse_args()
+    f=a.out/'index.html';old=f.read_bytes();assert hashlib.sha256(old).hexdigest()==BASE
+    hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in a.out.glob('*.mp3')}
+    new=patch(old.decode()).encode();f.write_bytes(new);sha=hashlib.sha256(new).hexdigest()
+    (a.out/'arcade-blade-dash-status.json').write_text(json.dumps({'feature':'blade-dash-lunge-4','sha256':sha,'min_elapsed_frames':8}))
+    marker=a.out/'arcade-pickle-local-status.json'
+    if marker.exists():
+        m=json.loads(marker.read_text());m['sha256']=sha;marker.write_text(json.dumps(m))
+    if a.archive:
+        with zipfile.ZipFile(a.archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+            for p in sorted(a.out.iterdir()):
+                if p.is_file() and p.suffix in ('.html','.mp3'):z.write(p,p.name)
+    assert hashes=={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in a.out.glob('*.mp3')}
+    print('Blade dash8 SHA',sha,'unchanged audio assets',len(hashes))
+if __name__=='__main__':main()
