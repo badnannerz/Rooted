@@ -1,0 +1,32 @@
+name: Arcade names and swipe checks
+on:
+  push:
+    branches: [kintroop-arcade-display-names]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact current build
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+          python3 score-arcade.py dist --archive rooted.zip
+          python3 parry-arcade.py dist --archive rooted.zip
+      - name: Inspect limited arcade identity and touch handler code only
+        run: |
+          python3 - <<'PY'
+          import pathlib,re,hashlib
+          s=pathlib.Path('dist/index.html').read_text()
+          print('BASE',hashlib.sha256(s.encode()).hexdigest())
+          for m in re.finditer(r'Pilgrim|pilgrim',s):
+              print('IDENTITY:',s[max(0,m.start()-150):m.end()+150].replace('\n',' ')[:330])
+          for line in s.splitlines():
+              if len(line)<18000 and ('duel' in line.lower()) and any(k in line.lower() for k in ('swipe','touchstart','touchend','pointerdown','pointerup','parry','playername')):
+                  print('CONTROL:',line[:5500])
+          PY
