@@ -6,13 +6,17 @@ def patch(s):
         nonlocal s
         assert s.count(a)==1,(a,s.count(a))
         s=s.replace(a,b)
-    rep('dashFrames:30,dashStep:1.5','dashFrames:30,dashBackFrames:15,dashLungeMin:8,dashStep:1.5')
+    rep('dashFrames:30,dashStep:1.5','dashFrames:30,dashBackFrames:15,dashBackIFrames:6,dashLungeMin:8,dashStep:1.5')
     rep("a.state='hop';a.age=0;a.hopFrames=0;","a.state='hop';a.age=0;a.hopFrames=0;a.dashStrikeQueued=false;")
     rep("if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}","if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){if(a.hopFrames<DUEL46.dashLungeMin){a.dashStrikeQueued=true;return true}a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}")
     rep("if(a.state==='hop'&&a.hopFrames<DUEL46.dashFrames){a.hopFrames++;","const dashLimit=a.hopDir===(i===0?1:-1)?DUEL46.dashFrames:DUEL46.dashBackFrames;if(a.state==='hop'&&a.hopFrames<dashLimit){a.hopFrames++;")
     rep("if(a.state==='hop'&&a.hopFrames>=DUEL46.dashFrames)","if(a.state==='hop'&&a.hopFrames>=dashLimit)")
     rep("remain=(DUEL46.dashFrames-a.hopFrames)*DUEL46.dashStep","remain=((d===dir?DUEL46.dashFrames:DUEL46.dashBackFrames)-a.hopFrames)*DUEL46.dashStep")
-    rep("Quick left/right swipe (½ second, vulnerable).","Quick swipe (forward ½ s, back ¼ s; vulnerable).")
+    rep("Quick left/right swipe (½ second, vulnerable).","Quick swipe (forward ½ s, back ¼ s with brief evade).")
+    # Only the backward lean receives the initial six invincible frames, independent of wall contact.
+    rep("if(gap>(a.heavy?DUEL46.heavyReach:DUEL46.reach)){","if(gap>(a.heavy?DUEL46.heavyReach:DUEL46.reach)||(b.state==='hop'&&b.hopDir===(j===0?-1:1)&&b.hopFrames>=1&&b.hopFrames<=DUEL46.dashBackIFrames)){")
+    # Rotate the torso/head/arms around the hips, mirrored with the fighter; feet continue the retreat.
+    rep("x.translate(Math.round(lunge),0);r(-10,-42,22,27,dark);","x.translate(Math.round(lunge),0);if(a.state==='hop'&&a.hopDir===-dir){const lean=.34*Math.min(1,(a.hopFrames+1)/3)*Math.min(1,(DUEL46.dashBackFrames-a.hopFrames)/6);x.translate(0,-20);x.rotate(-lean);x.translate(0,20)}r(-10,-42,22,27,dark);")
     # Consume buffer only after the eighth movement frame, never at/after dash end.
     rep("if(a.state!=='idle')a.age+=dt;if(a.state==='charge'", "if(a.state!=='idle')a.age+=dt;if(a.state==='hop'&&a.dashStrikeQueued&&a.hopFrames>=DUEL46.dashLungeMin&&a.hopFrames<DUEL46.dashFrames){a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;duelThrust50(g,i)}if(a.state==='charge'")
     rep("const KT_BLADE_RULES=\"blade-dash-lunge-3\";","const KT_BLADE_RULES=\"blade-dash-lunge-4\";")
@@ -24,7 +28,7 @@ def main():
     f=a.out/'index.html';old=f.read_bytes();assert hashlib.sha256(old).hexdigest()==BASE
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in a.out.glob('*.mp3')}
     new=patch(old.decode()).encode();f.write_bytes(new);sha=hashlib.sha256(new).hexdigest()
-    (a.out/'arcade-blade-dash-status.json').write_text(json.dumps({'feature':'blade-dash-lunge-4','sha256':sha,'min_elapsed_frames':8,'forward_frames':30,'back_frames':15}))
+    (a.out/'arcade-blade-dash-status.json').write_text(json.dumps({'feature':'blade-dash-lunge-4','sha256':sha,'min_elapsed_frames':8,'forward_frames':30,'back_frames':15,'back_invincible_frames':6}))
     marker=a.out/'arcade-pickle-local-status.json'
     if marker.exists():
         m=json.loads(marker.read_text());m['sha256']=sha;marker.write_text(json.dumps(m))
