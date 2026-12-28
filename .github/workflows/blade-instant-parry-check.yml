@@ -35,7 +35,7 @@ jobs:
           python3 blade-armor-ai-arcade.py dist
           test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "edc210d9b7984309e20c84ea3abba684a8b3d3b76931a9c9c58f389d1b0754a2"
           python3 blade-instant-parry-arcade.py dist --archive rooted.zip
-          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "db1765a8c539e5d2d45d81cf91e730db142d0bddb35923a760fdd9b592515321"
+          test "$(sha256sum dist/index.html | cut -d' ' -f1)" = "336e781e9ea367e80d2b6ac0c06613a0c26492171a0207e22c035ba7e60941d4"
           test "$(sha256sum dist/blade-step-rounded-square-wave.mp3 | cut -d' ' -f1)" = "5a40f459cc806ad4f9e9d1b92130e7b3a4cc3d80eb990117e132f11fe37ecb4e"
       - name: Browser tooling
         run: |
@@ -43,6 +43,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Native dash and lunge including afterimage and post-parry punish
         run: node test-blade-instant-parry.cjs dist/index.html
+      - name: Native three-size mobile movement and parry
+        run: node test-blade-instant-touch.cjs dist/index.html
       - name: Seeded CPU encounter and reaction checks
         run: node test-blade-ai.cjs dist/index.html
       - name: Same-device multi-touch in portrait, landscape and tablet

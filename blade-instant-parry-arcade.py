@@ -8,6 +8,10 @@ def patch(s):
         s=s.replace(a,b)
     # Existing end/recovery, input restrictions and same-tick resolution stay unchanged.
     rep('parryBuffer:.05,parryStart:.085,parryEnd:.3483333333333333,parryRecovery:.6533333333333333','parryBuffer:.05,parryStart:0,parryEnd:.3483333333333333,parryRecovery:.6533333333333333')
+    # Full analog walk speed at 70% of center-to-edge travel; preserve the 20% dead zone,
+    # minimum/maximum speed and 5% quantization. Gesture thresholds remain unchanged.
+    rep("function ktBladeMagnitude(f){const offset=Math.abs(f-.5);return offset<=.1?0:Math.sign(f-.5)*Math.round((.5+.75*(offset-.1)/.4)*20)/20}","function ktBladeMagnitude(f){const offset=Math.abs(f-.5),dir=Math.sign(f-.5);return offset<=.1?0:offset>=.35-1e-9?dir*1.25:dir*Math.min(1.20,Math.round((.5+.75*(offset-.1)/.25)*20)/20)}")
+    rep("<b>Move:</b> Slide or hold.","<b>Move:</b> Slide or hold; full walk speed before the edge.")
     # Existing armorFlash is synchronized and lasts .24s: make the absorbed contact unmistakable.
     rep("x.save();x.translate(Math.round(a.x),base);x.scale(dir,1);","""if(a.armorFlash>0){const age=.24-a.armorFlash,fade=Math.max(0,a.armorFlash/.24),cx=a.x+dir*7,cy=base-36; x.save();x.globalAlpha=fade*.90;x.beginPath();x.arc(cx,cy,21+age*76,0,Math.PI*2);x.strokeStyle='#ffd26b';x.lineWidth=3;x.stroke();x.globalAlpha=fade*.8;x.beginPath();x.arc(cx,cy,17+age*72,0,Math.PI*2);x.strokeStyle='#fff4cf';x.lineWidth=2;x.stroke();for(let k=0;k<8;k++){const ang=k*Math.PI/4+.18,dist=22+age*92;const sx=cx+Math.cos(ang)*dist,sy=cy+Math.sin(ang)*dist;x.globalAlpha=fade*(k%2?.8:1);r(sx-2,sy-2,5,4,k%2?'#ffcf65':'#fff8df');r(sx-Math.cos(ang)*5-1,sy-Math.sin(ang)*5-1,3,2,'#e9a946')}x.restore()}
 x.save();x.translate(Math.round(a.x),base);x.scale(dir,1);""")
@@ -24,7 +28,7 @@ def main():
         marker=a.out/filename
         if marker.exists():
             m=json.loads(marker.read_text());m['sha256']=sha;marker.write_text(json.dumps(m))
-    (a.out/'arcade-blade-instant-parry-status.json').write_text(json.dumps({'feature':'blade-instant-parry-6','sha256':sha,'active_frames':20,'startup_frames':0,'idle_frame':40,'armor_impact_effect':True}))
+    (a.out/'arcade-blade-instant-parry-status.json').write_text(json.dumps({'feature':'blade-instant-parry-6','sha256':sha,'active_frames':20,'startup_frames':0,'idle_frame':40,'armor_impact_effect':True,'full_walk_displacement':.70}))
     if a.archive:
         with zipfile.ZipFile(a.archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
             for p in sorted(a.out.iterdir()):
