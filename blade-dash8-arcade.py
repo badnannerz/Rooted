@@ -6,9 +6,13 @@ def patch(s):
         nonlocal s
         assert s.count(a)==1,(a,s.count(a))
         s=s.replace(a,b)
-    rep('dashFrames:30,dashStep:1.5','dashFrames:30,dashLungeMin:8,dashStep:1.5')
+    rep('dashFrames:30,dashStep:1.5','dashFrames:30,dashBackFrames:15,dashLungeMin:8,dashStep:1.5')
     rep("a.state='hop';a.age=0;a.hopFrames=0;","a.state='hop';a.age=0;a.hopFrames=0;a.dashStrikeQueued=false;")
     rep("if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}","if(a.state==='hop'&&kind==='strike'&&a.hopDir===(i===0?1:-1)){if(a.hopFrames<DUEL46.dashLungeMin){a.dashStrikeQueued=true;return true}a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;return duelThrust50(g,i)}")
+    rep("if(a.state==='hop'&&a.hopFrames<DUEL46.dashFrames){a.hopFrames++;","const dashLimit=a.hopDir===(i===0?1:-1)?DUEL46.dashFrames:DUEL46.dashBackFrames;if(a.state==='hop'&&a.hopFrames<dashLimit){a.hopFrames++;")
+    rep("if(a.state==='hop'&&a.hopFrames>=DUEL46.dashFrames)","if(a.state==='hop'&&a.hopFrames>=dashLimit)")
+    rep("remain=(DUEL46.dashFrames-a.hopFrames)*DUEL46.dashStep","remain=((d===dir?DUEL46.dashFrames:DUEL46.dashBackFrames)-a.hopFrames)*DUEL46.dashStep")
+    rep("Quick left/right swipe (½ second, vulnerable).","Quick swipe (forward ½ s, back ¼ s; vulnerable).")
     # Consume buffer only after the eighth movement frame, never at/after dash end.
     rep("if(a.state!=='idle')a.age+=dt;if(a.state==='charge'", "if(a.state!=='idle')a.age+=dt;if(a.state==='hop'&&a.dashStrikeQueued&&a.hopFrames>=DUEL46.dashLungeMin&&a.hopFrames<DUEL46.dashFrames){a.dashStrikeQueued=false;a.hopFrames=DUEL46.dashFrames;duelThrust50(g,i)}if(a.state==='charge'")
     rep("const KT_BLADE_RULES=\"blade-dash-lunge-3\";","const KT_BLADE_RULES=\"blade-dash-lunge-4\";")
@@ -20,7 +24,7 @@ def main():
     f=a.out/'index.html';old=f.read_bytes();assert hashlib.sha256(old).hexdigest()==BASE
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in a.out.glob('*.mp3')}
     new=patch(old.decode()).encode();f.write_bytes(new);sha=hashlib.sha256(new).hexdigest()
-    (a.out/'arcade-blade-dash-status.json').write_text(json.dumps({'feature':'blade-dash-lunge-4','sha256':sha,'min_elapsed_frames':8}))
+    (a.out/'arcade-blade-dash-status.json').write_text(json.dumps({'feature':'blade-dash-lunge-4','sha256':sha,'min_elapsed_frames':8,'forward_frames':30,'back_frames':15}))
     marker=a.out/'arcade-pickle-local-status.json'
     if marker.exists():
         m=json.loads(marker.read_text());m['sha256']=sha;marker.write_text(json.dumps(m))
