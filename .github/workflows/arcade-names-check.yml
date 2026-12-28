@@ -1,16 +1,19 @@
-name: Arcade names and swipe checks
+name: Arcade identity and Blade controls
 on:
   push:
     branches: [kintroop-arcade-display-names]
 permissions:
   contents: read
 jobs:
-  inspect:
+  native:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Exact current build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact previous Rooted, then identity and controls
         run: |
           python3 build366.py dist rooted.zip
           python3 direct-arcade.py dist --archive rooted.zip
@@ -18,15 +21,19 @@ jobs:
           python3 spectator-arcade.py dist --archive rooted.zip
           python3 score-arcade.py dist --archive rooted.zip
           python3 parry-arcade.py dist --archive rooted.zip
-      - name: Inspect limited arcade identity and touch handler code only
+          python3 identity-controls-arcade.py dist --archive rooted.zip
+      - name: Browser tooling
         run: |
-          python3 - <<'PY'
-          import pathlib,re,hashlib
-          s=pathlib.Path('dist/index.html').read_text()
-          print('BASE',hashlib.sha256(s.encode()).hexdigest())
-          for m in re.finditer(r'Pilgrim|pilgrim',s):
-              print('IDENTITY:',s[max(0,m.start()-150):m.end()+150].replace('\n',' ')[:330])
-          for line in s.splitlines():
-              if len(line)<18000 and ('duel' in line.lower()) and any(k in line.lower() for k in ('swipe','touchstart','touchend','pointerdown','pointerup','parry','playername')):
-                  print('CONTROL:',line[:5500])
-          PY
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Native touch and fixed-frame checks
+        run: |
+          node test-identity-controls-arcade.cjs dist/index.html
+          node test-parry-arcade.cjs dist/index.html new
+          node test-direct-arcade.cjs dist/index.html
+      - name: Verify actual named rollback multiplayer and spectator
+        run: |
+          node test-identity-lobby-arcade.cjs dist/index.html
+          node test-identity-spectator-arcade.cjs dist/index.html
+      - name: Native score and isolation
+        run: node test-score-arcade.cjs dist/index.html
