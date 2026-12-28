@@ -1,0 +1,47 @@
+name: Blade swipe hop regression
+on:
+  push:
+    branches: [kintroop-blade-swipe-hop]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact previous Rooted, then identity and controls
+        run: |
+          python3 build366.py dist rooted.zip
+          python3 direct-arcade.py dist --archive rooted.zip
+          python3 lobby-arcade.py dist --archive rooted.zip
+          python3 spectator-arcade.py dist --archive rooted.zip
+          python3 score-arcade.py dist --archive rooted.zip
+          python3 parry-arcade.py dist --archive rooted.zip
+          python3 identity-controls-arcade.py dist --archive rooted.zip
+          python3 blade-analog-arcade.py dist --archive rooted.zip
+      - name: Browser tooling
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Native touch and fixed-frame checks
+        run: |
+          node test-identity-controls-arcade.cjs dist/index.html
+          node test-blade-analog-arcade.cjs dist/index.html
+          node test-parry-arcade.cjs dist/index.html new
+          node test-direct-arcade.cjs dist/index.html
+      - name: Apply swipe-only patch and test exact touch
+        run: |
+          python3 blade-swipe-hop-arcade.py dist --archive rooted.zip
+          node test-blade-swipe-hop.cjs dist/index.html
+          node test-blade-analog-arcade.cjs dist/index.html
+          node test-parry-arcade.cjs dist/index.html new
+      - name: Verify actual named rollback multiplayer and spectator
+        run: |
+          node test-swipe-lobby-arcade.cjs dist/index.html
+          node test-identity-spectator-arcade.cjs dist/index.html
+      - name: Native score and isolation
+        run: node test-score-arcade.cjs dist/index.html
